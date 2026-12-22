@@ -1,0 +1,53 @@
+import P20.LastCases.PairCov138
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+namespace P20.E138
+open P20.Chk202 P20.Builder202
+
+def E_5_18_0 : PEnt := ([2, 1, 0, 3, 4], none,
+  [.cycle 4 1 [10, 8]])
+theorem V_5_18_0 : checkPairCase (survO.getD 5 default).2.2 (survO.getD 18 default).2.2
+    E_5_18_0.1 false (samePerms.contains E_5_18_0.1) E_5_18_0.2.1 E_5_18_0.2.2 = true := by decide +kernel
+
+def E_5_18_1 : PEnt := ([2, 1, 0, 4, 3], none,
+  [.cycle 3 1 [14, 12]])
+theorem V_5_18_1 : checkPairCase (survO.getD 5 default).2.2 (survO.getD 18 default).2.2
+    E_5_18_1.1 false (samePerms.contains E_5_18_1.1) E_5_18_1.2.1 E_5_18_1.2.2 = true := by decide +kernel
+
+def E_5_18_2 : PEnt := ([0, 4, 1, 2, 3], none,
+  [.cycle 3 1 [14, 12]])
+theorem V_5_18_2 : checkPairCase (survO.getD 5 default).2.2 (survO.getD 18 default).2.2
+    E_5_18_2.1 false (samePerms.contains E_5_18_2.1) E_5_18_2.2.1 E_5_18_2.2.2 = true := by decide +kernel
+
+def E_5_18_3 : PEnt := ([1, 3, 2, 0, 4], none,
+  [.cycle 3 1 [14, 12]])
+theorem V_5_18_3 : checkPairCase (survO.getD 5 default).2.2 (survO.getD 18 default).2.2
+    E_5_18_3.1 false (samePerms.contains E_5_18_3.1) E_5_18_3.2.1 E_5_18_3.2.2 = true := by decide +kernel
+
+def E_5_18_4 : PEnt := ([2, 4, 0, 1, 3], none,
+  [.cycle 3 1 [14, 12]])
+theorem V_5_18_4 : checkPairCase (survO.getD 5 default).2.2 (survO.getD 18 default).2.2
+    E_5_18_4.1 false (samePerms.contains E_5_18_4.1) E_5_18_4.2.1 E_5_18_4.2.2 = true := by decide +kernel
+
+def E_5_18_5 : PEnt := ([4, 2, 0, 1, 3], none,
+  [.cycle 3 1 [14, 12]])
+theorem V_5_18_5 : checkPairCase (survO.getD 5 default).2.2 (survO.getD 18 default).2.2
+    E_5_18_5.1 false (samePerms.contains E_5_18_5.1) E_5_18_5.2.1 E_5_18_5.2.2 = true := by decide +kernel
+
+def C_5_18 : List PEnt := [E_5_18_0, E_5_18_1, E_5_18_2, E_5_18_3, E_5_18_4, E_5_18_5]
+
+theorem C_5_18_cov : covB (survO.getD 5 default).1 (survO.getD 18 default).1 (survO.getD 5 default).2.2 (survO.getD 18 default).2.2 C_5_18 = true := by
+  decide +kernel
+
+theorem C_5_18_valid : ValidP (survO.getD 5 default).2.2 (survO.getD 18 default).2.2 C_5_18 := by
+  intro c hc
+  simp only [C_5_18, List.mem_cons, List.not_mem_nil, or_false] at hc
+  rcases hc with rfl | rfl | rfl | rfl | rfl | rfl
+  · exact V_5_18_0
+  · exact V_5_18_1
+  · exact V_5_18_2
+  · exact V_5_18_3
+  · exact V_5_18_4
+  · exact V_5_18_5
+
+end P20.E138

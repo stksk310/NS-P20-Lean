@@ -1,0 +1,43 @@
+import P20.LastCases.PairCov138
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+namespace P20.E138
+open P20.Chk202 P20.Builder202
+
+def E_25_28_0 : PEnt := ([2, 1, 0, 3, 4], none,
+  [.signedAdd 13 [0, 1] (some (1, 2, 2)) 2 0 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 10], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 2, 63, [[]]⟩],
+    .signedAdd 14 [0, 1] (some (4, 3, 0)) 4 7 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 12], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedAdd 14 [0, 3] (some (2, 1, 0)) 4 7 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 12], [4]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩⟩ [⟨(some 1), 3, 65, [[]]⟩],
+    .signedAdd 3 [0, 6] (some (0, 4, 1)) 4 3 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [5]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩⟩ [⟨(some 1), 4, 64, [[]]⟩],
+    .signedAdd 14 [0, 6] (some (4, 3, 1)) 4 7 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 12], []]⟩, ⟨[0, 1], [[], [5]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩⟩ [⟨none, 0, 67, [[], [4]]⟩, ⟨(some 1), 4, 66, [[]]⟩],
+    .signedAdd 20 [0, 6] (some (0, 2, 2)) 2 7 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 16], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [4]]⟩⟩ [⟨(some 1), 4, 64, [[]]⟩],
+    .signedAdd 10 [0, 9] (some (3, 0, 0)) 0 4 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 7], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 3, 63, [[]]⟩],
+    .signedEnd 13 [0, 9] (some (3, 0, 3)) ⟨⟨[0, 1], [[], [4]]⟩, ⟨[0, 1], [[2, 10], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem V_25_28_0 : checkPairCase (survO.getD 25 default).2.2 (survO.getD 28 default).2.2
+    E_25_28_0.1 false (samePerms.contains E_25_28_0.1) E_25_28_0.2.1 E_25_28_0.2.2 = true := by decide +kernel
+
+def E_25_28_1 : PEnt := ([2, 1, 0, 4, 3], none,
+  [.signedAdd 13 [0, 1] (some (1, 2, 2)) 2 0 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 10], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 2, 63, [[]]⟩],
+    .signedEnd 13 [0, 1] (some (1, 3, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 10], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem V_25_28_1 : checkPairCase (survO.getD 25 default).2.2 (survO.getD 28 default).2.2
+    E_25_28_1.1 false (samePerms.contains E_25_28_1.1) E_25_28_1.2.1 E_25_28_1.2.2 = true := by decide +kernel
+
+def E_25_28_2 : PEnt := ([2, 4, 0, 3, 1], none,
+  [.cycle 4 1 [10, 8]])
+theorem V_25_28_2 : checkPairCase (survO.getD 25 default).2.2 (survO.getD 28 default).2.2
+    E_25_28_2.1 false (samePerms.contains E_25_28_2.1) E_25_28_2.2.1 E_25_28_2.2.2 = true := by decide +kernel
+
+def C_25_28 : List PEnt := [E_25_28_0, E_25_28_1, E_25_28_2]
+
+theorem C_25_28_cov : covB (survO.getD 25 default).1 (survO.getD 28 default).1 (survO.getD 25 default).2.2 (survO.getD 28 default).2.2 C_25_28 = true := by
+  decide +kernel
+
+theorem C_25_28_valid : ValidP (survO.getD 25 default).2.2 (survO.getD 28 default).2.2 C_25_28 := by
+  intro c hc
+  simp only [C_25_28, List.mem_cons, List.not_mem_nil, or_false] at hc
+  rcases hc with rfl | rfl | rfl
+  · exact V_25_28_0
+  · exact V_25_28_1
+  · exact V_25_28_2
+
+end P20.E138

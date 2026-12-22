@@ -1,0 +1,145 @@
+import P20.LastCases.MNCov138
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+namespace P20.E138
+open P20.Chk202 P20.Builder202
+
+def EM_9_43_0 : PEnt := ([2, 1, 0, 3, 4], none,
+  [.signedAdd 4 [0, 1] (some (0, 3, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedEnd 5 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 8], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem VM_9_43_0 : checkPairCase (survM.getD 9 default).2.2 (survB.getD 43 default).2.2
+    EM_9_43_0.1 true (samePerms.contains EM_9_43_0.1) EM_9_43_0.2.1 EM_9_43_0.2.2 = true := by decide +kernel
+
+def EM_9_43_1 : PEnt := ([2, 1, 0, 4, 3], none,
+  [.signedAdd 4 [0, 1] (some (0, 4, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedEnd 5 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 8], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem VM_9_43_1 : checkPairCase (survM.getD 9 default).2.2 (survB.getD 43 default).2.2
+    EM_9_43_1.1 true (samePerms.contains EM_9_43_1.1) EM_9_43_1.2.1 EM_9_43_1.2.2 = true := by decide +kernel
+
+def CM_9_43 : List PEnt := [EM_9_43_0, EM_9_43_1]
+
+theorem CM_9_43_ok : covM (Nat.blt 43 survO.length) (survM.getD 9 default).1 (survB.getD 43 default).1 (survM.getD 9 default).2.2
+      (survB.getD 43 default).2.2 CM_9_43 = true ∧
+    ValidM (survM.getD 9 default).2.2 (survB.getD 43 default).2.2 CM_9_43 := by
+  refine ⟨by decide +kernel, fun c hc => ?_⟩
+  simp only [CM_9_43, List.mem_cons, List.not_mem_nil, or_false] at hc
+  rcases hc with rfl | rfl
+  · exact VM_9_43_0
+  · exact VM_9_43_1
+
+def EM_9_44_0 : PEnt := ([2, 1, 0, 3, 4], none,
+  [.signedAdd 4 [0, 1] (some (0, 3, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedEnd 5 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 8], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem VM_9_44_0 : checkPairCase (survM.getD 9 default).2.2 (survB.getD 44 default).2.2
+    EM_9_44_0.1 true (samePerms.contains EM_9_44_0.1) EM_9_44_0.2.1 EM_9_44_0.2.2 = true := by decide +kernel
+
+def EM_9_44_1 : PEnt := ([2, 1, 0, 4, 3], none,
+  [.signedAdd 4 [0, 1] (some (0, 4, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedEnd 5 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 8], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem VM_9_44_1 : checkPairCase (survM.getD 9 default).2.2 (survB.getD 44 default).2.2
+    EM_9_44_1.1 true (samePerms.contains EM_9_44_1.1) EM_9_44_1.2.1 EM_9_44_1.2.2 = true := by decide +kernel
+
+def CM_9_44 : List PEnt := [EM_9_44_0, EM_9_44_1]
+
+theorem CM_9_44_ok : covM (Nat.blt 44 survO.length) (survM.getD 9 default).1 (survB.getD 44 default).1 (survM.getD 9 default).2.2
+      (survB.getD 44 default).2.2 CM_9_44 = true ∧
+    ValidM (survM.getD 9 default).2.2 (survB.getD 44 default).2.2 CM_9_44 := by
+  refine ⟨by decide +kernel, fun c hc => ?_⟩
+  simp only [CM_9_44, List.mem_cons, List.not_mem_nil, or_false] at hc
+  rcases hc with rfl | rfl
+  · exact VM_9_44_0
+  · exact VM_9_44_1
+
+def EM_9_45_0 : PEnt := ([2, 1, 0, 3, 4], none,
+  [.signedAdd 4 [0, 1] (some (0, 3, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedEnd 5 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 8], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem VM_9_45_0 : checkPairCase (survM.getD 9 default).2.2 (survB.getD 45 default).2.2
+    EM_9_45_0.1 true (samePerms.contains EM_9_45_0.1) EM_9_45_0.2.1 EM_9_45_0.2.2 = true := by decide +kernel
+
+def EM_9_45_1 : PEnt := ([2, 1, 0, 4, 3], none,
+  [.signedAdd 4 [0, 1] (some (0, 3, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedEnd 5 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 8], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem VM_9_45_1 : checkPairCase (survM.getD 9 default).2.2 (survB.getD 45 default).2.2
+    EM_9_45_1.1 true (samePerms.contains EM_9_45_1.1) EM_9_45_1.2.1 EM_9_45_1.2.2 = true := by decide +kernel
+
+def CM_9_45 : List PEnt := [EM_9_45_0, EM_9_45_1]
+
+theorem CM_9_45_ok : covM (Nat.blt 45 survO.length) (survM.getD 9 default).1 (survB.getD 45 default).1 (survM.getD 9 default).2.2
+      (survB.getD 45 default).2.2 CM_9_45 = true ∧
+    ValidM (survM.getD 9 default).2.2 (survB.getD 45 default).2.2 CM_9_45 := by
+  refine ⟨by decide +kernel, fun c hc => ?_⟩
+  simp only [CM_9_45, List.mem_cons, List.not_mem_nil, or_false] at hc
+  rcases hc with rfl | rfl
+  · exact VM_9_45_0
+  · exact VM_9_45_1
+
+def EM_9_46_0 : PEnt := ([2, 1, 0, 3, 4], none,
+  [.signedAdd 4 [0, 1] (some (0, 3, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedEnd 5 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 8], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem VM_9_46_0 : checkPairCase (survM.getD 9 default).2.2 (survB.getD 46 default).2.2
+    EM_9_46_0.1 true (samePerms.contains EM_9_46_0.1) EM_9_46_0.2.1 EM_9_46_0.2.2 = true := by decide +kernel
+
+def EM_9_46_1 : PEnt := ([2, 1, 0, 4, 3], none,
+  [.signedAdd 4 [0, 1] (some (0, 4, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedEnd 5 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 8], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem VM_9_46_1 : checkPairCase (survM.getD 9 default).2.2 (survB.getD 46 default).2.2
+    EM_9_46_1.1 true (samePerms.contains EM_9_46_1.1) EM_9_46_1.2.1 EM_9_46_1.2.2 = true := by decide +kernel
+
+def CM_9_46 : List PEnt := [EM_9_46_0, EM_9_46_1]
+
+theorem CM_9_46_ok : covM (Nat.blt 46 survO.length) (survM.getD 9 default).1 (survB.getD 46 default).1 (survM.getD 9 default).2.2
+      (survB.getD 46 default).2.2 CM_9_46 = true ∧
+    ValidM (survM.getD 9 default).2.2 (survB.getD 46 default).2.2 CM_9_46 := by
+  refine ⟨by decide +kernel, fun c hc => ?_⟩
+  simp only [CM_9_46, List.mem_cons, List.not_mem_nil, or_false] at hc
+  rcases hc with rfl | rfl
+  · exact VM_9_46_0
+  · exact VM_9_46_1
+
+def EM_9_47_0 : PEnt := ([2, 1, 0, 3, 4], none,
+  [.signedAdd 4 [0, 1] (some (0, 3, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedEnd 5 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 8], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem VM_9_47_0 : checkPairCase (survM.getD 9 default).2.2 (survB.getD 47 default).2.2
+    EM_9_47_0.1 true (samePerms.contains EM_9_47_0.1) EM_9_47_0.2.1 EM_9_47_0.2.2 = true := by decide +kernel
+
+def EM_9_47_1 : PEnt := ([2, 1, 0, 4, 3], none,
+  [.signedAdd 4 [0, 1] (some (0, 4, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedEnd 5 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 8], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem VM_9_47_1 : checkPairCase (survM.getD 9 default).2.2 (survB.getD 47 default).2.2
+    EM_9_47_1.1 true (samePerms.contains EM_9_47_1.1) EM_9_47_1.2.1 EM_9_47_1.2.2 = true := by decide +kernel
+
+def CM_9_47 : List PEnt := [EM_9_47_0, EM_9_47_1]
+
+theorem CM_9_47_ok : covM (Nat.blt 47 survO.length) (survM.getD 9 default).1 (survB.getD 47 default).1 (survM.getD 9 default).2.2
+      (survB.getD 47 default).2.2 CM_9_47 = true ∧
+    ValidM (survM.getD 9 default).2.2 (survB.getD 47 default).2.2 CM_9_47 := by
+  refine ⟨by decide +kernel, fun c hc => ?_⟩
+  simp only [CM_9_47, List.mem_cons, List.not_mem_nil, or_false] at hc
+  rcases hc with rfl | rfl
+  · exact VM_9_47_0
+  · exact VM_9_47_1
+
+def EM_9_48_0 : PEnt := ([2, 1, 0, 3, 4], none,
+  [.signedAdd 4 [0, 1] (some (0, 3, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedEnd 5 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 8], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem VM_9_48_0 : checkPairCase (survM.getD 9 default).2.2 (survB.getD 48 default).2.2
+    EM_9_48_0.1 true (samePerms.contains EM_9_48_0.1) EM_9_48_0.2.1 EM_9_48_0.2.2 = true := by decide +kernel
+
+def EM_9_48_1 : PEnt := ([2, 1, 0, 4, 3], none,
+  [.signedAdd 4 [0, 1] (some (0, 4, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
+    .signedEnd 5 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 8], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
+theorem VM_9_48_1 : checkPairCase (survM.getD 9 default).2.2 (survB.getD 48 default).2.2
+    EM_9_48_1.1 true (samePerms.contains EM_9_48_1.1) EM_9_48_1.2.1 EM_9_48_1.2.2 = true := by decide +kernel
+
+def CM_9_48 : List PEnt := [EM_9_48_0, EM_9_48_1]
+
+theorem CM_9_48_ok : covM (Nat.blt 48 survO.length) (survM.getD 9 default).1 (survB.getD 48 default).1 (survM.getD 9 default).2.2
+      (survB.getD 48 default).2.2 CM_9_48 = true ∧
+    ValidM (survM.getD 9 default).2.2 (survB.getD 48 default).2.2 CM_9_48 := by
+  refine ⟨by decide +kernel, fun c hc => ?_⟩
+  simp only [CM_9_48, List.mem_cons, List.not_mem_nil, or_false] at hc
+  rcases hc with rfl | rfl
+  · exact VM_9_48_0
+  · exact VM_9_48_1
+
+end P20.E138

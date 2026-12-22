@@ -1,0 +1,13 @@
+{
+  "args": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "research/runs/E88/checks/independent.py"
+  ],
+  "cpu": 360,
+  "wall": 420,
+  "MiB": 512,
+  "exit": 0,
+  "stdout": "{\"closed\": 4271, \"max_depth\": 58, \"mode\": 0, \"open\": 33, \"proof_nodes\": 117687, \"remaining_tables\": 12, \"residual\": [[\"x ai jk ai xj ik ij ak ax axj\", [\"x a+i jk ai xj ik ij ak ax axj\", \"x ai jk a+i xj ik ij ak ax axj\", \"x ai jk ai xj ik ij ak ax axj\"]], [\"x ai jk aik xj ik ij ak ax ax\", [\"x a+i jk aik xj ik ij ak ax ax\", \"x ai jk a+ik xj ik ij ak ax ax\", \"x ai jk ai+ak xj ik ij ak ax ax\", \"x ai jk ai+ik xj ik ij ak ax ax\", \"x ai jk aik xj ik ij ak ax ax\", \"x ai jk ak+i xj ik ij ak ax ax\", \"x ai jk ak+ik xj ik ij ak ax ax\"]], [\"x ai jk ak xj ik ij ak ax ax\", [\"x a+i jk ak xj ik ij ak ax ax\"]], [\"x ai jk axk ij ik ik aj ax ax\", [\"x ai jk axk ij i+k ik aj ax ax\", \"x ai jk axk ij ik i+k aj ax ax\", \"x ai jk axk ij ik ik aj ax ax\"]], [\"x ai jk ik xj ijk ij ak ax ax\", [\"x ai jk ik xj i+jk ij ak ax ax\", \"x ai jk ik xj ij+ik ij ak ax ax\", \"x ai jk ik xj ij+jk ij ak ax ax\", \"x ai jk ik xj ijk i+j ak ax ax\", \"x ai jk ik xj ijk ij ak ax ax\", \"x ai jk ik xj ik+j ij ak ax ax\", \"x ai jk ik xj ik+jk ij ak ax ax\"]], [\"x ai jk ik xj ik ij ak ax ax\", [\"x ai jk ik xj ik ij ak ax ax\"]], [\"x ai jk ik xj jk ij ak ax ax\", [\"x ai jk ik xj jk i+j ak ax ax\"]], [\"x ai xj ak ij ik jk aj ax ai\", [\"x ai xj ak ij ik jk aj ax ai\"]], [\"x ai xj ak ij ik jk aj ax axi\", [\"x ai xj ak ij ik jk aj ax ai+ax\", \"x ai xj ak ij ik jk aj ax ai+x\", \"x ai xj ak ij ik jk aj ax axi\"]], [\"x aij jk xk ai ij ik aj ak ax\", [\"x ai+aj jk xk ai ij ik aj ak ax\", \"x aij jk xk ai ij ik aj ak ax\", \"x aj+i jk xk ai ij ik aj ak ax\", \"x aj+ij jk xk ai ij ik aj ak ax\"]], [\"x ij jk xk ai ij ik aj ak ax\", [\"x ij jk xk ai ij ik aj ak ax\"]], [\"x ij jk xk ai xij ik aj ak ax\", [\"x ij jk xk ai xij ik aj ak ax\"]]], \"status\": \"PASS\", \"systems\": 4304, \"tables\": 104}\n",
+  "stderr": ""
+}

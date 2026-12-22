@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite this software."
+title: "NS-P20-Lean: the type of five-generated nearly Gorenstein numerical semigroups"
+type: software
+version: "1.0.0"
+date-released: "2026-12-23"
+authors:
+  - family-names: "Sato"
+    given-names: "Keisuke"
+    affiliation: "Independent Researcher, Japan"
+    orcid: "https://orcid.org/0009-0005-4230-0268"
+license: "Apache-2.0"
+repository-code: "https://github.com/stksk310/NS-P20-Lean"
+keywords:
+  - "numerical semigroups"
+  - "nearly Gorenstein"
+  - "almost symmetric"
+  - "pseudo-Frobenius number"
+  - "Lean 4"
+  - "formal verification"

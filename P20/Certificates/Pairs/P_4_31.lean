@@ -1,0 +1,35 @@
+import P20.LastCases.PairCov138
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+namespace P20.E138
+open P20.Chk202 P20.Builder202
+
+def E_4_31_0 : PEnt := ([2, 1, 0, 3, 4], none,
+  [.cycle 3 1 [8, 6]])
+theorem V_4_31_0 : checkPairCase (survO.getD 4 default).2.2 (survO.getD 31 default).2.2
+    E_4_31_0.1 false (samePerms.contains E_4_31_0.1) E_4_31_0.2.1 E_4_31_0.2.2 = true := by decide +kernel
+
+def E_4_31_1 : PEnt := ([2, 1, 0, 4, 3], none,
+  [.cycle 4 1 [4, 2]])
+theorem V_4_31_1 : checkPairCase (survO.getD 4 default).2.2 (survO.getD 31 default).2.2
+    E_4_31_1.1 false (samePerms.contains E_4_31_1.1) E_4_31_1.2.1 E_4_31_1.2.2 = true := by decide +kernel
+
+def E_4_31_2 : PEnt := ([1, 4, 0, 3, 2], none,
+  [.cycle 3 1 [8, 6]])
+theorem V_4_31_2 : checkPairCase (survO.getD 4 default).2.2 (survO.getD 31 default).2.2
+    E_4_31_2.1 false (samePerms.contains E_4_31_2.1) E_4_31_2.2.1 E_4_31_2.2.2 = true := by decide +kernel
+
+def C_4_31 : List PEnt := [E_4_31_0, E_4_31_1, E_4_31_2]
+
+theorem C_4_31_cov : covB (survO.getD 4 default).1 (survO.getD 31 default).1 (survO.getD 4 default).2.2 (survO.getD 31 default).2.2 C_4_31 = true := by
+  decide +kernel
+
+theorem C_4_31_valid : ValidP (survO.getD 4 default).2.2 (survO.getD 31 default).2.2 C_4_31 := by
+  intro c hc
+  simp only [C_4_31, List.mem_cons, List.not_mem_nil, or_false] at hc
+  rcases hc with rfl | rfl | rfl
+  · exact V_4_31_0
+  · exact V_4_31_1
+  · exact V_4_31_2
+
+end P20.E138

@@ -1,0 +1,9 @@
+name = "P20"
+version = "1.0.0"
+defaultTargets = ["P20"]
+
+[leanOptions]
+linter.unusedVariables = false
+
+[[lean_lib]]
+name = "P20"
