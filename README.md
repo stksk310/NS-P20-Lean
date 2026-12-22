@@ -96,4 +96,8 @@ ChatGPT (OpenAI), Claude (Anthropic) and Google Antigravity. The author selected
 direction and the priorities, and directed and coordinated these systems. The author takes
 responsibility for the contents of this release. Details are in [docs/PROVENANCE.md](docs/PROVENANCE.md).
 
+Version 1.0.0 is archived on Zenodo: [10.5281/zenodo.25547083](https://doi.org/10.5281/zenodo.25547083)
+(all versions: [10.5281/zenodo.25547082](https://doi.org/10.5281/zenodo.25547082)). The archive is commit `d6e0b5a`;
+the DOIs were added to this README and to CITATION.cff afterwards.
+
 To cite this software, see [CITATION.cff](CITATION.cff). License: [Apache-2.0](LICENSE).
