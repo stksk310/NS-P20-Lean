@@ -1,4 +1,9 @@
-import P20.Reduction.RingFive
+module
+
+public import P20.Reduction.RingFive
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {p : Int} {x : Ix5 → Int}
 

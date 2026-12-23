@@ -1,4 +1,9 @@
-import P20.LastCases.Bridge138
+module
+
+public import P20.LastCases.Bridge138
+
+@[expose] public section
+
 /-!
 # E138N Central138: two thin colours on different edges see the same central colour
 -/

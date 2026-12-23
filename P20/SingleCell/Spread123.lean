@@ -1,4 +1,9 @@
-import P20.SingleCell.Twice123
+module
+
+public import P20.SingleCell.Twice123
+
+@[expose] public section
+
 /-!
 # E123A Spread123: the column combinatorics of E120-T §4
 

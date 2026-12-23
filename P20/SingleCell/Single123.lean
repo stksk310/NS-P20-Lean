@@ -1,5 +1,10 @@
-import P20.SingleCell.Final123
-import P20.SingleCell.ResidForms123
+module
+
+public import P20.SingleCell.Final123
+public import P20.SingleCell.ResidForms123
+
+@[expose] public section
+
 /-! E88 global + residual connections: a single-cell colour gives FormB/FormC data of E125H
     or an empty column.  The residual `S24` is the explicit hypothesis `QCase123` (E98-Q). -/
 namespace P20.Chk

@@ -1,4 +1,9 @@
-import P20.Reduction.SymRing
+module
+
+public import P20.Reduction.SymRing
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {p : Int} {g : List Int} {x : Ix5 → Int}
 

@@ -1,4 +1,9 @@
-import P20.Midpoint.Triple
+module
+
+public import P20.Midpoint.Triple
+
+@[expose] public section
+
 namespace P20.NS
 set_option maxHeartbeats 1600000
 set_option maxRecDepth 6000

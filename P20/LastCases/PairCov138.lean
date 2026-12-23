@@ -1,4 +1,9 @@
-import P20.LastCases.NN138
+module
+
+public import P20.LastCases.NN138
+
+@[expose] public section
+
 /-!
 # E138N PairCov138: Boolean coverage of one (A, B) pair of survivors
 -/

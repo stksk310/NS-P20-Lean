@@ -1,4 +1,9 @@
-import P20.MissingColour.Tables107
+module
+
+public import P20.MissingColour.Tables107
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {l g : List Int} {p q : Int}
 

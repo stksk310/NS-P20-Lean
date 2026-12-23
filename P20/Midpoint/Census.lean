@@ -1,4 +1,9 @@
-import P20.Midpoint.Isolated
+module
+
+public import P20.Midpoint.Isolated
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical

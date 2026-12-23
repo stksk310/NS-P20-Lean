@@ -1,4 +1,9 @@
-import P20.NonAS.Aligned.GClose116N
+module
+
+public import P20.NonAS.Aligned.GClose116N
+
+@[expose] public section
+
 namespace P20.NS
 open P20.Knap116N
 
@@ -198,7 +203,7 @@ theorem depOf {w : Int} (hw : Pure S m n w) : ∃ d : Nat, (d:Int) ≤ n - L - 1
   obtain ⟨t0, ht0⟩ : ∃ t0, t0 = (w*y') % n := ⟨_, rfl⟩
   have t0n := Int.emod_nonneg (w*y') (show n ≠ 0 by omega)
   have t0l := Int.emod_lt_of_pos (w*y') np
-  have dm := Int.ediv_add_emod (w*y') n
+  have dm := Int.mul_ediv_add_emod (w*y') n
   obtain ⟨q, hq⟩ : ∃ q, q = (w*y')/n := ⟨_, rfl⟩
   have tq : t0 = w*y' - n*q := by rw [hq, ht0]; omega
   have e1 : t0*(n-m) = w*(y'*(n-m)) - (q*(n-m))*n := by

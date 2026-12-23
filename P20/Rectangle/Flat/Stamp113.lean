@@ -1,4 +1,9 @@
-import P20.Rectangle.Flat.Only113
+module
+
+public import P20.Rectangle.Flat.Only113
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -30,13 +35,13 @@ theorem needStamp113 (t : S.LargeAS l g) (nc : S.NoCross) (hz : S.Atom z)
   have bd := S.pureBound113 t e.1 mi ⟨z,hz,e.2.2⟩
   have small := totStrict113 (a:=fun _ => 4) (b:=fun j => tot g (S.weight113 p j)) mi
     (fun j mj => by
-      dsimp only
+      try dsimp only
       have := S.fillLower t e.1 a mj
       have := S.fillBill113 g p j
-      omega) (by dsimp only;omega)
+      omega) (by omega)
   have other := totLe (l:=g) (w:=fun _ => 4) (v:=fun j => tot g (S.weight113 (S.F-p) j))
     (fun j mj => by
-      dsimp only
+      try dsimp only
       have := S.fillLower t (S.reflect t.asym e.1) b mj
       have := S.fillBill113 g (S.F-p) j
       omega)

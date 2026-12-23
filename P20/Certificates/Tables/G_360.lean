@@ -1,4 +1,10 @@
-import P20.LastCases.Cert138
+module
+
+public import P20.LastCases.Cert138
+public import P20.Fast.Groups
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -120,6 +126,6 @@ def G_360 : List Group := [
     (512, [[2],[12],[3],[17],[8],[18],[8],[24],[5],[1,4]], 0, [.cancel [0] [2] (.zeroEnd ⟨0, false, ⟨[0], [[1]]⟩⟩ (.oneNegNoB 0 ⟨⟨[], []⟩, ⟨[0], [[2, 6]]⟩, ⟨[0], [[]]⟩, ⟨[0], [[]]⟩, ⟨[0], [[]]⟩⟩ ⟨[1, 0], [[], [2]]⟩))]),
     (0, [[2],[12],[3],[17],[8],[18],[8],[24],[5],[5]], 0, [.signedEnd 6 [4, 7, 8] none ⟨⟨[0, 1, 2], [[], [], [3]]⟩, ⟨[0, 1, 2], [[], [], []]⟩, ⟨[0, 1, 2], [[], [], [2]]⟩, ⟨[0, 1, 2], [[4, 9], [11], []]⟩, ⟨[0, 1, 2], [[], [3], []]⟩⟩])])]
 
-theorem G_360_ok : groupOK false G_360 = true := by decide +kernel
+theorem G_360_ok : groupOK false G_360 = true := P20.Fast202.groupK_sound (by decide +kernel)
 
 end P20.E138

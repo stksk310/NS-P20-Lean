@@ -1,4 +1,9 @@
-import P20.NonAS.Exchange.Setting119
+module
+
+public import P20.NonAS.Exchange.Setting119
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {c k g a b d v x y : Int}
 

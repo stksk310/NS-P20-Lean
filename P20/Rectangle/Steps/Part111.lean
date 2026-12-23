@@ -1,4 +1,9 @@
-import P20.Rectangle.Steps.Rise111
+module
+
+public import P20.Rectangle.Steps.Rise111
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b c x y p q : Int} {k l i j n m d e h I J R V T W v s u z : Nat}
 theorem replacePart111 (f : S.Rect108 a b x y c k l)

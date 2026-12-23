@@ -1,4 +1,11 @@
-import P20.LastCases.PairCov138
+module
+
+public import P20.LastCases.PairCov138
+public import P20.Fast.Groups
+public import P20.Fast.Cover
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -7,37 +14,36 @@ open P20.Chk202 P20.Builder202
 def E_4_15_0 : PEnt := ([2, 1, 0, 3, 4], none,
   [.cycle 4 1 [4, 2]])
 theorem V_4_15_0 : checkPairCase (survO.getD 4 default).2.2 (survO.getD 15 default).2.2
-    E_4_15_0.1 false (samePerms.contains E_4_15_0.1) E_4_15_0.2.1 E_4_15_0.2.2 = true := by decide +kernel
+    E_4_15_0.1 false (samePerms.contains E_4_15_0.1) E_4_15_0.2.1 E_4_15_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_4_15_1 : PEnt := ([2, 1, 0, 4, 3], none,
   [.cycle 3 1 [8, 6]])
 theorem V_4_15_1 : checkPairCase (survO.getD 4 default).2.2 (survO.getD 15 default).2.2
-    E_4_15_1.1 false (samePerms.contains E_4_15_1.1) E_4_15_1.2.1 E_4_15_1.2.2 = true := by decide +kernel
+    E_4_15_1.1 false (samePerms.contains E_4_15_1.1) E_4_15_1.2.1 E_4_15_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_4_15_2 : PEnt := ([0, 4, 1, 2, 3], none,
   [.cycle 3 1 [8, 6]])
 theorem V_4_15_2 : checkPairCase (survO.getD 4 default).2.2 (survO.getD 15 default).2.2
-    E_4_15_2.1 false (samePerms.contains E_4_15_2.1) E_4_15_2.2.1 E_4_15_2.2.2 = true := by decide +kernel
+    E_4_15_2.1 false (samePerms.contains E_4_15_2.1) E_4_15_2.2.1 E_4_15_2.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_4_15_3 : PEnt := ([1, 3, 2, 0, 4], none,
   [.cycle 3 1 [8, 6]])
 theorem V_4_15_3 : checkPairCase (survO.getD 4 default).2.2 (survO.getD 15 default).2.2
-    E_4_15_3.1 false (samePerms.contains E_4_15_3.1) E_4_15_3.2.1 E_4_15_3.2.2 = true := by decide +kernel
+    E_4_15_3.1 false (samePerms.contains E_4_15_3.1) E_4_15_3.2.1 E_4_15_3.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_4_15_4 : PEnt := ([2, 4, 0, 1, 3], none,
   [.cycle 3 1 [8, 6]])
 theorem V_4_15_4 : checkPairCase (survO.getD 4 default).2.2 (survO.getD 15 default).2.2
-    E_4_15_4.1 false (samePerms.contains E_4_15_4.1) E_4_15_4.2.1 E_4_15_4.2.2 = true := by decide +kernel
+    E_4_15_4.1 false (samePerms.contains E_4_15_4.1) E_4_15_4.2.1 E_4_15_4.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_4_15_5 : PEnt := ([4, 2, 0, 1, 3], none,
   [.cycle 3 1 [8, 6]])
 theorem V_4_15_5 : checkPairCase (survO.getD 4 default).2.2 (survO.getD 15 default).2.2
-    E_4_15_5.1 false (samePerms.contains E_4_15_5.1) E_4_15_5.2.1 E_4_15_5.2.2 = true := by decide +kernel
+    E_4_15_5.1 false (samePerms.contains E_4_15_5.1) E_4_15_5.2.1 E_4_15_5.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def C_4_15 : List PEnt := [E_4_15_0, E_4_15_1, E_4_15_2, E_4_15_3, E_4_15_4, E_4_15_5]
 
-theorem C_4_15_cov : covB (survO.getD 4 default).1 (survO.getD 15 default).1 (survO.getD 4 default).2.2 (survO.getD 15 default).2.2 C_4_15 = true := by
-  decide +kernel
+theorem C_4_15_cov : covB (survO.getD 4 default).1 (survO.getD 15 default).1 (survO.getD 4 default).2.2 (survO.getD 15 default).2.2 C_4_15 = true := P20.Fast202.covB_fast (by decide +kernel)
 
 theorem C_4_15_valid : ValidP (survO.getD 4 default).2.2 (survO.getD 15 default).2.2 C_4_15 := by
   intro c hc

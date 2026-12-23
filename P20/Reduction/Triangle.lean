@@ -1,4 +1,9 @@
-import P20.Reduction.MissingFive
+module
+
+public import P20.Reduction.MissingFive
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b d c k g p q : Int}
 

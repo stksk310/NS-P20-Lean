@@ -1,4 +1,9 @@
-import P20.Rectangle.Shapes.Ends108
+module
+
+public import P20.Rectangle.Shapes.Ends108
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b x y c : Int} {k l i j r v I J R V m n s w : Nat}
 

@@ -1,4 +1,9 @@
-import P20.NonAS.Aligned.Walk125
+module
+
+public import P20.NonAS.Aligned.Walk125
+
+@[expose] public section
+
 /-!
 # E125W: the refinement lemma and Theorem B (E122F checkpoints 05–06)
 

@@ -1,4 +1,11 @@
-import P20.LastCases.PairCov138
+module
+
+public import P20.LastCases.PairCov138
+public import P20.Fast.Groups
+public import P20.Fast.Cover
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -7,12 +14,12 @@ open P20.Chk202 P20.Builder202
 def E_3_22_0 : PEnt := ([2, 1, 0, 3, 4], none,
   [.cycle 0 1 [4, 2]])
 theorem V_3_22_0 : checkPairCase (survO.getD 3 default).2.2 (survO.getD 22 default).2.2
-    E_3_22_0.1 false (samePerms.contains E_3_22_0.1) E_3_22_0.2.1 E_3_22_0.2.2 = true := by decide +kernel
+    E_3_22_0.1 false (samePerms.contains E_3_22_0.1) E_3_22_0.2.1 E_3_22_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_3_22_1 : PEnt := ([2, 1, 0, 4, 3], none,
   [.cycle 0 1 [4, 2]])
 theorem V_3_22_1 : checkPairCase (survO.getD 3 default).2.2 (survO.getD 22 default).2.2
-    E_3_22_1.1 false (samePerms.contains E_3_22_1.1) E_3_22_1.2.1 E_3_22_1.2.2 = true := by decide +kernel
+    E_3_22_1.1 false (samePerms.contains E_3_22_1.1) E_3_22_1.2.1 E_3_22_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_3_22_2 : PEnt := ([0, 4, 2, 1, 3], none,
   [.signedAdd 4 [0, 7] (some (0, 4, 1)) 4 3 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [5]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩⟩ [⟨(some 1), 4, 64, [[]]⟩],
@@ -24,7 +31,7 @@ def E_3_22_2 : PEnt := ([0, 4, 2, 1, 3], none,
     .signedAdd 10 [0, 9] (some (3, 0, 0)) 0 5 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 7], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 4, 63, [[]]⟩],
     .signedEnd 19 [0, 9] none ⟨⟨[1, 0], [[], [7, 18]]⟩, ⟨[0, 1], [[2, 15], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_3_22_2 : checkPairCase (survO.getD 3 default).2.2 (survO.getD 22 default).2.2
-    E_3_22_2.1 false (samePerms.contains E_3_22_2.1) E_3_22_2.2.1 E_3_22_2.2.2 = true := by decide +kernel
+    E_3_22_2.1 false (samePerms.contains E_3_22_2.1) E_3_22_2.2.1 E_3_22_2.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_3_22_3 : PEnt := ([3, 4, 2, 1, 0], none,
   [.signedAdd 16 [0, 6] (some (0, 1, 2)) 3 9 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 13], []]⟩, ⟨[0, 1], [[], [3]]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [4]]⟩, ⟨(some 1), 5, 65, [[]]⟩],
@@ -40,7 +47,7 @@ def E_3_22_3 : PEnt := ([3, 4, 2, 1, 0], none,
     .signedAdd 4 [0, 12] (some (0, 3, 2)) 4 3 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [6]]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], [11]]⟩, ⟨(some 1), 7, 65, [[]]⟩],
     .signedEnd 4 [0, 14] (some (0, 1, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [14, 4]]⟩⟩])
 theorem V_3_22_3 : checkPairCase (survO.getD 3 default).2.2 (survO.getD 22 default).2.2
-    E_3_22_3.1 false (samePerms.contains E_3_22_3.1) E_3_22_3.2.1 E_3_22_3.2.2 = true := by decide +kernel
+    E_3_22_3.1 false (samePerms.contains E_3_22_3.1) E_3_22_3.2.1 E_3_22_3.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_3_22_4 : PEnt := ([4, 3, 2, 1, 0], none,
   [.signedAdd 4 [0, 7] (some (0, 4, 1)) 4 3 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [5]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩⟩ [⟨(some 1), 4, 64, [[]]⟩],
@@ -67,12 +74,11 @@ def E_3_22_4 : PEnt := ([4, 3, 2, 1, 0], none,
     .signedAdd 5 [1, 11] (some (1, 2, 2)) 3 4 ⟨⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [7]]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [11]]⟩, ⟨(some 1), 7, 65, [[]]⟩],
     .signedEnd 5 [1, 15] (some (1, 0, 2)) ⟨⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [16, 6]]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_3_22_4 : checkPairCase (survO.getD 3 default).2.2 (survO.getD 22 default).2.2
-    E_3_22_4.1 false (samePerms.contains E_3_22_4.1) E_3_22_4.2.1 E_3_22_4.2.2 = true := by decide +kernel
+    E_3_22_4.1 false (samePerms.contains E_3_22_4.1) E_3_22_4.2.1 E_3_22_4.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def C_3_22 : List PEnt := [E_3_22_0, E_3_22_1, E_3_22_2, E_3_22_3, E_3_22_4]
 
-theorem C_3_22_cov : covB (survO.getD 3 default).1 (survO.getD 22 default).1 (survO.getD 3 default).2.2 (survO.getD 22 default).2.2 C_3_22 = true := by
-  decide +kernel
+theorem C_3_22_cov : covB (survO.getD 3 default).1 (survO.getD 22 default).1 (survO.getD 3 default).2.2 (survO.getD 22 default).2.2 C_3_22 = true := P20.Fast202.covB_fast (by decide +kernel)
 
 theorem C_3_22_valid : ValidP (survO.getD 3 default).2.2 (survO.getD 22 default).2.2 C_3_22 := by
   intro c hc

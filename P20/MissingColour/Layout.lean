@@ -1,4 +1,9 @@
-import P20.Reduction.GapFive
+module
+
+public import P20.Reduction.GapFive
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical

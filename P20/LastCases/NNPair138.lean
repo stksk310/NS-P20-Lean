@@ -1,13 +1,18 @@
-import P20.LastCases.Bounds138
-import P20.Certificates.Index.Surv138
+module
+
+public import P20.LastCases.Bounds138
+public import P20.Certificates.Index.Surv138
+
+@[expose] public section
+
 /-!
 # E138N NNPair138: two thin colours in the pair stage
 -/
 namespace P20.E138
 open P20 P20.NS P20.Chk202 P20.Builder202
 
-set_option synthInstance.maxSize 1024
-set_option synthInstance.maxHeartbeats 200000
+set_option synthInstance.maxSize 10000
+set_option synthInstance.maxHeartbeats 0
 
 variable {S : NS}
 

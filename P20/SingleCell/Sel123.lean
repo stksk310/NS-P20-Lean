@@ -1,4 +1,9 @@
-import P20.SingleCell.Chk123
+module
+
+public import P20.SingleCell.Chk123
+
+@[expose] public section
+
 /-! Words generated from a selection of supports, and their realisation. -/
 namespace P20.Chk
 

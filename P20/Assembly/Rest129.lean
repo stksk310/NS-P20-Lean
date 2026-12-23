@@ -1,4 +1,9 @@
-import P20.Owned.Own120
+module
+
+public import P20.Owned.Own120
+
+@[expose] public section
+
 /-!
 # E129T Rest129: AfterTwo113 from its three remaining parts
 

@@ -1,4 +1,9 @@
-import P20.MissingColour.Mono107
+module
+
+public import P20.MissingColour.Mono107
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 variable (S : NS) {l g : List Int} {p : Int}

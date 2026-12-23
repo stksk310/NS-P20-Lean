@@ -1,4 +1,9 @@
-import P20.SingleCell.Chk123
+module
+
+public import P20.SingleCell.Chk123
+
+@[expose] public section
+
 /-!
 # E128 Chk128: a multi-layer version of the reflective checker of E123A (Chk123)
 

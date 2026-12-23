@@ -1,61 +1,65 @@
-import P20.Certificates.Roots.R_0_0
-import P20.Certificates.Roots.R_0_1
-import P20.Certificates.Roots.R_0_2
-import P20.Certificates.Roots.R_0_3
-import P20.Certificates.Roots.R_0_4
-import P20.Certificates.Roots.R_0_5
-import P20.Certificates.Roots.R_0_6
-import P20.Certificates.Roots.R_0_7
-import P20.Certificates.Roots.R_0_8
-import P20.Certificates.Roots.R_0_9
-import P20.Certificates.Roots.R_0_10
-import P20.Certificates.Roots.R_0_11
-import P20.Certificates.Roots.R_0_12
-import P20.Certificates.Roots.R_0_13
-import P20.Certificates.Roots.R_0_14
-import P20.Certificates.Roots.R_0_15
-import P20.Certificates.Roots.R_2_0
-import P20.Certificates.Roots.R_2_1
-import P20.Certificates.Roots.R_2_2
-import P20.Certificates.Roots.R_2_3
-import P20.Certificates.Roots.R_2_4
-import P20.Certificates.Roots.R_2_5
-import P20.Certificates.Roots.R_2_6
-import P20.Certificates.Roots.R_2_7
-import P20.Certificates.Roots.R_2_8
-import P20.Certificates.Roots.R_2_9
-import P20.Certificates.Roots.R_2_10
-import P20.Certificates.Roots.R_2_11
-import P20.Certificates.Roots.R_2_12
-import P20.Certificates.Roots.R_2_13
-import P20.Certificates.Roots.R_2_14
-import P20.Certificates.Roots.R_2_15
-import P20.Certificates.Roots.R_3_0
-import P20.Certificates.Roots.R_3_1
-import P20.Certificates.Roots.R_3_2
-import P20.Certificates.Roots.R_3_3
-import P20.Certificates.Roots.R_3_4
-import P20.Certificates.Roots.R_3_5
-import P20.Certificates.Roots.R_3_6
-import P20.Certificates.Roots.R_3_7
-import P20.Certificates.Roots.R_3_8
-import P20.Certificates.Roots.R_3_9
-import P20.Certificates.Roots.R_3_10
-import P20.Certificates.Roots.R_3_11
-import P20.Certificates.Roots.R_3_12
-import P20.Certificates.Roots.R_4_0
-import P20.Certificates.Roots.R_4_1
-import P20.Certificates.Roots.R_4_2
-import P20.Certificates.Roots.R_4_3
-import P20.Certificates.Roots.R_4_4
-import P20.Certificates.Roots.R_4_5
-import P20.Certificates.Roots.R_4_6
-import P20.Certificates.Roots.R_4_7
-import P20.Certificates.Roots.R_4_8
-import P20.Certificates.Roots.R_4_9
-import P20.Certificates.Roots.R_4_10
-import P20.Certificates.Roots.R_4_11
-import P20.Certificates.Roots.R_4_12
+module
+
+public import P20.Certificates.Roots.R_0_0
+public import P20.Certificates.Roots.R_0_1
+public import P20.Certificates.Roots.R_0_2
+public import P20.Certificates.Roots.R_0_3
+public import P20.Certificates.Roots.R_0_4
+public import P20.Certificates.Roots.R_0_5
+public import P20.Certificates.Roots.R_0_6
+public import P20.Certificates.Roots.R_0_7
+public import P20.Certificates.Roots.R_0_8
+public import P20.Certificates.Roots.R_0_9
+public import P20.Certificates.Roots.R_0_10
+public import P20.Certificates.Roots.R_0_11
+public import P20.Certificates.Roots.R_0_12
+public import P20.Certificates.Roots.R_0_13
+public import P20.Certificates.Roots.R_0_14
+public import P20.Certificates.Roots.R_0_15
+public import P20.Certificates.Roots.R_2_0
+public import P20.Certificates.Roots.R_2_1
+public import P20.Certificates.Roots.R_2_2
+public import P20.Certificates.Roots.R_2_3
+public import P20.Certificates.Roots.R_2_4
+public import P20.Certificates.Roots.R_2_5
+public import P20.Certificates.Roots.R_2_6
+public import P20.Certificates.Roots.R_2_7
+public import P20.Certificates.Roots.R_2_8
+public import P20.Certificates.Roots.R_2_9
+public import P20.Certificates.Roots.R_2_10
+public import P20.Certificates.Roots.R_2_11
+public import P20.Certificates.Roots.R_2_12
+public import P20.Certificates.Roots.R_2_13
+public import P20.Certificates.Roots.R_2_14
+public import P20.Certificates.Roots.R_2_15
+public import P20.Certificates.Roots.R_3_0
+public import P20.Certificates.Roots.R_3_1
+public import P20.Certificates.Roots.R_3_2
+public import P20.Certificates.Roots.R_3_3
+public import P20.Certificates.Roots.R_3_4
+public import P20.Certificates.Roots.R_3_5
+public import P20.Certificates.Roots.R_3_6
+public import P20.Certificates.Roots.R_3_7
+public import P20.Certificates.Roots.R_3_8
+public import P20.Certificates.Roots.R_3_9
+public import P20.Certificates.Roots.R_3_10
+public import P20.Certificates.Roots.R_3_11
+public import P20.Certificates.Roots.R_3_12
+public import P20.Certificates.Roots.R_4_0
+public import P20.Certificates.Roots.R_4_1
+public import P20.Certificates.Roots.R_4_2
+public import P20.Certificates.Roots.R_4_3
+public import P20.Certificates.Roots.R_4_4
+public import P20.Certificates.Roots.R_4_5
+public import P20.Certificates.Roots.R_4_6
+public import P20.Certificates.Roots.R_4_7
+public import P20.Certificates.Roots.R_4_8
+public import P20.Certificates.Roots.R_4_9
+public import P20.Certificates.Roots.R_4_10
+public import P20.Certificates.Roots.R_4_11
+public import P20.Certificates.Roots.R_4_12
+
+@[expose] public section
 
 namespace P20.E138
 

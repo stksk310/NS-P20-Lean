@@ -1,4 +1,9 @@
-import P20.TwoColour.Chk128
+module
+
+public import P20.TwoColour.Chk128
+
+@[expose] public section
+
 /-!
 # E128 Pair128: rows of two single-column colours (E89 non-midpoint pairs) and the chain format
 

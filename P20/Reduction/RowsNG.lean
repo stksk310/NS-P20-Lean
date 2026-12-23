@@ -1,5 +1,10 @@
-import P20.Counting.Columns
-import P20.Counting.Balance
+module
+
+public import P20.Counting.Columns
+public import P20.Counting.Balance
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {p q a K : Int}
 

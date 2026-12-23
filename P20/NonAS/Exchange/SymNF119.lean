@@ -1,4 +1,9 @@
-import P20.NonAS.Exchange.Sym119
+module
+
+public import P20.NonAS.Exchange.Sym119
+
+@[expose] public section
+
 namespace P20.Herzog
 
 /-! Normal forms in the symmetric residual semigroup `H=⟨a,b,d⟩`.
@@ -54,10 +59,10 @@ theorem nfExists (s : Sy a b d ra rb rd γ ε) (x y z : Int) :
       (0≤x → 0≤y → 0≤z → 0≤j) := by
   have r0 : 0<rd := by have := s.rd2; omega
   have a0 : 0<ra := by have := s.ra2; omega
-  have qz := Int.emod_add_ediv z rd
+  have qz := Int.emod_add_mul_ediv z rd
   have z0 := Int.emod_nonneg z (show rd≠0 by omega)
   have z1 := Int.emod_lt_of_pos z r0
-  have qx := Int.emod_add_ediv (x+(z/rd)*γ) ra
+  have qx := Int.emod_add_mul_ediv (x+(z/rd)*γ) ra
   have x0 := Int.emod_nonneg (x+(z/rd)*γ) (show ra≠0 by omega)
   have x1 := Int.emod_lt_of_pos (x+(z/rd)*γ) a0
   refine ⟨(x+(z/rd)*γ)%ra, y+(z/rd)*ε+((x+(z/rd)*γ)/ra)*rb, z%rd, x0, x1, z0, z1, ?_, ?_⟩

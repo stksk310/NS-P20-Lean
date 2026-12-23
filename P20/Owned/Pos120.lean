@@ -1,4 +1,9 @@
-import P20.Owned.Lat120
+module
+
+public import P20.Owned.Lat120
+
+@[expose] public section
+
 namespace P20.Wheel
 
 theorem mulLeNeg {a w : Int} (ha : 1 ≤ a) (hw : w < 0) : a*w ≤ -a := by

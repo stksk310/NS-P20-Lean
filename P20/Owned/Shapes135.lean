@@ -1,3 +1,8 @@
+module
+
+
+@[expose] public section
+
 /-!
 # E135C Shapes135: the 216 shapes by one kernel computation
 

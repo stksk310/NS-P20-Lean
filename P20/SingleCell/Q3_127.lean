@@ -1,4 +1,9 @@
-import P20.SingleCell.Q1_127
+module
+
+public import P20.SingleCell.Q1_127
+
+@[expose] public section
+
 /-!
 # E127Q Q3_127: §3 of E98-Q (A ≤ E, reflect column a)
 

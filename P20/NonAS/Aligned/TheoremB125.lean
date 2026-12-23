@@ -1,4 +1,9 @@
-import P20.NonAS.Aligned.Refine125
+module
+
+public import P20.NonAS.Aligned.Refine125
+
+@[expose] public section
+
 /-!
 # E125W: Theorem B (E122F checkpoint 06)
 

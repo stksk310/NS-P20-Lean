@@ -1,5 +1,10 @@
-import P20.LastCases.NNPair138
-import P20.LastCases.Central138
+module
+
+public import P20.LastCases.NNPair138
+public import P20.LastCases.Central138
+
+@[expose] public section
+
 /-!
 # E138N NN138: `NN129` from the single-colour and pair-stage finite checks
 -/

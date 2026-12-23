@@ -1,4 +1,9 @@
-import P20.Reduction.AperyNG
+module
+
+public import P20.Reduction.AperyNG
+
+@[expose] public section
+
 namespace P20.NS
 abbrev Ix5 := Fin 5
 variable (S : NS) {p : Int} {x : Ix5 → Int} {l r : Ix5 → Nat}

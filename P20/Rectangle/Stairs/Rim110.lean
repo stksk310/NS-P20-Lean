@@ -1,4 +1,9 @@
-import P20.Rectangle.Stairs.Unsplit110
+module
+
+public import P20.Rectangle.Stairs.Unsplit110
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b c x y z w p q : Int} {k l u v i j n I J N d e h m M : Nat}
 theorem rimA110 (f : S.Mix109 a b x y c k l u v) (sum : p+q=S.F)

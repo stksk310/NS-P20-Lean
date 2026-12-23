@@ -1,7 +1,12 @@
-import P20.LastCases.NN138
-import P20.Certificates.Index.Idx138
-import P20.Certificates.Index.RootsAll138
-import P20.Certificates.Index.PairIdx138
+module
+
+public import P20.LastCases.NN138
+public import P20.Certificates.Index.Idx138
+public import P20.Certificates.Index.RootsAll138
+public import P20.Certificates.Index.PairIdx138
+
+@[expose] public section
+
 /-!
 # E138N NNFinal138: `NN129`, unconditionally
 -/

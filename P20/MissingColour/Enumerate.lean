@@ -1,4 +1,9 @@
-import P20.MissingColour.Layout
+module
+
+public import P20.MissingColour.Layout
+
+@[expose] public section
+
 namespace P20.NS
 set_option maxHeartbeats 5000000
 set_option maxRecDepth 8000

@@ -1,5 +1,10 @@
-import P20.Owned.Pent120
-import P20.Owned.Tee120
+module
+
+public import P20.Owned.Pent120
+public import P20.Owned.Tee120
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical

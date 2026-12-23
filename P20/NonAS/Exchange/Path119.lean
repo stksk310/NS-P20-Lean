@@ -1,4 +1,9 @@
-import P20.NonAS.Exchange.Core119
+module
+
+public import P20.NonAS.Exchange.Core119
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {r s t u v f h p q fr fs ft : Int}
 

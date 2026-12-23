@@ -1,4 +1,9 @@
-import P20.Midpoint.Unit
+module
+
+public import P20.Midpoint.Unit
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -30,7 +35,8 @@ theorem orbitCount (a : S.AS) (h : S.Complete l) :
     (v:=fun _ => 1) (by
       intro p _
       simp only [Low,Mid,bit]
-      split <;> split <;> split <;> omega)
+      by_cases h1 : p+p<S.F <;> by_cases h2 : S.F-p+(S.F-p)<S.F <;> by_cases h3 : p+p=S.F <;>
+        simp only [h1,h2,h3,if_true,if_false] <;> omega)
   rw [totAdd,totAdd,totConst,S.reflectedSum h a (fun p => bit (S.Low p))] at t
   unfold num
   omega

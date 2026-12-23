@@ -1,4 +1,9 @@
-import P20.NonAS.Exchange.SymSlot119
+module
+
+public import P20.NonAS.Exchange.SymSlot119
+
+@[expose] public section
+
 namespace P20.Herzog
 
 theorem mulRange3 {r M : Int} (hr : 0<r) (h1 : -r<M*r) (h2 : M*r<3*r) : M=0 ∨ M=1 ∨ M=2 := by

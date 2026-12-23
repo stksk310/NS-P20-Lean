@@ -1,4 +1,10 @@
-import P20.LastCases.Cert138
+module
+
+public import P20.LastCases.Cert138
+public import P20.Fast.Groups
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -107,6 +113,6 @@ def G_443 : List Group := [
     .signedAdd 2 [5, 6] (some (4, 2, 1)) 3 3 ⟨⟨[0, 1], [[2], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [6, 4]]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 67, [[3], [4]]⟩, ⟨(some 0), 4, 66, [[4]]⟩, ⟨(some 1), 5, 66, [[3]]⟩],
     .signedEnd 5 [10, 2] (some (1, 2, 1)) ⟨⟨[0, 1], [[5, 6], []]⟩, ⟨[0, 1], [[7], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[1, 0], [[], [10]]⟩, ⟨[0, 1], [[], []]⟩⟩])])]
 
-theorem G_443_ok : groupOK false G_443 = true := by decide +kernel
+theorem G_443_ok : groupOK false G_443 = true := P20.Fast202.groupK_sound (by decide +kernel)
 
 end P20.E138

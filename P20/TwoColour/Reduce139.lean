@@ -1,7 +1,12 @@
-import P20.TwoColour.Common139
-import P20.TwoColour.Mid139
-import P20.SingleCell.Base124
-import P20.SingleCell.Spread123
+module
+
+public import P20.TwoColour.Common139
+public import P20.TwoColour.Mid139
+public import P20.SingleCell.Base124
+public import P20.SingleCell.Spread123
+
+@[expose] public section
+
 /-! E139 (S13): it suffices to exclude pairs of single-cell colours with a common empty column.
 
     Let `{p, q}` sit in column `x` with empty column `z1`, and `{p2, q2}` in column `x2` with empty

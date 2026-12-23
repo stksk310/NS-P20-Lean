@@ -1,4 +1,9 @@
-import P20.Rectangle.Flat.Debt113
+module
+
+public import P20.Rectangle.Flat.Debt113
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -66,7 +71,7 @@ theorem oneStamp113 (t : S.LargeAS l g) (nc : S.NoCross) (hp : S.P p)
     omega
   have pos (r) : 0≤S.surplus113 g r := by
     have u := totLe (l:=g) (w:=fun _ => 0)
-      (v:=fun i => max 0 (S.val113 g r i-4)) (fun _ _ => by dsimp only;omega)
+      (v:=fun i => max 0 (S.val113 g r i-4)) (fun _ _ => by omega)
     rw [totConst,Int.zero_mul] at u
     exact u
   have := pos p

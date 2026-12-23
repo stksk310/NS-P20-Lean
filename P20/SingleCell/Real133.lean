@@ -1,4 +1,9 @@
-import P20.SingleCell.BoundSem133
+module
+
+public import P20.SingleCell.BoundSem133
+
+@[expose] public section
+
 /-! E133S Real133: `realSel` of E123A, also returning the row specifications (`RowSpec`) of the
 selection, which the bound edges need (split rule of two-support rows). -/
 namespace P20.Chk

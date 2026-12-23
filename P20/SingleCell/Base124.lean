@@ -1,4 +1,9 @@
-import P20.Owned.Count120
+module
+
+public import P20.Owned.Count120
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -375,7 +380,7 @@ theorem thirdColour124 {l g : List Int} {r1 r2 : Int} (t : S.LargeAS l g) :
       (w := fun r => bit (r = r1 ∨ r = S.F - r1 ∨ r = r2 ∨ r = S.F - r2))
       (v := fun r => bit (r = r1) + bit (r = S.F - r1) + bit (r = r2) + bit (r = S.F - r2)) (by
       intro r _
-      dsimp only
+      try dsimp only
       have b1 := bitBounds (r = r1)
       have b2 := bitBounds (r = S.F - r1)
       have b3 := bitBounds (r = r2)
@@ -420,7 +425,7 @@ theorem sumExclusiveThree124 {g : List Int} {r1 r2 r3 : Int}
   rw [← totAdd, ← totAdd]
   apply totLe
   intro z _
-  dsimp only
+  try dsimp only
   by_cases h1 : S.exclusive113 r1 z
   · have h2 : ¬ S.exclusive113 r2 z := fun e => by
       rcases S.exclusiveDisjoint124 h1 e with h | h
@@ -750,7 +755,7 @@ theorem noOtherMissingOfExcess (P : S.Paired124 l g p q x a b c d k)
     rw [totPerm (List.perm_cons_erase mr), totCons]
     have rest := totLe (l := g.erase r) (w := fun _ => (0 : Int))
       (v := fun t => max 0 (S.occ g (p + t) - 2) + max 0 (S.occ g (q + t) - 2))
-      (fun _ _ => by dsimp only; omega)
+      (fun _ _ => by omega)
     rw [totConst] at rest; omega
   have ma := P.memG.2.1
   have mb := P.memG.2.2.1
@@ -789,7 +794,7 @@ theorem noTwoOtherMissing (P : S.Paired124 l g p q x a b c d k)
   have exNN : 0 ≤ tot g (fun t => max 0 (S.occ g (p + t) - 2) + max 0 (S.occ g (q + t) - 2)) := by
     have := totLe (l := g) (w := fun _ => (0 : Int))
       (v := fun t => max 0 (S.occ g (p + t) - 2) + max 0 (S.occ g (q + t) - 2))
-      (fun _ _ => by dsimp only; omega)
+      (fun _ _ => by omega)
     rw [totConst] at this; omega
   have ma := P.memG.2.1
   have mb := P.memG.2.2.1

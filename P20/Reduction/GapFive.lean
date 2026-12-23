@@ -1,4 +1,9 @@
-import P20.Reduction.GapMass
+module
+
+public import P20.Reduction.GapMass
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {p q : Int} {x y : Ix5 → Int} {l r u v : Ix5 → Nat}
 

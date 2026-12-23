@@ -1,27 +1,31 @@
-import P20.Certificates.MidTables.MC_0
-import P20.Certificates.MidTables.MC_1
-import P20.Certificates.MidTables.MC_2
-import P20.Certificates.MidTables.MC_3
-import P20.Certificates.MidTables.MC_4
-import P20.Certificates.MidTables.MC_5
-import P20.Certificates.MidTables.MC_6
-import P20.Certificates.MidTables.MC_7
-import P20.Certificates.MidTables.MC_8
-import P20.Certificates.MidTables.MC_9
-import P20.Certificates.MidTables.MC_10
-import P20.Certificates.MidTables.MC_11
-import P20.Certificates.MidTables.MC_12
-import P20.Certificates.MidTables.MC_13
-import P20.Certificates.MidTables.MC_14
-import P20.Certificates.MidTables.MC_15
-import P20.Certificates.MidTables.MC_16
-import P20.Certificates.MidTables.MC_17
-import P20.Certificates.MidTables.MC_18
-import P20.Certificates.MidTables.MC_19
-import P20.Certificates.MidTables.MC_20
-import P20.Certificates.MidTables.MC_21
-import P20.Certificates.MidTables.MC_22
-import P20.Certificates.MidTables.MC_23
+module
+
+public import P20.Certificates.MidTables.MC_0
+public import P20.Certificates.MidTables.MC_1
+public import P20.Certificates.MidTables.MC_2
+public import P20.Certificates.MidTables.MC_3
+public import P20.Certificates.MidTables.MC_4
+public import P20.Certificates.MidTables.MC_5
+public import P20.Certificates.MidTables.MC_6
+public import P20.Certificates.MidTables.MC_7
+public import P20.Certificates.MidTables.MC_8
+public import P20.Certificates.MidTables.MC_9
+public import P20.Certificates.MidTables.MC_10
+public import P20.Certificates.MidTables.MC_11
+public import P20.Certificates.MidTables.MC_12
+public import P20.Certificates.MidTables.MC_13
+public import P20.Certificates.MidTables.MC_14
+public import P20.Certificates.MidTables.MC_15
+public import P20.Certificates.MidTables.MC_16
+public import P20.Certificates.MidTables.MC_17
+public import P20.Certificates.MidTables.MC_18
+public import P20.Certificates.MidTables.MC_19
+public import P20.Certificates.MidTables.MC_20
+public import P20.Certificates.MidTables.MC_21
+public import P20.Certificates.MidTables.MC_22
+public import P20.Certificates.MidTables.MC_23
+
+@[expose] public section
 
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0

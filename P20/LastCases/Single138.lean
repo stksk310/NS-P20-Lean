@@ -1,4 +1,9 @@
-import P20.LastCases.Swap138
+module
+
+public import P20.LastCases.Swap138
+
+@[expose] public section
+
 /-!
 # E138N Single138: a one-mark-one-edge colour is refuted or is a survivor
 

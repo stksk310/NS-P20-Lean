@@ -1,4 +1,9 @@
-import P20.SingleCell.Sel123
+module
+
+public import P20.SingleCell.Sel123
+
+@[expose] public section
+
 /-! Support tables of a singleton cell (E88 §1) and their finite enumeration. -/
 namespace P20.Chk
 

@@ -1,4 +1,9 @@
-import P20.SingleCell.Cell123
+module
+
+public import P20.SingleCell.Cell123
+
+@[expose] public section
+
 /-! Double-pure rows (E88 §1): rows sharing a letter have the same value; no double-pure row uses `x`. -/
 namespace P20.Chk
 open P20 P20.NS

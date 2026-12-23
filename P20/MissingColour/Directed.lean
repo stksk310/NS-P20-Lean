@@ -1,4 +1,9 @@
-import P20.MissingColour.Sites
+module
+
+public import P20.MissingColour.Sites
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {p : Int} {x : Ix5 → Int} {A B : Ix5 → Nat}
 

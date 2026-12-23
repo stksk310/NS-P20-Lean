@@ -1,3 +1,8 @@
+module
+
+
+@[expose] public section
+
 /-! Reflective checker for the E88-style coefficient certificates (no semigroup dependency). -/
 namespace P20.Chk
 

@@ -1,4 +1,9 @@
-import P20.SingleCell.Sound123
+module
+
+public import P20.SingleCell.Sound123
+
+@[expose] public section
+
 /-!
 # E133S Bound133: E88 table checker with coefficient bounds (E131P chains)
 

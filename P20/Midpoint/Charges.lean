@@ -1,4 +1,9 @@
-import P20.Midpoint.Census
+module
+
+public import P20.Midpoint.Census
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical

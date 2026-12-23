@@ -1,4 +1,9 @@
-import P20.Rectangle.Flat.TwoMarks113
+module
+
+public import P20.Rectangle.Flat.TwoMarks113
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical

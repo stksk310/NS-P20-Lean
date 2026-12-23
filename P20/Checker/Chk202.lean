@@ -1,3 +1,8 @@
+module
+
+
+@[expose] public section
+
 /-!
 # E202N Chk202: Pure-`Nat` Linear-Time Witness-Driven Reflective Checker
 
@@ -1335,7 +1340,7 @@ private theorem list_eval_sum {cfg : CaseCfg}
           simp only [rowVars, List.map_cons, List.sum_cons, hr] at h2 ⊢
           have hmul : ∀ a b c : Int, (a + b) * c = a * c + b * c := Int.add_mul
           have hsub : ∀ a b c : Int, (a - b) * c = a * c - b * c := Int.sub_mul
-          simp only [nat_add_eq, Int.ofNat_add, Int.ofNat_one, hmul, hsub, Int.mul_add, Int.mul_one] at h1 h2 ⊢
+          simp only [nat_add_eq, Int.natCast_add, Int.ofNat_one, hmul, hsub, Int.mul_add, Int.mul_one] at h1 h2 ⊢
           omega
 
 private theorem adj_eval_sum {cfg : CaseCfg}

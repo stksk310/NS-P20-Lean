@@ -1,4 +1,9 @@
-import P20.Midpoint.Shift
+module
+
+public import P20.Midpoint.Shift
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS)
 variable {a x i j k f p q r s h b y z : Int} {m n : Nat}

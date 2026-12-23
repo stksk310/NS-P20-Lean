@@ -9,6 +9,9 @@ import re, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+sys.dont_write_bytecode = True
+from fastproof import fast
+
 HERE = Path(__file__).resolve().parent
 RUNS = HERE / "runs"
 CERT = HERE.parent / "P20/Certificates"
@@ -17,6 +20,13 @@ def py(script, *args):
     r = subprocess.run([sys.executable, "-B", str(RUNS / script), *map(str, args)], capture_output=True, text=True)
     if r.returncode: sys.exit(f"FAIL {script}\n{r.stdout[-2000:]}\n{r.stderr[-2000:]}")
     return r.stdout
+
+def ported(t, folder):
+    """The generated text with the module header of this package and the faster checkers of P20/Fast."""
+    L, i = t.split("\n"), 0
+    while i < len(L) and (L[i].startswith("import ") or not L[i].strip()): i += 1
+    return fast(folder, "\n".join(["module", ""] + ["public " + l for l in L[:i] if l.strip()]
+                                  + ["", "@[expose] public section", ""] + L[i:]))
 
 def main():
     with tempfile.TemporaryDirectory() as t:
@@ -39,9 +49,9 @@ def main():
         bad, n = [], 0
         for f in sorted(CERT.rglob("*.lean")):
             n += 1
-            # only the module paths in the import lines differ
-            here = re.sub(r"^import P20\.(\S+\.)?", "import ", f.read_text(), flags=re.M)
-            if f.stem not in made or made[f.stem].read_text() != here: bad.append(f.stem)
+            # only the module header and the module paths in the import lines differ
+            short = lambda t: re.sub(r"^public import P20\.(\S+\.)?", "public import ", t, flags=re.M)
+            if f.stem not in made or short(ported(made[f.stem].read_text(), f.parent.name)) != short(f.read_text()): bad.append(f.stem)
         if bad: sys.exit(f"{len(bad)} of {n} modules differ: {bad[:20]}")
         print(f"all {n} generated modules agree with P20/Certificates")
 

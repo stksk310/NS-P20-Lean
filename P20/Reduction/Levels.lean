@@ -1,4 +1,9 @@
-import P20.Reduction.Packet
+module
+
+public import P20.Reduction.Packet
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {K a b g c k p r : Int}
 

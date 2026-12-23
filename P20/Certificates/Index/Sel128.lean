@@ -1,4 +1,9 @@
-import P20.TwoColour.Pair128
+module
+
+public import P20.TwoColour.Pair128
+
+@[expose] public section
+
 namespace P20.Chk
 /-- The 33 residual selections of E88 global, in text order (E89 `domain`). -/
 def sel89 : List (List (List (List Nat))) := [

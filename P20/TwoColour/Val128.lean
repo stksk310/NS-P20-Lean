@@ -1,4 +1,9 @@
-import P20.TwoColour.Pair128
+module
+
+public import P20.TwoColour.Pair128
+
+@[expose] public section
+
 /-!
 # E128 Val128: from real words of the rows to the hypotheses of `checkA_sound`
 
@@ -124,7 +129,7 @@ theorem lowEdge (n : Nat) (hn : n < rows.length) (a : Nat) (ha : a ∈ (rows.get
   rw [h0, valOf_word atom bas rows cs hrow n hn a ha]
   have h := hrow n hn
   have hi : (rows.getD n dRaw).2.2.idxOf a < (cs n).length := by
-    rw [h.1]; exact List.idxOf_lt_length ha
+    rw [h.1]; exact List.idxOf_lt_length_of_mem ha
   split
   · rename_i e
     have := getD_ge2 (cs n) (h.2.2.2.2.2 (by simpa using e)) _ hi

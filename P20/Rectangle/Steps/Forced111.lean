@@ -1,4 +1,9 @@
-import P20.Rectangle.Steps.Cut111
+module
+
+public import P20.Rectangle.Steps.Cut111
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b c x y p q : Int} {k l i j n m d e h I J R V T W v s u z : Nat}
 

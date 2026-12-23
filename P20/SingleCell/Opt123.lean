@@ -1,4 +1,9 @@
-import P20.SingleCell.Tab123
+module
+
+public import P20.SingleCell.Tab123
+
+@[expose] public section
+
 /-! Word families of a support table, the selection checker, and its soundness. -/
 namespace P20.Chk
 

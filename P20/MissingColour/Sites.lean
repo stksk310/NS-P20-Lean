@@ -1,4 +1,9 @@
-import P20.MissingColour.Pressure
+module
+
+public import P20.MissingColour.Pressure
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {p : Int} {x : Ix5 → Int} {A B : Ix5 → Nat}
 

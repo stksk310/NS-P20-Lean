@@ -1,4 +1,9 @@
-import P20.Certificates.Index.Sel128
+module
+
+public import P20.Certificates.Index.Sel128
+
+@[expose] public section
+
 /-! E134 (S5): E89 pairs pruned by the empty column.  Each kept selection `u` of E88 global has an
     empty column among the atoms `empties u` (indices a=0, x=1, i=2, j=3, k=4), and the pure column
     `x` of every single-cell colour is full.  So a renaming `perm` (atom `c` of the second colour is

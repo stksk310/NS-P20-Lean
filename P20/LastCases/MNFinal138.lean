@@ -1,7 +1,12 @@
-import P20.LastCases.Two138
-import P20.Certificates.Index.RootsAll138
-import P20.Certificates.Index.MidIdx138
-import P20.Certificates.Index.MNIdx138
+module
+
+public import P20.LastCases.Two138
+public import P20.Certificates.Index.RootsAll138
+public import P20.Certificates.Index.MidIdx138
+public import P20.Certificates.Index.MNIdx138
+
+@[expose] public section
+
 /-!
 # E138N MNFinal138: `MN129`, unconditionally
 -/

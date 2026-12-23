@@ -1,6 +1,11 @@
-import P20.TwoColour.Disp134
-import P20.Certificates.Index.MidAllE134
-import P20.SingleCell.Twice123
+module
+
+public import P20.TwoColour.Disp134
+public import P20.Certificates.Index.MidAllE134
+public import P20.SingleCell.Twice123
+
+@[expose] public section
+
 /-! E139: the midpoint part of E89, exactly as E134 `midSingle134` / `secondMid134`, restated
     here so that the new route does not import E134's non-midpoint certificates (`Two134`). -/
 namespace P20.Chk

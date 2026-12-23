@@ -1,6 +1,11 @@
-import P20.SingleCell.Resid123
-import P20.SingleCell.FormDE123
-import P20.SingleCell.Final127Q
+module
+
+public import P20.SingleCell.Resid123
+public import P20.SingleCell.FormDE123
+public import P20.SingleCell.Final127Q
+
+@[expose] public section
+
 /-!
 # E140R ResidForms140: the 33 residual selections of E88, one lemma per family
 

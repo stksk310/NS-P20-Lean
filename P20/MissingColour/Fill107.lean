@@ -1,4 +1,9 @@
-import P20.MissingColour.CenterCap
+module
+
+public import P20.MissingColour.CenterCap
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 variable (S : NS) {l g : List Int} {p i j : Int}
@@ -50,7 +55,7 @@ theorem fillUpper (t : S.LargeAS l g) (nc : S.NoCross) (hp : S.P p) :
   have c := totLe (l:=g) (w:=fun j => bit (S.Fill p i j)+bit (S.Fill (S.F-p) j i))
       (v:=fun j => 1-bit (j=i)) (by
     intro j mj
-    dsimp only
+    try dsimp only
     by_cases d : j=i
     · subst j
       have diag (r) (hr : S.P r) : ¬ S.Fill r i i := by

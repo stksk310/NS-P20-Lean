@@ -1,4 +1,9 @@
-import P20.Basic
+module
+
+public import P20.Basic
+
+@[expose] public section
+
 namespace P20.NS
 set_option maxHeartbeats 1600000
 variable (S : NS)

@@ -1,5 +1,10 @@
-import P20.SingleCell.Norm123
-import P20.SingleCell.FormA125
+module
+
+public import P20.SingleCell.Norm123
+public import P20.SingleCell.FormA125
+
+@[expose] public section
+
 /-! From the residual selections of E88 to the forms of E125H. -/
 namespace P20.Chk
 open P20 P20.NS

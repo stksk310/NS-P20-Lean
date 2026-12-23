@@ -1,5 +1,10 @@
-import P20.SingleCell.Bound133
-import P20.SingleCell.Real123
+module
+
+public import P20.SingleCell.Bound133
+public import P20.SingleCell.Real123
+
+@[expose] public section
+
 /-!
 # E133S BoundSem133: the bound edges are valid in a real E88 configuration
 
@@ -183,7 +188,7 @@ theorem eA (r : Nat) (hr : r < 10) (h0 : r ≠ 0) (val : Nat → Int) (co : List
   constructor
   · rw [bget_U5 S _ 0 (by omega)]
     exact usesOfPF C (by rw [hμ]; exact m1) (rvNeD C r hr h0)
-  · rw [bget_U5 S _ 1 (by omega)]; unfold Uses; simpa using m2
+  · rw [bget_U5 S _ 1 (by omega)]; unfold Uses; simpa [atomF] using m2
 
 theorem eX (r : Nat) (hr : r < 10) (val : Nat → Int) (co : List (Nat × Nat))
     (hV : rv p (S.F - p) a x i j k r = coSum (atomF a x i j k) val co) (hpos : ∀ y ∈ co, 1 ≤ val y.2)

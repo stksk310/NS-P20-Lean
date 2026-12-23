@@ -1,4 +1,11 @@
-import P20.LastCases.PairCov138
+module
+
+public import P20.LastCases.PairCov138
+public import P20.Fast.Groups
+public import P20.Fast.Cover
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -7,14 +14,14 @@ open P20.Chk202 P20.Builder202
 def E_3_14_0 : PEnt := ([2, 1, 0, 3, 4], none,
   [.signedEnd 13 [0, 2] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 12], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_3_14_0 : checkPairCase (survO.getD 3 default).2.2 (survO.getD 14 default).2.2
-    E_3_14_0.1 false (samePerms.contains E_3_14_0.1) E_3_14_0.2.1 E_3_14_0.2.2 = true := by decide +kernel
+    E_3_14_0.1 false (samePerms.contains E_3_14_0.1) E_3_14_0.2.1 E_3_14_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_3_14_1 : PEnt := ([2, 1, 0, 4, 3], none,
   [.signedAdd 11 [0, 2] none 3 7 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 9], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
     .signedAdd 11 [0, 2] (some (3, 0, 0)) 3 7 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 9], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 67, [[], [1]]⟩, ⟨(some 1), 2, 66, [[]]⟩],
     .signedEnd 13 [0, 2] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 12], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_3_14_1 : checkPairCase (survO.getD 3 default).2.2 (survO.getD 14 default).2.2
-    E_3_14_1.1 false (samePerms.contains E_3_14_1.1) E_3_14_1.2.1 E_3_14_1.2.2 = true := by decide +kernel
+    E_3_14_1.1 false (samePerms.contains E_3_14_1.1) E_3_14_1.2.1 E_3_14_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_3_14_2 : PEnt := ([0, 4, 1, 2, 3], none,
   [.signedAdd 16 [0, 6] (some (0, 1, 2)) 2 7 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 11], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], [7]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [2]]⟩, ⟨(some 1), 3, 65, [[]]⟩],
@@ -65,7 +72,7 @@ def E_3_14_2 : PEnt := ([0, 4, 1, 2, 3], none,
     .signedAdd 1 [4, 5] (some (0, 3, 0)) 0 2 ⟨⟨[], []⟩, ⟨[0, 1], [[4], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [23, 27, 33]]⟩, ⟨[0, 1], [[27], []]⟩⟩ [⟨(some 1), 3, 66, [[]]⟩],
     .signedEnd 3 [4, 5] none ⟨⟨[0, 1], [[], [4]]⟩, ⟨[0, 1], [[4], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [23, 27, 34]]⟩, ⟨[0, 1], [[28, 31], []]⟩⟩])
 theorem V_3_14_2 : checkPairCase (survO.getD 3 default).2.2 (survO.getD 14 default).2.2
-    E_3_14_2.1 false (samePerms.contains E_3_14_2.1) E_3_14_2.2.1 E_3_14_2.2.2 = true := by decide +kernel
+    E_3_14_2.1 false (samePerms.contains E_3_14_2.1) E_3_14_2.2.1 E_3_14_2.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_3_14_3 : PEnt := ([1, 3, 2, 0, 4], none,
   [.signedAdd 16 [0, 6] (some (0, 1, 2)) 2 6 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 13], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], [7]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [2]]⟩, ⟨(some 1), 3, 65, [[]]⟩],
@@ -75,7 +82,7 @@ def E_3_14_3 : PEnt := ([1, 3, 2, 0, 4], none,
     .signedAdd 10 [0, 9] (some (3, 0, 0)) 0 5 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 7], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 4, 63, [[]]⟩],
     .signedEnd 14 [0, 9] none ⟨⟨[1, 0], [[], [7, 12]]⟩, ⟨[0, 1], [[2, 9], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_3_14_3 : checkPairCase (survO.getD 3 default).2.2 (survO.getD 14 default).2.2
-    E_3_14_3.1 false (samePerms.contains E_3_14_3.1) E_3_14_3.2.1 E_3_14_3.2.2 = true := by decide +kernel
+    E_3_14_3.1 false (samePerms.contains E_3_14_3.1) E_3_14_3.2.1 E_3_14_3.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_3_14_4 : PEnt := ([2, 4, 0, 1, 3], none,
   [.signedAdd 4 [0, 7] (some (0, 4, 1)) 4 3 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [3]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩⟩ [⟨(some 1), 4, 64, [[]]⟩],
@@ -130,7 +137,7 @@ def E_3_14_4 : PEnt := ([2, 4, 0, 1, 3], none,
     .signedAdd 2 [3, 15] (some (2, 1, 2)) 2 2 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [10]]⟩, ⟨[], []⟩, ⟨[0, 1], [[32], []]⟩, ⟨[0, 1], [[1], []]⟩⟩ [⟨(some 1), 6, 65, [[]]⟩],
     .signedEnd 2 [3, 17] none ⟨⟨[0, 1], [[], [13]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [18]]⟩, ⟨[0, 1], [[32], []]⟩, ⟨[0, 1], [[1], []]⟩⟩])
 theorem V_3_14_4 : checkPairCase (survO.getD 3 default).2.2 (survO.getD 14 default).2.2
-    E_3_14_4.1 false (samePerms.contains E_3_14_4.1) E_3_14_4.2.1 E_3_14_4.2.2 = true := by decide +kernel
+    E_3_14_4.1 false (samePerms.contains E_3_14_4.1) E_3_14_4.2.1 E_3_14_4.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_3_14_5 : PEnt := ([4, 2, 0, 1, 3], none,
   [.signedAdd 16 [0, 6] (some (0, 1, 2)) 2 7 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 13], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], [7]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [3]]⟩, ⟨(some 1), 3, 65, [[]]⟩],
@@ -144,12 +151,11 @@ def E_3_14_5 : PEnt := ([4, 2, 0, 1, 3], none,
     .signedAdd 20 [0, 10] none 0 8 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 17], [6]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 5, 64, [[]]⟩],
     .signedEnd 20 [0, 10] (some (0, 1, 2)) ⟨⟨[1, 0], [[], [17, 7, 16]]⟩, ⟨[0, 1], [[2, 17], [6]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_3_14_5 : checkPairCase (survO.getD 3 default).2.2 (survO.getD 14 default).2.2
-    E_3_14_5.1 false (samePerms.contains E_3_14_5.1) E_3_14_5.2.1 E_3_14_5.2.2 = true := by decide +kernel
+    E_3_14_5.1 false (samePerms.contains E_3_14_5.1) E_3_14_5.2.1 E_3_14_5.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def C_3_14 : List PEnt := [E_3_14_0, E_3_14_1, E_3_14_2, E_3_14_3, E_3_14_4, E_3_14_5]
 
-theorem C_3_14_cov : covB (survO.getD 3 default).1 (survO.getD 14 default).1 (survO.getD 3 default).2.2 (survO.getD 14 default).2.2 C_3_14 = true := by
-  decide +kernel
+theorem C_3_14_cov : covB (survO.getD 3 default).1 (survO.getD 14 default).1 (survO.getD 3 default).2.2 (survO.getD 14 default).2.2 C_3_14 = true := P20.Fast202.covB_fast (by decide +kernel)
 
 theorem C_3_14_valid : ValidP (survO.getD 3 default).2.2 (survO.getD 14 default).2.2 C_3_14 := by
   intro c hc

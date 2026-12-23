@@ -1,5 +1,10 @@
-import P20.Midpoint.Cuts
-import P20.Midpoint.Extract
+module
+
+public import P20.Midpoint.Cuts
+public import P20.Midpoint.Extract
+
+@[expose] public section
+
 namespace P20.NS
 set_option maxHeartbeats 1600000
 set_option maxRecDepth 6000

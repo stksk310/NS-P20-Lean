@@ -1,5 +1,9 @@
-import P20.NonAS.Aligned.WalkAtoms116N
-import P20.NonAS.Aligned.GClose116N
+module
+
+public import P20.NonAS.Aligned.WalkAtoms116N
+public import P20.NonAS.Aligned.GClose116N
+
+@[expose] public section
 
 /-!
 # E116N: `gcd(k, c) = 1` in the η=F aligned case

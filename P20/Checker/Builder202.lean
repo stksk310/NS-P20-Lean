@@ -1,4 +1,8 @@
-import P20.Checker.Chk202
+module
+
+public import P20.Checker.Chk202
+
+@[expose] public section
 
 /-!
 # E202N Builder202: Pure Executable Case Builders, Bitmask Ops, and Enumerators

@@ -1,4 +1,9 @@
-import P20.MissingColour.Pivots
+module
+
+public import P20.MissingColour.Pivots
+
+@[expose] public section
+
 namespace P20.NS
 def rel5 (A B : Ix5 → Nat) (t : Plane5) : Plane5 := fun i =>
   t (i+4)*A (i+4)+t (i+3)*B (i+3)-t i
@@ -68,7 +73,7 @@ theorem remLarge (y : S.Wheel x p) (hp : S.P p) (mid : S.Mid p)
   have eq : t=lin5 m f 1 z := by
     funext i
     simp only [lin5,Int.one_mul]
-    exact (Int.ediv_add_emod _ _).symm
+    exact (Int.mul_ediv_add_emod _ _).symm
   have zero : m≠0 := by omega
   have non (i) : 0≤z i := Int.emod_nonneg _ zero
   have g (i) : rel5 A B z i=m*u i := by

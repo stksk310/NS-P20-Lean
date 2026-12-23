@@ -1,4 +1,9 @@
-import P20.SingleCell.FormDE123
+module
+
+public import P20.SingleCell.FormDE123
+
+@[expose] public section
+
 /-!
 # E127Q Q1_127: data of S24 and §1 (common comparisons, five equalities)
 

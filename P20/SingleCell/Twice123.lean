@@ -1,6 +1,11 @@
-import P20.SingleCell.MidBridge123
-import P20.SingleCell.Single123
-import P20.MissingColour.Extra107
+module
+
+public import P20.SingleCell.MidBridge123
+public import P20.SingleCell.Single123
+public import P20.MissingColour.Extra107
+
+@[expose] public section
+
 /-!
 # E123A Twice123: connection theorem for AfterTwo `twice` (E120-T)
 

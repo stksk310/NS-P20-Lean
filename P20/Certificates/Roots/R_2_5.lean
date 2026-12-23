@@ -1,4 +1,9 @@
-import P20.Certificates.Index.Keys138
+module
+
+public import P20.Certificates.Index.Keys138
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138

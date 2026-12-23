@@ -1,4 +1,9 @@
-import P20.Rectangle.Shapes.Gate108
+module
+
+public import P20.Rectangle.Shapes.Gate108
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b x y c : Int} {k l i j d e r v : Nat}
 def End108 (a x y : Int) (d : Nat) := First (fun i => S.mem (mult x i+y-a)) d

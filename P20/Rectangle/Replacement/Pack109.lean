@@ -1,4 +1,9 @@
-import P20.Rectangle.Replacement.Fits109
+module
+
+public import P20.Rectangle.Replacement.Fits109
+
+@[expose] public section
+
 namespace P20.NS
 variable {K L r i j h u v t U V T : Nat}
 

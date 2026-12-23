@@ -1,4 +1,9 @@
-import P20.MissingColour.MidBound
+module
+
+public import P20.MissingColour.MidBound
+
+@[expose] public section
+
 namespace P20.NS
 abbrev Plane5 := Ix5 → Int
 def lin5 (a : Int) (u : Plane5) (b : Int) (v : Plane5) : Plane5 :=

@@ -1,4 +1,9 @@
-import P20.TwoColour.Reduce139
+module
+
+public import P20.TwoColour.Reduce139
+
+@[expose] public section
+
 /-!
 # E145B override for the module `MidTwo128` (shortenings S5 and S13)
 

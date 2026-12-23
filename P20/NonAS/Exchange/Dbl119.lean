@@ -1,4 +1,9 @@
-import P20.NonAS.Exchange.Two119
+module
+
+public import P20.NonAS.Exchange.Two119
+
+@[expose] public section
+
 namespace P20.NS
 open P20.Herzog
 variable (S : NS) {c k g a b d : Int}

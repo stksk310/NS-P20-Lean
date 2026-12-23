@@ -1,4 +1,9 @@
-import P20.NonAS.Exchange.Three119
+module
+
+public import P20.NonAS.Exchange.Three119
+
+@[expose] public section
+
 namespace P20.Herzog
 
 /-! Fiber of a capped level (E10 Doc 15 §2, without slot positions).

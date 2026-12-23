@@ -1,5 +1,10 @@
-import P20.Assembly.Rest129
-import P20.Assembly.Final126N
+module
+
+public import P20.Assembly.Rest129
+public import P20.Assembly.Final126N
+
+@[expose] public section
+
 /-!
 # E129T Goal129: P20 from twice, nn, mn
 

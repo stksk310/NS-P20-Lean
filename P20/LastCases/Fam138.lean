@@ -1,5 +1,10 @@
-import P20.LastCases.Real138
-import P20.Checker.Bridge202
+module
+
+public import P20.LastCases.Real138
+public import P20.Checker.Bridge202
+
+@[expose] public section
+
 /-!
 # E138N Fam138: the real support table, splits and cover words of a one-mark-one-edge colour
 

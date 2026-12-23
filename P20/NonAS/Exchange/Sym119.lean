@@ -1,4 +1,9 @@
-import P20.NonAS.Exchange.Disp119
+module
+
+public import P20.NonAS.Exchange.Disp119
+
+@[expose] public section
+
 namespace P20.Herzog
 
 /-! The symmetric (complete-intersection) residual semigroup.  If the critical
@@ -40,7 +45,7 @@ theorem pureFace {a b d ra rb x y : Int} (ha : 0<a) (hb : 0<b)
     (ca : Crit a b d ra) (e : ra*a=rb*b) (h : x*a+y*b=0) :
     ∃ M : Int, x=M*ra ∧ y=-(M*rb) := by
   have r0 := ca.1
-  have q := Int.emod_add_ediv x ra
+  have q := Int.emod_add_mul_ediv x ra
   have x0 := Int.emod_nonneg x (show ra≠0 by omega)
   have x1 := Int.emod_lt_of_pos x r0
   refine ⟨x/ra,?_,?_⟩
@@ -91,7 +96,7 @@ theorem zMult {a b d ra rb rd γ ε x y z : Int} (ha : 0<a) (hb : 0<b) (hd : 0<d
     (ed : rd*d=γ*a+ε*b) (h : x*a+y*b+z*d=0) : ∃ m : Int, z=m*rd := by
   have r0 := cd.1
   have rb0 := cb.1
-  have q := Int.emod_add_ediv z rd
+  have q := Int.emod_add_mul_ediv z rd
   have z0 := Int.emod_nonneg z (show rd≠0 by omega)
   have z1 := Int.emod_lt_of_pos z r0
   refine ⟨z/rd,?_⟩
@@ -109,7 +114,7 @@ theorem zMult {a b d ra rb rd γ ε x y z : Int} (ha : 0<a) (hb : 0<b) (hd : 0<d
   -- reduce the b-coefficient below C_b
   generalize hX : -x-(z/rd)*γ = X at E1
   generalize hY : -y-(z/rd)*ε = Y at E1
-  have qY := Int.emod_add_ediv Y rb
+  have qY := Int.emod_add_mul_ediv Y rb
   have y0 := Int.emod_nonneg Y (show rb≠0 by omega)
   have y1 := Int.emod_lt_of_pos Y rb0
   have E2 : (z%rd)*d = (X+(Y/rb)*ra)*a+(Y%rb)*b := by

@@ -1,4 +1,9 @@
-import P20.ThreeInput.DPath115
+module
+
+public import P20.ThreeInput.DPath115
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -126,7 +131,7 @@ theorem mmCol115 (t : S.LargeAS l g) (nc : S.NoCross) (hp : S.P p) {u w : Int}
   have nn (q : Int) : 0≤S.surplus113 g q := by
     unfold surplus113
     have u := totLe (l:=g) (w:=fun _ => 0) (v:=fun k => max 0 (S.val113 g q k-4))
-      (fun _ _ => by dsimp only;omega)
+      (fun _ _ => by omega)
     rw [totConst,Int.zero_mul] at u
     exact u
   have pos : 1≤num g (S.exclusive113 p) := by

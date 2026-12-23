@@ -1,5 +1,10 @@
-import P20.SingleCell.Pure123
-import P20.SingleCell.Sound123
+module
+
+public import P20.SingleCell.Pure123
+public import P20.SingleCell.Sound123
+
+@[expose] public section
+
 /-! A real configuration of the E88 setting gives a valid realised selection of its table. -/
 namespace P20.Chk
 open P20 P20.NS
@@ -179,7 +184,7 @@ theorem row0Coef (sw : List Nat) (hs : sw ∈ [[1]]) (_cs : List Int)
       List.mem_cons, List.mem_nil_iff, or_false] at hc
     subst hc
     have h1 := hp (X : Int) (by simp [coefs])
-    simp only [coefs, List.map_cons, List.map_nil, List.getD_cons_succ, List.getD_cons_zero] at h1
+    try simp only [coefs, List.map_cons, List.map_nil, List.getD_cons_succ, List.getD_cons_zero] at h1
     apply Classical.byContradiction; intro hlt
     have X1 : X = 1 := by omega
     have only : ∀ d, d < 5 → bget (posRow A X I J K) d = true → d = 1 := by

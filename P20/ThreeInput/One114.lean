@@ -1,4 +1,9 @@
-import P20.ThreeInput.Twin114
+module
+
+public import P20.ThreeInput.Twin114
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical

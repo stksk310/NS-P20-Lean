@@ -1,9 +1,17 @@
-import P20.SingleCell.Single123
-import P20.TwoColour.Perm128
+module
+
+public import P20.SingleCell.Single123
+public import P20.TwoColour.Perm128
+
+@[expose] public section
+
 /-! E128: each single-cell colour yields an E89 colour (`Colour128`) on a kept selection,
     or a contradiction (family A, E123A `resS*`).  Selection 14 also yields `FormBData125`. -/
 namespace P20.Chk
 open P20 P20.NS
+
+set_option synthInstance.maxSize 10000
+set_option synthInstance.maxHeartbeats 0
 
 /-- `sel89` and `R33` agree up to the order of the words inside each cell. -/
 theorem selIff10 : ∀ u, u < 33 → ∀ r, r < 10 →

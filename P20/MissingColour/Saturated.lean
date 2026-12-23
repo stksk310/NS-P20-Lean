@@ -1,4 +1,9 @@
-import P20.MissingColour.RelationFive
+module
+
+public import P20.MissingColour.RelationFive
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {p : Int} {x t w : Plane5} {A B : Ix5 → Nat}
 
@@ -35,7 +40,7 @@ theorem relFaith (y : S.Wheel x p) (hp : S.P p) (mid : S.Mid p)
   let m : Int := ↑((t i).natAbs+1)
   have h := S.relDiv y hp mid r (t:=t) (w:=fun _ => 0) (k:=0) (m:=m)
     (by unfold m; omega) (by intro j; simp [eq]) (by simp [deg5,sum5]) i
-  exact Int.eq_zero_of_dvd_of_natAbs_lt_natAbs h (by unfold m; rw [Int.natAbs_ofNat]; omega)
+  exact Int.eq_zero_of_dvd_of_natAbs_lt_natAbs h (by unfold m; rw [Int.natAbs_natCast]; omega)
 
 theorem saturatedWheel (y : S.Wheel x p) (hp : S.P p) (mid : S.Mid p)
     (r : WheelRows x p A B) {k : Int} (e : deg5 x w=k*p) :

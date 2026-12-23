@@ -1,4 +1,9 @@
-import P20.Rectangle.Flat.Weight113
+module
+
+public import P20.Rectangle.Flat.Weight113
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -47,7 +52,7 @@ theorem pureBound113 (t : S.LargeAS l g) (hp : S.P p) (mi : i∈g)
     (v:=S.weight113 p i) (by
       intro j _
       unfold weight113
-      dsimp only
+      try dsimp only
       have := bitBounds (S.P (p+i-j))
       have := bitBounds (j=p+i-(S.F-p))
       by_cases a : i=j

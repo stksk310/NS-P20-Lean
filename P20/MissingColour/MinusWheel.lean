@@ -1,4 +1,9 @@
-import P20.MissingColour.Envelope
+module
+
+public import P20.MissingColour.Envelope
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {p v h : Int} {x : Ix5 → Int} {A B : Ix5 → Nat}
 

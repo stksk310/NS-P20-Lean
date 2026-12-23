@@ -1,4 +1,9 @@
-import P20.Rectangle.Replacement.Pack109
+module
+
+public import P20.Rectangle.Replacement.Pack109
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b x y c p q : Int} {K L r i j h w u v t U V T : Nat}
 

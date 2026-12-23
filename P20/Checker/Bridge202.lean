@@ -1,5 +1,9 @@
-import P20.Checker.Builder202
-import P20.Checker.Sound202
+module
+
+public import P20.Checker.Builder202
+public import P20.Checker.Sound202
+
+@[expose] public section
 
 /-!
 # E202N Bridge202: Soundness of `Builder202.checkSingleCase` and `Builder202.checkPairCase`
@@ -572,7 +576,7 @@ theorem computeSupport20_sound {S : NS} {a x i j k p q r s : Int}
       simp only [pfOf4, atomOf] at hu ⊢; rw [← hpar]; exact hu)
     have h2b := updLo _ _ 15 _ h2a (by omega) (fun z hz hb => by
       have hu := h1.2.2.2.1 7 (by omega) z hz hb
-      simp only [pfOf4, atomOf] at hu ⊢; rw [← hqis]; exact hu)
+      simp only [pfOf4, atomOf] at hu ⊢; show S.Uses (s + a) _; rw [← hqis]; exact hu)
     have h2c := updHiAnd _ _ 12 _ h2b (by omega) (fun z hz hu => by
       apply h1.2.2.2.2 0 (by omega) z hz
       simp only [pfOf4, atomOf] at hu ⊢; rw [hpar]; exact hu)
@@ -2062,6 +2066,8 @@ theorem checkSingleCase_sound {S : NS} {a x i j k p q r s : Int}
         rw [hlay, hinp]
         refine ⟨by change c % 5 < 5; omega, ?_⟩
         dsimp only [val]
+        show pfOf4 p q r s (c / 5) + atomOf a x i j k (c % 5) =
+          v0Val _ * _ + v1Val _ * _ + v2Val _ * _ + v3Val _ * _ + v4Val _ * _
         rw [h0R idx _ hidxLt hv0, h1R idx _ hidxLt hv1, h2R idx _ hidxLt hv2,
             h3R idx _ hidxLt hv3, h4R idx _ hidxLt hv4]
         simpa [atomOf] using hveq
@@ -2632,7 +2638,7 @@ private theorem buildPairAxis_sound {S : NS} {a x i j k p q r s u v : Int}
               have hhcEq : hc = bitOf cEx := by
                 simp only [hc, hi, pairHiMask, hex, hcEq]
                 rw [List.append_assoc, getAtD_append_right _ _ _ _ (by simp [hw20Len, Nat.add_eq])]
-                rw [show Nat.add 20 tEx - (words20.map wordsUnion).length = tEx by simp [hw20Len, Nat.add_eq]; omega]
+                rw [show Nat.add 20 tEx - (words20.map wordsUnion).length = tEx by simp [hw20Len, Nat.add_eq] <;> omega]
                 rw [getAtD_append_left _ _ _ _ (by rw [length_setAt]; simp; omega)]
                 simp [getAtD, getAt_setAt_self [30, 29, 27, 23, 15] tEx (bitOf cEx) (by simp; omega)]
               have hpop1 : maskPop hc = 1 := by
@@ -2882,7 +2888,7 @@ private theorem buildPairAxis_sound {S : NS} {a x i j k p q r s u v : Int}
   have hres := hgo 0 raw 2 [] [⟨BETA, ZERO, Nat.add OFF 1⟩] valZ0
     (fun j _ => by simp) rfl (by omega) (by simp [valZ0, ZERO, BETA]) (by simp [valZ0, BETA])
     (fun idx _ h => by omega) (fun idx _ h => by omega) hinitE
-  simpa only [Nat.zero_add] using hres
+  simp only [Nat.zero_add] at hres; exact hres
 
 /-- **Master 2-Colour Pair & Tail Soundness Theorem**:
     If `S` realizes a 2-colour pair or tail (`PairRealized`) and `checkPairCase` returns `true`,
@@ -3009,6 +3015,8 @@ theorem checkPairCase_sound {S : NS} {a x i j k p q r s u v : Int}
       rw [hlay, hinp]
       refine ⟨by change c % 5 < 5; omega, ?_⟩
       dsimp only [val]
+      show pfOf6 p q r s u v (c / 5) + atomOf a x i j k (c % 5) =
+          v0Val _ * _ + v1Val _ * _ + v2Val _ * _ + v3Val _ * _ + v4Val _ * _
       rw [h0R idx _ hidxLt hv0, h1R idx _ hidxLt hv1, h2R idx _ hidxLt hv2,
           h3R idx _ hidxLt hv3, h4R idx _ hidxLt hv4]
       simpa [atomOf] using hveq
@@ -3059,7 +3067,7 @@ theorem checkPairCase_sound {S : NS} {a x i j k p q r s u v : Int}
             have hval4 : getAtD hi (20 + h) 31 = getAtD (setAt [30, 29, 27, 23, 15] tEx (bitOf cEx)) h 31 := by
               simp only [hi, pairHiMask, hex]
               rw [List.append_assoc, getAtD_append_right _ _ _ _ (by simp [hw20Len])]
-              rw [show 20 + h - (words20.map wordsUnion).length = h by simp [hw20Len]; omega]
+              rw [show 20 + h - (words20.map wordsUnion).length = h by simp [hw20Len] <;> omega]
               exact getAtD_append_left _ _ _ _ (by rw [length_setAt]; simp; omega)
             rw [hval4] at hbitF
             by_cases hht : h = tEx
@@ -3087,7 +3095,7 @@ theorem checkPairCase_sound {S : NS} {a x i j k p q r s u v : Int}
               rw [List.append_assoc, getAtD_append_right _ _ _ _ (by simp [hw20Len]; omega)]
               rw [show 25 + h - (words20.map wordsUnion).length = 5 + h by simp [hw20Len]; omega]
               rw [getAtD_append_right _ _ _ _ (by rw [length_setAt]; simp)]
-              rw [show 5 + h - (setAt [30, 29, 27, 23, 15] tEx (bitOf cEx)).length = h by rw [length_setAt]; simp; omega]
+              rw [show 5 + h - (setAt [30, 29, 27, 23, 15] tEx (bitOf cEx)).length = h by rw [length_setAt]; simp <;> omega]
             rw [hval5] at hbitF
             by_cases hhc : h = cEx
             · subst hhc

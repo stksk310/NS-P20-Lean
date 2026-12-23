@@ -1,3 +1,8 @@
+module
+
+
+@[expose] public section
+
 namespace P20.Herzog
 
 /-! Herzog's three relations for three positive integers (E10 §4.1), as a

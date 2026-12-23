@@ -1,4 +1,9 @@
-import P20.Owned.Own120
+module
+
+public import P20.Owned.Own120
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -73,7 +78,7 @@ theorem defect120 (t : S.LargeAS l g) (hp : S.P p) :
     have c := totEq (l:=g) (w:=fun j => bit (S.Uses (p+i) j) + bit (S.Uses (S.F-p+j) i) +
         bit (j ≠ i ∧ S.P (p+i-j))) (v:=fun j => 1 - bit (j=i)) (by
       intro j _
-      dsimp only
+      try dsimp only
       by_cases d : j = i
       · rw [d, miss (S.noLoop hp.1 i), miss (S.noLoop hq.1 i), miss (fun h => h.1 rfl), hit rfl]
         rfl
@@ -96,7 +101,7 @@ theorem defect120 (t : S.LargeAS l g) (hp : S.P p) :
         tot g (fun i => tot g (fun j => bit (S.Uses (p+i) j))) +
         tot g (fun i => tot g (fun j => bit (S.Uses (S.F-p+j) i))) +
         tot g (fun i => tot g (fun j => bit (j ≠ i ∧ S.P (p+i-j)))) := by
-      rw [← totAdd, ← totAdd]; apply totEq; intro i _; dsimp only; rw [totAdd, totAdd]
+      rw [← totAdd, ← totAdd]; apply totEq; intro i _; rw [totAdd, totAdd]
     have sw := totSwap g g (fun i j => bit (S.Uses (S.F-p+j) i))
     rw [e1, sw]; rfl
   have rows := totEq (l:=g) (w:=fun i => (S.occ g (p+i) + bit (S.pureReturn p i)) +
@@ -106,7 +111,7 @@ theorem defect120 (t : S.LargeAS l g) (hp : S.P p) :
       have hi := (t.atoms i).mp mi
       have a := S.rowBit120 t hp hi
       have b := S.rowBit120 t hq hi
-      dsimp only; omega)
+      omega)
   rw [totAdd, totAdd, totAdd, totAdd, totConst, t.len] at rows
   rw [split] at all
   rw [totAdd g (fun i => bit (S.pureReturn p i)) (fun i => bit (S.pureReturn (S.F-p) i)),

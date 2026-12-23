@@ -1,6 +1,11 @@
-import P20.TwoColour.Disp134
-import P20.Certificates.Index.PairCAll139
-import P20.SingleCell.FormBB125
+module
+
+public import P20.TwoColour.Disp134
+public import P20.Certificates.Index.PairCAll139
+public import P20.SingleCell.FormBB125
+
+@[expose] public section
+
 /-! E139 (S13): two non-midpoint single-cell colours whose empty columns (as named by
     `colour134`) are the same column are excluded by the E89 certificates of `keepC` pairs. -/
 namespace P20.Chk

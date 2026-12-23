@@ -1,28 +1,33 @@
-import P20.Certificates.Index.Idx138
-import P20.Certificates.Cover.V_0
-import P20.Certificates.Cover.V_1
-import P20.Certificates.Cover.V_2
-import P20.Certificates.Cover.V_3
-import P20.Certificates.Cover.V_4
-import P20.Certificates.Cover.V_5
-import P20.Certificates.Cover.V_6
-import P20.Certificates.Cover.V_7
-import P20.Certificates.Cover.V_8
-import P20.Certificates.Cover.V_9
-import P20.Certificates.Cover.V_10
-import P20.Certificates.Cover.V_11
-import P20.Certificates.Cover.V_12
-import P20.Certificates.Cover.V_13
-import P20.Certificates.Cover.V_14
-import P20.Certificates.Cover.V_15
-import P20.Certificates.Cover.V_16
-import P20.Certificates.Cover.V_17
-import P20.Certificates.Cover.V_18
-import P20.Certificates.Cover.V_19
-import P20.Certificates.Cover.V_20
-import P20.Certificates.Cover.V_21
-import P20.Certificates.Cover.V_22
-import P20.Certificates.Cover.V_23
+module
+
+public import P20.Certificates.Index.Idx138
+public import P20.Certificates.Cover.V_0
+public import P20.Certificates.Cover.V_1
+public import P20.Certificates.Cover.V_2
+public import P20.Certificates.Cover.V_3
+public import P20.Certificates.Cover.V_4
+public import P20.Certificates.Cover.V_5
+public import P20.Certificates.Cover.V_6
+public import P20.Certificates.Cover.V_7
+public import P20.Certificates.Cover.V_8
+public import P20.Certificates.Cover.V_9
+public import P20.Certificates.Cover.V_10
+public import P20.Certificates.Cover.V_11
+public import P20.Certificates.Cover.V_12
+public import P20.Certificates.Cover.V_13
+public import P20.Certificates.Cover.V_14
+public import P20.Certificates.Cover.V_15
+public import P20.Certificates.Cover.V_16
+public import P20.Certificates.Cover.V_17
+public import P20.Certificates.Cover.V_18
+public import P20.Certificates.Cover.V_19
+public import P20.Certificates.Cover.V_20
+public import P20.Certificates.Cover.V_21
+public import P20.Certificates.Cover.V_22
+public import P20.Certificates.Cover.V_23
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138

@@ -1,4 +1,9 @@
-import P20.Owned.Identity117
+module
+
+public import P20.Owned.Identity117
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -18,7 +23,7 @@ theorem rowPair120 (t : S.LargeAS l g) (nc : S.NoCross) (hp : S.P p) (mi : i∈g
   have c := totLe (l:=g) (w:=fun j => bit (S.Fill p i j)+bit (S.Fill (S.F-p) j i))
       (v:=fun j => 1-bit (j=i)-bit (j=j0)) (by
     intro j mj
-    dsimp only
+    try dsimp only
     by_cases d : j=i
     · subst j
       rw [miss (S.fillDiag120 hp i),miss (S.fillDiag120 hq i),hit (Eq.refl i),miss ne.symm]
@@ -45,7 +50,7 @@ theorem rowPairLe120 (t : S.LargeAS l g) (nc : S.NoCross) (hp : S.P p) (mi : i�
   have c := totLe (l:=g) (w:=fun j => bit (S.Fill p i j)+bit (S.Fill (S.F-p) j i))
       (v:=fun j => 1-bit (j=i)) (by
     intro j mj
-    dsimp only
+    try dsimp only
     by_cases d : j=i
     · subst j
       rw [miss (S.fillDiag120 hp i),miss (S.fillDiag120 hq i),hit (Eq.refl i)]

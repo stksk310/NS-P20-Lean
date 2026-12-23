@@ -1,4 +1,10 @@
-import P20.LastCases.Cert138
+module
+
+public import P20.LastCases.Cert138
+public import P20.Fast.Groups
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -47,6 +53,6 @@ def G_605 : List Group := [
     (256, [[2],[17,24],[9],[18],[4],[24],[4],[10],[1,16],[5]], 0, [.cancel [4, 7] [5, 10] (.zeroEnd ⟨4, false, ⟨[1, 0], [[], [8, 4]]⟩⟩ (.oneNegNoB 4 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[5], []]⟩, ⟨[1, 0], [[], [6, 3]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩⟩ ⟨[0, 2, 1], [[3], [], [9]]⟩))]),
     (0, [[2],[17,24],[9],[18],[4],[24],[4],[10],[17],[5]], 0, [.cancel [5, 6] [0, 7] (.zeroEnd ⟨1, false, ⟨[0, 1], [[1], []]⟩⟩ (.oneNegNoB 1 ⟨⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[1, 0], [[2, 7], []]⟩, ⟨[0, 1], [[], [4]]⟩, ⟨[0, 1], [[], [4]]⟩⟩ ⟨[1, 2, 0], [[], [], [3]]⟩))])])]
 
-theorem G_605_ok : groupOK false G_605 = true := by decide +kernel
+theorem G_605_ok : groupOK false G_605 = true := P20.Fast202.groupK_sound (by decide +kernel)
 
 end P20.E138

@@ -1,5 +1,9 @@
-import P20.NonAS.Aligned.Sigma116N
-import P20.NonAS.Aligned.Walk125
+module
+
+public import P20.NonAS.Aligned.Sigma116N
+public import P20.NonAS.Aligned.Walk125
+
+@[expose] public section
 
 /-!
 # E116N: bridge from the walk model (modulus `k`) to `NoWrap` (E122F checkpoint 08 §3)

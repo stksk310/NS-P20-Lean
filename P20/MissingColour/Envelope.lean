@@ -1,4 +1,9 @@
-import P20.MissingColour.WheelEntry
+module
+
+public import P20.MissingColour.WheelEntry
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {p v : Int} {x : Ix5 → Int} {A B Z : Ix5 → Nat}
 def sum5 (w : Ix5 → Int) := w 0+w 1+w 2+w 3+w 4

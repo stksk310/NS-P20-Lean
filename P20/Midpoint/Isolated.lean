@@ -1,5 +1,10 @@
-import P20.Midpoint.Route
-import P20.Midpoint.Last
+module
+
+public import P20.Midpoint.Route
+public import P20.Midpoint.Last
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS)
 variable {f a x i j k : Int}

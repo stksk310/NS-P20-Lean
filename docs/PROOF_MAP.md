@@ -21,6 +21,7 @@ type at least six. The remaining case is separate and does not use this assumpti
 | `Owned` | the counting identity; every colour owns a column | `identity117`, `owned120` |
 | `SingleCell`, `TwoColour` | each non-midpoint colour occurs in at least two columns | `twiceOfCore128` |
 | `Checker` | certificate checker and its soundness | `checkTrace_sound` |
+| `Fast` | faster versions of the certificate checkers; if they accept, the original checkers accept | `singleK_sound`, `pairK_sound`, `partK_sound`, `midsK_sound`, `covM_fast` |
 | `LastCases` | colours with few entries, without and with a midpoint | `nn129`, `mn129` |
 | `NonAS/Aligned` | not almost symmetric, common label | `alignedVisible116N` |
 | `NonAS/Exchange` | not almost symmetric, no common label | `exchangeCase119` |

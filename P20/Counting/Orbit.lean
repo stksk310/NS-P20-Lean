@@ -1,4 +1,9 @@
-import P20.Counting.Columns
+module
+
+public import P20.Counting.Columns
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 variable (S : NS) {g : List Int} {p h : Int}

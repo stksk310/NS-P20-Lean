@@ -1,4 +1,9 @@
-import P20.Midpoint.Central
+module
+
+public import P20.Midpoint.Central
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS)
 

@@ -1,4 +1,9 @@
-import P20.SingleCell.ResidForms140
+module
+
+public import P20.SingleCell.ResidForms140
+
+@[expose] public section
+
 /-!
 # E140R override for the module `ResidForms123` (shortening S15)
 

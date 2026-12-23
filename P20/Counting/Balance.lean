@@ -1,4 +1,9 @@
-import P20.Counting.Orbit
+module
+
+public import P20.Counting.Orbit
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical

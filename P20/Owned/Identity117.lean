@@ -1,4 +1,9 @@
-import P20.Owned.Rigid117
+module
+
+public import P20.Owned.Rigid117
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -196,7 +201,7 @@ theorem orbitPaid117 (t : S.LargeAS l g) (hp : S.P p) :
   rw [if_neg mid,←totAdd]
   apply totLe
   intro z mz
-  dsimp only
+  try dsimp only
   have := bitBounds (S.exclusive113 p z)
   have hz := (t.atoms _).mp mz
   rcases S.paidOne113 t hp hz with no|⟨h0,le,h,i,e,u⟩

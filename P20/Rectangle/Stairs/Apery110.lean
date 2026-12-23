@@ -1,4 +1,9 @@
-import P20.Rectangle.Stairs.Layers110
+module
+
+public import P20.Rectangle.Stairs.Layers110
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b c x y z w p q : Int} {k l u v i j n I J N d e h m M : Nat}
 
@@ -19,7 +24,7 @@ theorem apResidue110 (hb : S.Atom b) (hr : 0≤z) (lt : z<b) :
     exact t
   have r0 : (w.toNat:Int)=w := by omega
   obtain ⟨n,⟨m,r⟩,low⟩ := least (fun n => S.mem (n:Int) ∧ (n:Int)%b=z) w.toNat
-    (by dsimp only;rw [r0];exact ⟨S.tail high,er⟩)
+    (by rw [r0];exact ⟨S.tail high,er⟩)
   refine ⟨n,⟨m,?_⟩,r⟩
   intro g
   have := S.pos g

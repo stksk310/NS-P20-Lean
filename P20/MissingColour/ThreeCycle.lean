@@ -1,4 +1,9 @@
-import P20.MissingColour.Directed
+module
+
+public import P20.MissingColour.Directed
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b c i j k p : Int}
 theorem cyclePacket (f : S.Frame a b i j k) (hp : S.PF p)

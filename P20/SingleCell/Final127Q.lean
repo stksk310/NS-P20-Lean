@@ -1,5 +1,9 @@
-import P20.SingleCell.Q3_127
-import P20.SingleCell.Q2_127
+module
+
+public import P20.SingleCell.Q3_127
+public import P20.SingleCell.Q2_127
+
+@[expose] public section
 
 /-! # Final127Q: E98-Q (selection S24) is impossible. -/
 

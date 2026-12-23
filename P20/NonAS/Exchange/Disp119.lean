@@ -1,4 +1,9 @@
-import P20.NonAS.Exchange.End119
+module
+
+public import P20.NonAS.Exchange.End119
+
+@[expose] public section
+
 namespace P20.Herzog
 
 /-- Nonsymmetric Herzog data for the ordered residual triple `(a,b,d)`. -/

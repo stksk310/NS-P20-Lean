@@ -1,4 +1,9 @@
-import P20.SingleCell.Schema125
+module
+
+public import P20.SingleCell.Schema125
+
+@[expose] public section
+
 /-!
 # E123A FormDE123: E95-D (S11, S12, S13) and E95-E (S32)
 

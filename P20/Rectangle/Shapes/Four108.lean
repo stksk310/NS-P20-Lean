@@ -1,4 +1,9 @@
-import P20.Rectangle.Shapes.Threshold108
+module
+
+public import P20.Rectangle.Shapes.Threshold108
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b x y c : Int} {k l d e R V T W i j r v s w t z u U : Nat}
 

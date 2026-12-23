@@ -1,4 +1,9 @@
-import P20.Statement.Textbook144
+module
+
+public import P20.Statement.Textbook144
+
+@[expose] public section
+
 /-!
 # Two concrete semigroups: the hypotheses of `P20.Goal` are satisfiable and both bounds are sharp
 

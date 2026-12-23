@@ -1,4 +1,9 @@
-import P20.Rectangle.Stairs.AxisCut110
+module
+
+public import P20.Rectangle.Stairs.AxisCut110
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b c x y z w p q : Int} {k l u v i j n I J N d e h m M : Nat}
 variable {R V T W r s H t B D Z U : Nat}

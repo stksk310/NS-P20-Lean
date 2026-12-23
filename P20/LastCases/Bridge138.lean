@@ -1,5 +1,10 @@
-import P20.LastCases.Single138
-import P20.Assembly.Rest129
+module
+
+public import P20.LastCases.Single138
+public import P20.Assembly.Rest129
+
+@[expose] public section
+
 /-!
 # E138N Bridge138: a thin colour with a shared column is a one-mark-one-edge `Setup`
 

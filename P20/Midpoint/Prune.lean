@@ -1,5 +1,10 @@
-import Lean.Elab.Tactic.Basic
-import Lean.Meta.Tactic.Clear
+module
+
+public meta import Lean.Elab.Tactic.Basic
+public meta import Lean.Meta.Tactic.Clear
+
+@[expose] public section
+
 open Lean Meta Elab Tactic
 /-- Discard irrelevant hypotheses before passing a short linear identity to omega.
     This changes only the local context and contributes no mathematical axioms. -/

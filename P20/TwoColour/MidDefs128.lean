@@ -1,5 +1,10 @@
-import P20.Certificates.Index.Sel128
-import P20.SingleCell.MidCell123
+module
+
+public import P20.Certificates.Index.Sel128
+public import P20.SingleCell.MidCell123
+
+@[expose] public section
+
 /-! E128: definitions for the E89 midpoint certificates (no semigroup content). -/
 namespace P20.Chk
 

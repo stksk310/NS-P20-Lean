@@ -1,4 +1,9 @@
-import P20.Reduction.MixedFive
+module
+
+public import P20.Reduction.MixedFive
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {p q : Int} {x y : Ix5 → Int} {l r u v : Ix5 → Nat}
 

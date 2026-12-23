@@ -1,0 +1,115 @@
+version: "v0.4"
+
+project:
+  name: "The type of five-generated nearly Gorenstein numerical semigroups"
+  description: >-
+    A numerical semigroup is a set of non-negative integers that contains 0, is closed under addition and
+    misses only finitely many non-negative integers. This formalization proves that a nearly Gorenstein
+    numerical semigroup with exactly five minimal generators has type at most five, where the type is the
+    number of pseudo-Frobenius numbers, and that it is almost symmetric whenever its type is five. So the
+    type is at most four when the semigroup is not almost symmetric. This answers a question of Moscariello
+    and Strazzanti, which is Problem 20 in the problem collection of Moscariello and Sammartano. The proof
+    combines counting arguments with finite case analyses, whose certificates are evaluated by the Lean kernel.
+  authors:
+    - "Keisuke Sato"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Keisuke Sato"
+
+classification:
+  arxiv: [math.AC, math.CO]
+  msc2020: ["20M14", "13H10", "20M25"]
+
+sources:
+  - title: "The type of five-generated nearly Gorenstein numerical semigroups: the result first presented by this formalization"
+    type: original-proof
+    relationship: other
+    authors: ["Keisuke Sato"]
+    id: "https://doi.org/10.5281/zenodo.25547083"
+    note: >-
+      Version 1.0.0 of this package (Lean 4.19.0), published on Zenodo on 23 December 2026. The present version has the
+      same proof, ported to a newer Lean.
+  - title: "Nearly Gorenstein vs almost Gorenstein affine monomial curves"
+    type: paper
+    relationship: background
+    authors: ["Alessio Moscariello", "Francesco Strazzanti"]
+    id: "https://doi.org/10.1007/s00009-021-01761-1"
+    location: "arXiv:2003.05391, Question 4.2"
+    note: "Asks the question that is answered here."
+    author_endorsement: "not-contacted"
+  - title: "Open problems on relations of numerical semigroups"
+    type: paper
+    relationship: background
+    authors: ["Alessio Moscariello", "Alessio Sammartano"]
+    id: "https://doi.org/10.1007/978-3-031-75326-8_16"
+    location: "arXiv:2406.00790, Problem 20"
+    note: "Lists the question as Problem 20. The statement and the definitions formalized here follow this source."
+    author_endorsement: "not-contacted"
+  - title: "Nearly Gorenstein numerical semigroups with five generators have bounded type"
+    type: paper
+    relationship: background
+    authors: ["Alessio Moscariello", "Francesco Strazzanti"]
+    id: "https://doi.org/10.1080/00927872.2025.2455457"
+    location: "arXiv:2501.08260"
+    note: "Earlier bound 40 for the type when the semigroup is not almost symmetric. It is not used in the proof."
+    author_endorsement: "not-contacted"
+  - title: "On the boundedness of the type of an almost Gorenstein monomial curve in A^5"
+    type: paper
+    relationship: background
+    authors: ["Alessio Moscariello"]
+    id: "https://doi.org/10.1080/00927872.2022.2131803"
+    location: "arXiv:2208.14100"
+    note: "Earlier bound 473 for the type in the almost symmetric case. It is not used in the proof."
+    author_endorsement: "not-contacted"
+
+related_formalizations: []
+
+status:
+  scope: >-
+    The complete statement of Problem 20 is proved, without further hypotheses. Nearly Gorenstein is the combinatorial
+    property M(S) ⊆ K(S) + (S − K(S)); its equivalence with the trace definition for the semigroup ring is not
+    formalized. The package also proves that the bounds 5 and 4 are attained (Textbook.Examples.sharp), but the compared
+    theorem does not include this.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: agent
+      models: ["ChatGPT and ChatGPT Codex (OpenAI)", "Claude (Anthropic)", "Google Antigravity"]
+      framework: "Codex, Claude Code and Google Antigravity"
+      tool_setup: >-
+        AI systems wrote the mathematical arguments, the Lean code and the programs that generate the certificates. The
+        port to Lean 4.37.1 and the faster certificate checkers were made with Claude. docs/PROVENANCE.md records which tool wrote which part.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "subscription-based"
+        hardware: "cloud containers and hosted models"
+      prompting_notes: "n/a"
+  notes: >-
+    The work is primarily AI-generated. The author selected the problem, set the direction and the priorities, and directed
+    and coordinated the systems. The author has not checked the proof in detail and does not claim to understand it in detail.
+
+fidelity:
+  divergences: >-
+    None known in the statement. The semigroup of all non-negative integers is included in the definition; it has
+    embedding dimension one, so the theorem does not concern it.
+
+review:
+  status: agent-reviewed
+  reviewers: ["ChatGPT (OpenAI)", "Claude (Anthropic)"]
+  notes: >-
+    ChatGPT reviewed version 1.0.0 of the package, and Claude compared the Lean statement with the two papers that pose the
+    problem. Claude also took part in writing the code. No human expert has reviewed the statement or the proof.
+
+alignment:
+  namespace: "Textbook"
+  statements:
+    - source: "Moscariello–Sammartano, Problem 20; Moscariello–Strazzanti, Question 4.2"
+      lean: "Textbook.type_le_five"
+      module: "Solution"
+      status: "proved"
+      note: "Type at most five, with equality only for almost symmetric semigroups."
+
+acknowledgements: "The Lean developers. The proof uses only core Lean and the standard library shipped with it."

@@ -1,4 +1,9 @@
-import P20.LastCases.PairReal138
+module
+
+public import P20.LastCases.PairReal138
+
+@[expose] public section
+
 /-!
 # E138N Bounds138: the central colour's cells lie within the bounds transferred from both colours
 -/

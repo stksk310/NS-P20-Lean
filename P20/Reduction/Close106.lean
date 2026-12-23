@@ -1,4 +1,9 @@
-import P20.Reduction.Triangle
+module
+
+public import P20.Reduction.Triangle
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 variable (S : NS) {p : Int} {g : List Int}

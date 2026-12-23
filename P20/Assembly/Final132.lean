@@ -1,6 +1,11 @@
-import P20.Assembly.Core132
-import P20.ThreeInput.Last115
-import P20.Assembly.Final129
+module
+
+public import P20.Assembly.Core132
+public import P20.ThreeInput.Last115
+public import P20.Assembly.Final129
+
+@[expose] public section
+
 /-!
 # E132C Final132: P20 from `nn` and `mn` only
 -/

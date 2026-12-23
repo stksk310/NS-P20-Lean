@@ -1,4 +1,11 @@
-import P20.LastCases.PairCov138
+module
+
+public import P20.LastCases.PairCov138
+public import P20.Fast.Groups
+public import P20.Fast.Cover
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -16,7 +23,7 @@ def E_4_6_0 : PEnt := ([2, 1, 0, 3, 4], none,
     .signedAdd 11 [0, 10] (some (3, 0, 0)) 0 5 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 7], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 4, 63, [[]]⟩],
     .signedEnd 15 [0, 10] (some (3, 0, 3)) ⟨⟨[0, 1], [[], [4]]⟩, ⟨[0, 1], [[2, 10], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_4_6_0 : checkPairCase (survO.getD 4 default).2.2 (survO.getD 6 default).2.2
-    E_4_6_0.1 false (samePerms.contains E_4_6_0.1) E_4_6_0.2.1 E_4_6_0.2.2 = true := by decide +kernel
+    E_4_6_0.1 false (samePerms.contains E_4_6_0.1) E_4_6_0.2.1 E_4_6_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_4_6_1 : PEnt := ([2, 1, 0, 4, 3], none,
   [.signedAdd 3 [0, 1] (some (3, 2, 0)) 3 4 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[1], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 67, [[], [1]]⟩, ⟨(some 1), 2, 66, [[]]⟩],
@@ -24,17 +31,16 @@ def E_4_6_1 : PEnt := ([2, 1, 0, 4, 3], none,
     .signedAdd 3 [0, 2] (some (3, 1, 2)) 3 4 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[1], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 3, 66, [[]]⟩],
     .signedEnd 15 [0, 2] (some (1, 3, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 10], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [3]]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_4_6_1 : checkPairCase (survO.getD 4 default).2.2 (survO.getD 6 default).2.2
-    E_4_6_1.1 false (samePerms.contains E_4_6_1.1) E_4_6_1.2.1 E_4_6_1.2.2 = true := by decide +kernel
+    E_4_6_1.1 false (samePerms.contains E_4_6_1.1) E_4_6_1.2.1 E_4_6_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_4_6_2 : PEnt := ([2, 4, 0, 3, 1], none,
   [.cycle 4 1 [4, 2]])
 theorem V_4_6_2 : checkPairCase (survO.getD 4 default).2.2 (survO.getD 6 default).2.2
-    E_4_6_2.1 false (samePerms.contains E_4_6_2.1) E_4_6_2.2.1 E_4_6_2.2.2 = true := by decide +kernel
+    E_4_6_2.1 false (samePerms.contains E_4_6_2.1) E_4_6_2.2.1 E_4_6_2.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def C_4_6 : List PEnt := [E_4_6_0, E_4_6_1, E_4_6_2]
 
-theorem C_4_6_cov : covB (survO.getD 4 default).1 (survO.getD 6 default).1 (survO.getD 4 default).2.2 (survO.getD 6 default).2.2 C_4_6 = true := by
-  decide +kernel
+theorem C_4_6_cov : covB (survO.getD 4 default).1 (survO.getD 6 default).1 (survO.getD 4 default).2.2 (survO.getD 6 default).2.2 C_4_6 = true := P20.Fast202.covB_fast (by decide +kernel)
 
 theorem C_4_6_valid : ValidP (survO.getD 4 default).2.2 (survO.getD 6 default).2.2 C_4_6 := by
   intro c hc

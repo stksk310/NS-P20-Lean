@@ -1,6 +1,11 @@
-import P20.ThreeInput.Last115
-import P20.NonAS.Exchange.SymDisp119
-import P20.NonAS.Exchange.Final119
+module
+
+public import P20.ThreeInput.Last115
+public import P20.NonAS.Exchange.SymDisp119
+public import P20.NonAS.Exchange.Final119
+
+@[expose] public section
+
 /-!
 E121C: final connection with two remaining obligations.
 LastCase114 is closed by `lastCase115` (E115) and ExchangeCase by `exchangeCase119` (E119X).

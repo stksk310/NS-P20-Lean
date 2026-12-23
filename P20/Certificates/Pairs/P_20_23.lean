@@ -1,4 +1,11 @@
-import P20.LastCases.PairCov138
+module
+
+public import P20.LastCases.PairCov138
+public import P20.Fast.Groups
+public import P20.Fast.Cover
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -69,7 +76,7 @@ def E_20_23_0 : PEnt := ([2, 1, 0, 3, 4], none,
     .signedAdd 2 [4, 11] none 4 2 ⟨⟨[0, 1], [[35, 36, 34, 24], []]⟩, ⟨[0, 1], [[4], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [5]]⟩, ⟨[], []⟩⟩ [⟨(some 1), 6, 65, [[]]⟩],
     .signedEnd 2 [4, 12] (some (3, 2, 0)) ⟨⟨[0, 1], [[35, 36, 34, 24], []]⟩, ⟨[0, 1], [[4], []]⟩, ⟨[0, 1], [[], [8]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [20]]⟩⟩])
 theorem V_20_23_0 : checkPairCase (survO.getD 20 default).2.2 (survO.getD 23 default).2.2
-    E_20_23_0.1 false (samePerms.contains E_20_23_0.1) E_20_23_0.2.1 E_20_23_0.2.2 = true := by decide +kernel
+    E_20_23_0.1 false (samePerms.contains E_20_23_0.1) E_20_23_0.2.1 E_20_23_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_20_23_1 : PEnt := ([2, 1, 0, 4, 3], none,
   [.signedAdd 4 [0, 1] none 0 4 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 2, 64, [[]]⟩],
@@ -82,12 +89,11 @@ def E_20_23_1 : PEnt := ([2, 1, 0, 4, 3], none,
     .signedAdd 15 [0, 4] (some (2, 1, 0)) 0 7 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 14], [4]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 67, [[], [19]]⟩, ⟨(some 1), 4, 65, [[]]⟩],
     .signedEnd 14 [0, 5] (some (4, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 12], [6]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_20_23_1 : checkPairCase (survO.getD 20 default).2.2 (survO.getD 23 default).2.2
-    E_20_23_1.1 false (samePerms.contains E_20_23_1.1) E_20_23_1.2.1 E_20_23_1.2.2 = true := by decide +kernel
+    E_20_23_1.1 false (samePerms.contains E_20_23_1.1) E_20_23_1.2.1 E_20_23_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def C_20_23 : List PEnt := [E_20_23_0, E_20_23_1]
 
-theorem C_20_23_cov : covB (survO.getD 20 default).1 (survO.getD 23 default).1 (survO.getD 20 default).2.2 (survO.getD 23 default).2.2 C_20_23 = true := by
-  decide +kernel
+theorem C_20_23_cov : covB (survO.getD 20 default).1 (survO.getD 23 default).1 (survO.getD 20 default).2.2 (survO.getD 23 default).2.2 C_20_23 = true := P20.Fast202.covB_fast (by decide +kernel)
 
 theorem C_20_23_valid : ValidP (survO.getD 20 default).2.2 (survO.getD 23 default).2.2 C_20_23 := by
   intro c hc

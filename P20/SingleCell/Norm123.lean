@@ -1,4 +1,9 @@
-import P20.SingleCell.Real123
+module
+
+public import P20.SingleCell.Real123
+
+@[expose] public section
+
 /-! The 104 normalised E88 tables; every table of `genAll` is one of them up to a renaming of i, j, k. -/
 namespace P20.Chk
 

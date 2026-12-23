@@ -1,4 +1,9 @@
-import P20.Rectangle.Replacement.Strip109
+module
+
+public import P20.Rectangle.Replacement.Strip109
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b x y c p q z g : Int} {k l u v i j n : Nat}
 

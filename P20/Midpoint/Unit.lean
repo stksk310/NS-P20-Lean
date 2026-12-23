@@ -1,4 +1,9 @@
-import P20.Midpoint.Binary
+module
+
+public import P20.Midpoint.Binary
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS)
 variable {f a x y i j k r s : Int} {l : List Int}

@@ -1,5 +1,10 @@
-import P20.Assembly.Goal129
-import P20.TwoColour.MidTwo128
+module
+
+public import P20.Assembly.Goal129
+public import P20.TwoColour.MidTwo128
+
+@[expose] public section
+
 /-!
 # E129T Final129: P20 from the E102-B entry, nn and mn
 

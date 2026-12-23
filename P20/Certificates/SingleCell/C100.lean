@@ -1,4 +1,9 @@
-import P20.SingleCell.Bound133
+module
+
+public import P20.SingleCell.Bound133
+
+@[expose] public section
+
 set_option maxHeartbeats 0
 set_option maxRecDepth 100000
 namespace P20.Chk.C100

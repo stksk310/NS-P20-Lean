@@ -1,4 +1,9 @@
-import P20.NonAS.Aligned.GDepth116N
+module
+
+public import P20.NonAS.Aligned.GDepth116N
+
+@[expose] public section
+
 namespace P20.NS
 open P20.Knap116N
 variable {S : NS} {c k g : Int} {L : Nat}

@@ -1,7 +1,12 @@
-import P20.LastCases.MidReal138
-import P20.LastCases.Cert138
-import P20.LastCases.Swap138
-import P20.Certificates.Index.MidSurv138
+module
+
+public import P20.LastCases.MidReal138
+public import P20.LastCases.Cert138
+public import P20.LastCases.Swap138
+public import P20.Certificates.Index.MidSurv138
+
+@[expose] public section
+
 /-!
 # E138N MidCert138: the finite check of the mid colour, and its open families
 
@@ -40,7 +45,7 @@ theorem midCov_of {g : List Group} (hok : midGroupOK g = true) (hc : midCovB g =
     · rename_i e he
       have hm := List.mem_of_find?_eq_some he
       have ht : e.1 = T := by simpa using List.find?_some he
-      obtain ⟨c, hc, _⟩ := Option.map_eq_some'.mp h
+      obtain ⟨c, hc, _⟩ := Option.map_eq_some_iff.mp h
       have hcm := List.mem_of_find?_eq_some hc
       have hck := List.find?_some hc
       simp only [Bool.and_eq_true, beq_iff_eq] at hck
@@ -52,6 +57,8 @@ theorem midCov_of {g : List Group} (hok : midGroupOK g = true) (hc : midCovB g =
 /-- the swap of `j` and `k` on five cells -/
 def swap5 (T : List Nat) : List Nat := (List.range 5).map fun c => swM (getAtD T (sw c) 0)
 
+set_option synthInstance.maxSize 10000 in
+set_option synthInstance.maxHeartbeats 0 in
 theorem midOpen_swap : ∀ e ∈ midOpen, e ∈ midReps ∨ ∀ e' ∈ midOpen, e'.1 = swap5 e.1 → e' ∈ midReps := by
   decide +kernel
 

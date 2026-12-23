@@ -1,4 +1,9 @@
-import P20.ThreeInput.One114
+module
+
+public import P20.ThreeInput.One114
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -49,6 +54,7 @@ theorem totalMM115 (t : S.LargeAS l g) (nc : S.NoCross) (hp : S.P p) :
     (fun j mj => S.oppMM115 t nc hp ((t.atoms _).mp mi) ((t.atoms _).mp mj))
   rw [totSub,totMul,totConst,t.len,show tot g (fun j => bit (j=i))=1 from
     (pointIndicator t.nd i).trans (hit mi)] at c
+  rw [show (2*((5:Nat):Int)-2*1)=8 by decide] at c
   simpa only [Int.add_assoc] using c
 
 theorem deficitMM115 (t : S.LargeAS l g) (nc : S.NoCross) (hp : S.P p) :
@@ -85,7 +91,7 @@ theorem orbitMM115 (t : S.LargeAS l g) (nc : S.NoCross) (hp : S.P p) :
     rw [←totAdd]
     apply totLe
     intro z mz
-    dsimp only
+    try dsimp only
     have := bitBounds (S.exclusive113 p z)
     have hz := (t.atoms _).mp mz
     rcases S.paidOne113 t hp hz with no|⟨h0,le,h,i,e,u⟩
@@ -117,7 +123,7 @@ theorem mmOne115 (nd : g.Nodup) (mi : i∈g) (mj : j∈g) (m : S.mm115 p i j) :
   have a := totalLower (v:=fun k => num g (S.mm115 p k)) nd mi nn
   have b := (numPos nd).mpr ⟨j,mj,m⟩
   unfold mmCount115
-  dsimp only at a
+  try dsimp only at a
   omega
 
 theorem mmTwo115 (nd : g.Nodup) (mi : i∈g) (mj : j∈g) (mk : k∈g) (ne : j≠k)
@@ -129,7 +135,7 @@ theorem mmTwo115 (nd : g.Nodup) (mi : i∈g) (mj : j∈g) (mk : k∈g) (ne : j�
     intro h
     exact ne (numUnique nd (by omega) mj mk m m')
   unfold mmCount115
-  dsimp only at a
+  try dsimp only at a
   omega
 
 theorem mmFlip115 (t : S.LargeAS l g) (mid : p=S.F-p) (m : S.mm115 p i j) :
@@ -150,7 +156,7 @@ theorem mmCountTwo115 (t : S.LargeAS l g) (mid : p=S.F-p)
   rw [totPerm (List.perm_cons_erase mi),totCons]
   have mj' := (List.Nodup.mem_erase_iff t.nd).mpr ⟨Ne.symm ne,mj⟩
   have a := totalLower (v:=fun k => num g (S.mm115 p k)) (t.nd.erase i) mj' nn
-  dsimp only at a b1 b2 ⊢
+  try dsimp only at a b1 b2 ⊢
   omega
 
 theorem surplusThree115 (nd : g.Nodup) (mi : i∈g) (mj : j∈g) (mk : k∈g)
@@ -160,7 +166,7 @@ theorem surplusThree115 (nd : g.Nodup) (mi : i∈g) (mj : j∈g) (mk : k∈g)
   have mk' := (List.Nodup.mem_erase_iff nd).mpr ⟨Ne.symm ik,mk⟩
   have mk'' := (List.Nodup.mem_erase_iff (nd.erase i)).mpr ⟨Ne.symm jk,mk'⟩
   have u := totLe (l:=((g.erase i).erase j).erase k) (w:=fun _ => 0)
-    (v:=fun j => max 0 (S.val113 g p j-4)) (fun _ _ => by dsimp only;omega)
+    (v:=fun j => max 0 (S.val113 g p j-4)) (fun _ _ => by omega)
   rw [totConst,Int.zero_mul] at u
   unfold surplus113
   rw [totPerm (List.perm_cons_erase mi),totCons,totPerm (List.perm_cons_erase mj'),totCons,
@@ -218,7 +224,7 @@ theorem heavyTwo115 (t : S.LargeAS l g) (vis : S.Visible107 l g) (nc : S.NoCross
   have nq : 0≤S.surplus113 g (S.F-p) := by
     unfold surplus113
     have u := totLe (l:=g) (w:=fun _ => 0) (v:=fun k => max 0 (S.val113 g (S.F-p) k-4))
-      (fun _ _ => by dsimp only;omega)
+      (fun _ _ => by omega)
     rw [totConst,Int.zero_mul] at u
     exact u
   rcases h1 with h|h <;> rcases h2 with h'|h'
@@ -254,7 +260,7 @@ theorem heavyMM115 (t : S.LargeAS l g) (vis : S.Visible107 l g) (nc : S.NoCross)
   have nn (q : Int) : 0≤S.surplus113 g q := by
     unfold surplus113
     have u := totLe (l:=g) (w:=fun _ => 0) (v:=fun k => max 0 (S.val113 g q k-4))
-      (fun _ _ => by dsimp only;omega)
+      (fun _ _ => by omega)
     rw [totConst,Int.zero_mul] at u
     exact u
   by_cases mid : p=S.F-p
@@ -288,7 +294,7 @@ theorem heavyExcl115 (t : S.LargeAS l g) (vis : S.Visible107 l g) (nc : S.NoCros
   have nn (q : Int) : 0≤S.surplus113 g q := by
     unfold surplus113
     have u := totLe (l:=g) (w:=fun _ => 0) (v:=fun k => max 0 (S.val113 g q k-4))
-      (fun _ _ => by dsimp only;omega)
+      (fun _ _ => by omega)
     rw [totConst,Int.zero_mul] at u
     exact u
   have mm0 : 0≤S.mmCount115 g p := by
@@ -325,7 +331,7 @@ theorem mmExcl115 (t : S.LargeAS l g) (vis : S.Visible107 l g) (nc : S.NoCross)
   have nn (q : Int) : 0≤S.surplus113 g q := by
     unfold surplus113
     have u := totLe (l:=g) (w:=fun _ => 0) (v:=fun k => max 0 (S.val113 g q k-4))
-      (fun _ _ => by dsimp only;omega)
+      (fun _ _ => by omega)
     rw [totConst,Int.zero_mul] at u
     exact u
   by_cases mid : p=S.F-p

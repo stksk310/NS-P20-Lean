@@ -1,4 +1,9 @@
-import P20.SingleCell.Opt123
+module
+
+public import P20.SingleCell.Opt123
+
+@[expose] public section
+
 /-! Finite choice of a word family from the letter sets of real words. -/
 namespace P20.Chk
 

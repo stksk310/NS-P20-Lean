@@ -1,5 +1,10 @@
-import P20.Checker.Sound202
-import P20.LastCases.Tab138
+module
+
+public import P20.Checker.Sound202
+public import P20.LastCases.Tab138
+
+@[expose] public section
+
 /-!
 # E138N Base138: the real contest outcomes of a one-mark-one-edge colour
 

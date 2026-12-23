@@ -1,4 +1,9 @@
-import P20.SingleCell.Norm123
+module
+
+public import P20.SingleCell.Norm123
+
+@[expose] public section
+
 /-! Renaming i, j, k: the Cell88 setting is symmetric and the table is permuted. -/
 namespace P20.Chk
 open P20 P20.NS

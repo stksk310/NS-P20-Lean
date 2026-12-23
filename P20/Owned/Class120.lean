@@ -1,4 +1,9 @@
-import P20.Owned.Class135
+module
+
+public import P20.Owned.Class135
+
+@[expose] public section
+
 /-!
 # E136F override for the module `Class120` (shortening S3, E135C)
 

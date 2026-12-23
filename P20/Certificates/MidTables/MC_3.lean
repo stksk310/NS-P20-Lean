@@ -1,4 +1,10 @@
-import P20.LastCases.MidCert138
+module
+
+public import P20.LastCases.MidCert138
+public import P20.Fast.Groups
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -261,6 +267,6 @@ def MC_3 : List Group := [
     .signedAdd 11 [1, 3] (some (4, 2, 0)) 4 6 ⟨⟨[1, 0], [[], [16]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 10], []]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], []]⟩],
     .signedEnd 8 [1, 4] none ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [12]]⟩, ⟨[0, 1], [[2, 6], []]⟩, ⟨[0, 1], [[], []]⟩⟩])])]
 
-theorem MC_3_ok : midGroupOK MC_3 = true := by decide +kernel
+theorem MC_3_ok : midGroupOK MC_3 = true := P20.Fast202.midGroupK_sound (by decide +kernel)
 
 end P20.E138

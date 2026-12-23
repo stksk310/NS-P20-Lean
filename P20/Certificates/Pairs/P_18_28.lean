@@ -1,4 +1,11 @@
-import P20.LastCases.PairCov138
+module
+
+public import P20.LastCases.PairCov138
+public import P20.Fast.Groups
+public import P20.Fast.Cover
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -8,14 +15,14 @@ def E_18_28_0 : PEnt := ([2, 1, 0, 3, 4], none,
   [.signedAdd 2 [0, 1] (some (4, 0, 2)) 4 2 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], []]⟩],
     .signedEnd 13 [0, 4] (some (4, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 12], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [2]]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_18_28_0 : checkPairCase (survO.getD 18 default).2.2 (survO.getD 28 default).2.2
-    E_18_28_0.1 false (samePerms.contains E_18_28_0.1) E_18_28_0.2.1 E_18_28_0.2.2 = true := by decide +kernel
+    E_18_28_0.1 false (samePerms.contains E_18_28_0.1) E_18_28_0.2.1 E_18_28_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_18_28_1 : PEnt := ([2, 1, 0, 4, 3], none,
   [.signedAdd 2 [0, 1] (some (4, 0, 2)) 4 2 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], []]⟩],
     .signedAdd 15 [0, 1] (some (2, 0, 0)) 3 8 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 14], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
     .signedEnd 2 [0, 3] (some (3, 1, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [4, 2]]⟩⟩])
 theorem V_18_28_1 : checkPairCase (survO.getD 18 default).2.2 (survO.getD 28 default).2.2
-    E_18_28_1.1 false (samePerms.contains E_18_28_1.1) E_18_28_1.2.1 E_18_28_1.2.2 = true := by decide +kernel
+    E_18_28_1.1 false (samePerms.contains E_18_28_1.1) E_18_28_1.2.1 E_18_28_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_18_28_2 : PEnt := ([0, 2, 3, 4, 1], none,
   [.signedAdd 3 [0, 7] (some (0, 1, 1)) 4 3 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[1], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [4]]⟩, ⟨[], []⟩⟩ [⟨(some 1), 5, 65, [[]]⟩],
@@ -49,7 +56,7 @@ def E_18_28_2 : PEnt := ([0, 2, 3, 4, 1], none,
     .signedAdd 1 [2, 4] (some (0, 2, 0)) 2 0 ⟨⟨[0, 1], [[16], []]⟩, ⟨[0, 1], [[4], []]⟩, ⟨[], []⟩, ⟨[1, 0], [[], [22]]⟩, ⟨[0, 1], [[24], []]⟩⟩ [⟨(some 1), 2, 63, [[]]⟩],
     .signedEnd 1 [2, 4] (some (0, 3, 0)) ⟨⟨[0, 1], [[16], []]⟩, ⟨[0, 1], [[4], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[1, 0], [[], [22]]⟩, ⟨[0, 1], [[24], []]⟩⟩])
 theorem V_18_28_2 : checkPairCase (survO.getD 18 default).2.2 (survO.getD 28 default).2.2
-    E_18_28_2.1 false (samePerms.contains E_18_28_2.1) E_18_28_2.2.1 E_18_28_2.2.2 = true := by decide +kernel
+    E_18_28_2.1 false (samePerms.contains E_18_28_2.1) E_18_28_2.2.1 E_18_28_2.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_18_28_3 : PEnt := ([2, 3, 0, 4, 1], none,
   [.signedAdd 3 [0, 7] (some (0, 1, 1)) 4 3 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[1], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [7]]⟩, ⟨[], []⟩⟩ [⟨(some 1), 5, 65, [[]]⟩],
@@ -87,7 +94,7 @@ def E_18_28_3 : PEnt := ([2, 3, 0, 4, 1], none,
     .signedAdd 1 [2, 4] (some (0, 2, 0)) 2 0 ⟨⟨[0, 1], [[15], []]⟩, ⟨[0, 1], [[4], []]⟩, ⟨[], []⟩, ⟨[1, 0], [[], [30]]⟩, ⟨[0, 1], [[34], []]⟩⟩ [⟨(some 1), 2, 63, [[]]⟩],
     .signedEnd 1 [2, 4] (some (0, 3, 0)) ⟨⟨[0, 1], [[15], []]⟩, ⟨[0, 1], [[4], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[1, 0], [[], [30]]⟩, ⟨[0, 1], [[34], []]⟩⟩])
 theorem V_18_28_3 : checkPairCase (survO.getD 18 default).2.2 (survO.getD 28 default).2.2
-    E_18_28_3.1 false (samePerms.contains E_18_28_3.1) E_18_28_3.2.1 E_18_28_3.2.2 = true := by decide +kernel
+    E_18_28_3.1 false (samePerms.contains E_18_28_3.1) E_18_28_3.2.1 E_18_28_3.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_18_28_4 : PEnt := ([2, 3, 1, 4, 0], none,
   [.signedAdd 3 [0, 7] (some (0, 1, 1)) 4 3 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[1], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [7]]⟩, ⟨[], []⟩⟩ [⟨(some 1), 5, 65, [[]]⟩],
@@ -118,7 +125,7 @@ def E_18_28_4 : PEnt := ([2, 3, 1, 4, 0], none,
     .signedAdd 1 [2, 4] (some (0, 2, 0)) 2 0 ⟨⟨[0, 1], [[13], []]⟩, ⟨[0, 1], [[4], []]⟩, ⟨[], []⟩, ⟨[1, 0], [[], [30]]⟩, ⟨[0, 1], [[26], []]⟩⟩ [⟨(some 1), 2, 63, [[]]⟩],
     .signedEnd 1 [2, 4] (some (0, 3, 0)) ⟨⟨[0, 1], [[13], []]⟩, ⟨[0, 1], [[4], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[1, 0], [[], [30]]⟩, ⟨[0, 1], [[26], []]⟩⟩])
 theorem V_18_28_4 : checkPairCase (survO.getD 18 default).2.2 (survO.getD 28 default).2.2
-    E_18_28_4.1 false (samePerms.contains E_18_28_4.1) E_18_28_4.2.1 E_18_28_4.2.2 = true := by decide +kernel
+    E_18_28_4.1 false (samePerms.contains E_18_28_4.1) E_18_28_4.2.1 E_18_28_4.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_18_28_5 : PEnt := ([3, 0, 2, 1, 4], none,
   [.signedAdd 11 [0, 5] (some (0, 1, 3)) 2 5 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 11], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], [5]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [2]]⟩, ⟨(some 1), 3, 65, [[]]⟩],
@@ -180,12 +187,11 @@ def E_18_28_5 : PEnt := ([3, 0, 2, 1, 4], none,
     .signedAdd 12 [3, 10] (some (3, 4, 3)) 0 5 ⟨⟨[], []⟩, ⟨[0, 1], [[], [8]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[34, 27], []]⟩⟩ [⟨(some 1), 4, 65, [[]]⟩],
     .signedEnd 2 [3, 13] (some (3, 1, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [29]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[34], [28, 31]]⟩⟩])
 theorem V_18_28_5 : checkPairCase (survO.getD 18 default).2.2 (survO.getD 28 default).2.2
-    E_18_28_5.1 false (samePerms.contains E_18_28_5.1) E_18_28_5.2.1 E_18_28_5.2.2 = true := by decide +kernel
+    E_18_28_5.1 false (samePerms.contains E_18_28_5.1) E_18_28_5.2.1 E_18_28_5.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def C_18_28 : List PEnt := [E_18_28_0, E_18_28_1, E_18_28_2, E_18_28_3, E_18_28_4, E_18_28_5]
 
-theorem C_18_28_cov : covB (survO.getD 18 default).1 (survO.getD 28 default).1 (survO.getD 18 default).2.2 (survO.getD 28 default).2.2 C_18_28 = true := by
-  decide +kernel
+theorem C_18_28_cov : covB (survO.getD 18 default).1 (survO.getD 28 default).1 (survO.getD 18 default).2.2 (survO.getD 28 default).2.2 C_18_28 = true := P20.Fast202.covB_fast (by decide +kernel)
 
 theorem C_18_28_valid : ValidP (survO.getD 18 default).2.2 (survO.getD 28 default).2.2 C_18_28 := by
   intro c hc

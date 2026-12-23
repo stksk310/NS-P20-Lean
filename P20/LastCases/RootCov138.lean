@@ -1,4 +1,9 @@
-import P20.LastCases.Single138
+module
+
+public import P20.LastCases.Single138
+
+@[expose] public section
+
 /-!
 # E138N RootCov138: `AllRootsOK` from cheap kernel checks
 

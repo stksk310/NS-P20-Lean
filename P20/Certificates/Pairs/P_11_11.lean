@@ -1,4 +1,11 @@
-import P20.LastCases.PairCov138
+module
+
+public import P20.LastCases.PairCov138
+public import P20.Fast.Groups
+public import P20.Fast.Cover
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -55,7 +62,7 @@ def E_11_11_0 : PEnt := ([2, 1, 0, 3, 4], none,
     .signedAdd 13 [3, 6] (some (2, 0, 1)) 1 7 ⟨⟨[0, 1], [[30, 31], []]⟩, ⟨[], []⟩, ⟨[1, 0], [[], [6, 11]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 0), 3, 64, [[]]⟩],
     .signedEnd 1 [3, 7] (some (2, 0, 1)) ⟨⟨[0, 1], [[30, 31, 29, 19], []]⟩, ⟨[0, 1], [[4], [8]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [11, 17]]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_11_11_0 : checkPairCase (survO.getD 11 default).2.2 (survO.getD 11 default).2.2
-    E_11_11_0.1 false (samePerms.contains E_11_11_0.1) E_11_11_0.2.1 E_11_11_0.2.2 = true := by decide +kernel
+    E_11_11_0.1 false (samePerms.contains E_11_11_0.1) E_11_11_0.2.1 E_11_11_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_11_11_1 : PEnt := ([2, 1, 0, 4, 3], none,
   [.signedAdd 3 [0, 1] none 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 2, 64, [[]]⟩],
@@ -65,12 +72,11 @@ def E_11_11_1 : PEnt := ([2, 1, 0, 4, 3], none,
     .signedAdd 13 [0, 3] (some (2, 1, 0)) 0 6 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 14], [4]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 67, [[], [17]]⟩, ⟨(some 1), 3, 65, [[]]⟩],
     .signedEnd 12 [0, 4] (some (4, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 12], [6]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_11_11_1 : checkPairCase (survO.getD 11 default).2.2 (survO.getD 11 default).2.2
-    E_11_11_1.1 false (samePerms.contains E_11_11_1.1) E_11_11_1.2.1 E_11_11_1.2.2 = true := by decide +kernel
+    E_11_11_1.1 false (samePerms.contains E_11_11_1.1) E_11_11_1.2.1 E_11_11_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def C_11_11 : List PEnt := [E_11_11_0, E_11_11_1]
 
-theorem C_11_11_cov : covB (survO.getD 11 default).1 (survO.getD 11 default).1 (survO.getD 11 default).2.2 (survO.getD 11 default).2.2 C_11_11 = true := by
-  decide +kernel
+theorem C_11_11_cov : covB (survO.getD 11 default).1 (survO.getD 11 default).1 (survO.getD 11 default).2.2 (survO.getD 11 default).2.2 C_11_11 = true := P20.Fast202.covB_fast (by decide +kernel)
 
 theorem C_11_11_valid : ValidP (survO.getD 11 default).2.2 (survO.getD 11 default).2.2 C_11_11 := by
   intro c hc

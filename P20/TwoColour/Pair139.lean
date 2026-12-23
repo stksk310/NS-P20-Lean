@@ -1,4 +1,9 @@
-import P20.TwoColour.Pair134
+module
+
+public import P20.TwoColour.Pair134
+
+@[expose] public section
+
 /-! E139 (S13): E89 non-midpoint pairs restricted to a common empty column.  A renaming `perm`
     (atom `c` of the second colour is atom `perm[c]` of the first, as in `permFrames`) needs a
     certificate only when some empty-column candidates `e1` (first colour) and `e2` (second colour)

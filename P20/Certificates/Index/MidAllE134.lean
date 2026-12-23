@@ -1,110 +1,115 @@
-import P20.Certificates.TwoColourMid.MidE_11_0
-import P20.Certificates.TwoColourMid.MidE_11_1
-import P20.Certificates.TwoColourMid.MidE_11_2
-import P20.Certificates.TwoColourMid.MidE_11_3
-import P20.Certificates.TwoColourMid.MidE_11_4
-import P20.Certificates.TwoColourMid.MidE_12_0
-import P20.Certificates.TwoColourMid.MidE_12_1
-import P20.Certificates.TwoColourMid.MidE_12_2
-import P20.Certificates.TwoColourMid.MidE_12_3
-import P20.Certificates.TwoColourMid.MidE_12_4
-import P20.Certificates.TwoColourMid.MidE_13_0
-import P20.Certificates.TwoColourMid.MidE_13_1
-import P20.Certificates.TwoColourMid.MidE_13_2
-import P20.Certificates.TwoColourMid.MidE_13_3
-import P20.Certificates.TwoColourMid.MidE_13_4
-import P20.Certificates.TwoColourMid.MidE_14_0
-import P20.Certificates.TwoColourMid.MidE_14_1
-import P20.Certificates.TwoColourMid.MidE_14_2
-import P20.Certificates.TwoColourMid.MidE_14_3
-import P20.Certificates.TwoColourMid.MidE_14_4
-import P20.Certificates.TwoColourMid.MidE_15_0
-import P20.Certificates.TwoColourMid.MidE_15_1
-import P20.Certificates.TwoColourMid.MidE_15_2
-import P20.Certificates.TwoColourMid.MidE_15_3
-import P20.Certificates.TwoColourMid.MidE_15_4
-import P20.Certificates.TwoColourMid.MidE_16_0
-import P20.Certificates.TwoColourMid.MidE_16_1
-import P20.Certificates.TwoColourMid.MidE_16_2
-import P20.Certificates.TwoColourMid.MidE_16_3
-import P20.Certificates.TwoColourMid.MidE_16_4
-import P20.Certificates.TwoColourMid.MidE_17_0
-import P20.Certificates.TwoColourMid.MidE_17_1
-import P20.Certificates.TwoColourMid.MidE_17_2
-import P20.Certificates.TwoColourMid.MidE_17_3
-import P20.Certificates.TwoColourMid.MidE_17_4
-import P20.Certificates.TwoColourMid.MidE_18_0
-import P20.Certificates.TwoColourMid.MidE_18_1
-import P20.Certificates.TwoColourMid.MidE_18_2
-import P20.Certificates.TwoColourMid.MidE_18_3
-import P20.Certificates.TwoColourMid.MidE_18_4
-import P20.Certificates.TwoColourMid.MidE_19_0
-import P20.Certificates.TwoColourMid.MidE_19_1
-import P20.Certificates.TwoColourMid.MidE_19_2
-import P20.Certificates.TwoColourMid.MidE_19_3
-import P20.Certificates.TwoColourMid.MidE_19_4
-import P20.Certificates.TwoColourMid.MidE_20_0
-import P20.Certificates.TwoColourMid.MidE_20_1
-import P20.Certificates.TwoColourMid.MidE_20_2
-import P20.Certificates.TwoColourMid.MidE_20_3
-import P20.Certificates.TwoColourMid.MidE_20_4
-import P20.Certificates.TwoColourMid.MidE_22_0
-import P20.Certificates.TwoColourMid.MidE_22_1
-import P20.Certificates.TwoColourMid.MidE_22_2
-import P20.Certificates.TwoColourMid.MidE_22_3
-import P20.Certificates.TwoColourMid.MidE_22_4
-import P20.Certificates.TwoColourMid.MidE_23_0
-import P20.Certificates.TwoColourMid.MidE_23_1
-import P20.Certificates.TwoColourMid.MidE_23_2
-import P20.Certificates.TwoColourMid.MidE_23_3
-import P20.Certificates.TwoColourMid.MidE_23_4
-import P20.Certificates.TwoColourMid.MidE_24_0
-import P20.Certificates.TwoColourMid.MidE_24_1
-import P20.Certificates.TwoColourMid.MidE_24_2
-import P20.Certificates.TwoColourMid.MidE_24_3
-import P20.Certificates.TwoColourMid.MidE_24_4
-import P20.Certificates.TwoColourMid.MidE_24_5
-import P20.Certificates.TwoColourMid.MidE_25_0
-import P20.Certificates.TwoColourMid.MidE_25_1
-import P20.Certificates.TwoColourMid.MidE_25_2
-import P20.Certificates.TwoColourMid.MidE_25_3
-import P20.Certificates.TwoColourMid.MidE_25_4
-import P20.Certificates.TwoColourMid.MidE_26_0
-import P20.Certificates.TwoColourMid.MidE_26_1
-import P20.Certificates.TwoColourMid.MidE_26_2
-import P20.Certificates.TwoColourMid.MidE_26_3
-import P20.Certificates.TwoColourMid.MidE_26_4
-import P20.Certificates.TwoColourMid.MidE_27_0
-import P20.Certificates.TwoColourMid.MidE_27_1
-import P20.Certificates.TwoColourMid.MidE_27_2
-import P20.Certificates.TwoColourMid.MidE_27_3
-import P20.Certificates.TwoColourMid.MidE_27_4
-import P20.Certificates.TwoColourMid.MidE_28_0
-import P20.Certificates.TwoColourMid.MidE_28_1
-import P20.Certificates.TwoColourMid.MidE_28_2
-import P20.Certificates.TwoColourMid.MidE_28_3
-import P20.Certificates.TwoColourMid.MidE_28_4
-import P20.Certificates.TwoColourMid.MidE_29_0
-import P20.Certificates.TwoColourMid.MidE_29_1
-import P20.Certificates.TwoColourMid.MidE_29_2
-import P20.Certificates.TwoColourMid.MidE_29_3
-import P20.Certificates.TwoColourMid.MidE_29_4
-import P20.Certificates.TwoColourMid.MidE_30_0
-import P20.Certificates.TwoColourMid.MidE_30_1
-import P20.Certificates.TwoColourMid.MidE_30_2
-import P20.Certificates.TwoColourMid.MidE_30_3
-import P20.Certificates.TwoColourMid.MidE_30_4
-import P20.Certificates.TwoColourMid.MidE_31_0
-import P20.Certificates.TwoColourMid.MidE_31_1
-import P20.Certificates.TwoColourMid.MidE_31_2
-import P20.Certificates.TwoColourMid.MidE_31_3
-import P20.Certificates.TwoColourMid.MidE_31_4
-import P20.Certificates.TwoColourMid.MidE_32_0
-import P20.Certificates.TwoColourMid.MidE_32_1
-import P20.Certificates.TwoColourMid.MidE_32_2
-import P20.Certificates.TwoColourMid.MidE_32_3
-import P20.Certificates.TwoColourMid.MidE_32_4
-import P20.TwoColour.MidE134
+module
+
+public import P20.Certificates.TwoColourMid.MidE_11_0
+public import P20.Certificates.TwoColourMid.MidE_11_1
+public import P20.Certificates.TwoColourMid.MidE_11_2
+public import P20.Certificates.TwoColourMid.MidE_11_3
+public import P20.Certificates.TwoColourMid.MidE_11_4
+public import P20.Certificates.TwoColourMid.MidE_12_0
+public import P20.Certificates.TwoColourMid.MidE_12_1
+public import P20.Certificates.TwoColourMid.MidE_12_2
+public import P20.Certificates.TwoColourMid.MidE_12_3
+public import P20.Certificates.TwoColourMid.MidE_12_4
+public import P20.Certificates.TwoColourMid.MidE_13_0
+public import P20.Certificates.TwoColourMid.MidE_13_1
+public import P20.Certificates.TwoColourMid.MidE_13_2
+public import P20.Certificates.TwoColourMid.MidE_13_3
+public import P20.Certificates.TwoColourMid.MidE_13_4
+public import P20.Certificates.TwoColourMid.MidE_14_0
+public import P20.Certificates.TwoColourMid.MidE_14_1
+public import P20.Certificates.TwoColourMid.MidE_14_2
+public import P20.Certificates.TwoColourMid.MidE_14_3
+public import P20.Certificates.TwoColourMid.MidE_14_4
+public import P20.Certificates.TwoColourMid.MidE_15_0
+public import P20.Certificates.TwoColourMid.MidE_15_1
+public import P20.Certificates.TwoColourMid.MidE_15_2
+public import P20.Certificates.TwoColourMid.MidE_15_3
+public import P20.Certificates.TwoColourMid.MidE_15_4
+public import P20.Certificates.TwoColourMid.MidE_16_0
+public import P20.Certificates.TwoColourMid.MidE_16_1
+public import P20.Certificates.TwoColourMid.MidE_16_2
+public import P20.Certificates.TwoColourMid.MidE_16_3
+public import P20.Certificates.TwoColourMid.MidE_16_4
+public import P20.Certificates.TwoColourMid.MidE_17_0
+public import P20.Certificates.TwoColourMid.MidE_17_1
+public import P20.Certificates.TwoColourMid.MidE_17_2
+public import P20.Certificates.TwoColourMid.MidE_17_3
+public import P20.Certificates.TwoColourMid.MidE_17_4
+public import P20.Certificates.TwoColourMid.MidE_18_0
+public import P20.Certificates.TwoColourMid.MidE_18_1
+public import P20.Certificates.TwoColourMid.MidE_18_2
+public import P20.Certificates.TwoColourMid.MidE_18_3
+public import P20.Certificates.TwoColourMid.MidE_18_4
+public import P20.Certificates.TwoColourMid.MidE_19_0
+public import P20.Certificates.TwoColourMid.MidE_19_1
+public import P20.Certificates.TwoColourMid.MidE_19_2
+public import P20.Certificates.TwoColourMid.MidE_19_3
+public import P20.Certificates.TwoColourMid.MidE_19_4
+public import P20.Certificates.TwoColourMid.MidE_20_0
+public import P20.Certificates.TwoColourMid.MidE_20_1
+public import P20.Certificates.TwoColourMid.MidE_20_2
+public import P20.Certificates.TwoColourMid.MidE_20_3
+public import P20.Certificates.TwoColourMid.MidE_20_4
+public import P20.Certificates.TwoColourMid.MidE_22_0
+public import P20.Certificates.TwoColourMid.MidE_22_1
+public import P20.Certificates.TwoColourMid.MidE_22_2
+public import P20.Certificates.TwoColourMid.MidE_22_3
+public import P20.Certificates.TwoColourMid.MidE_22_4
+public import P20.Certificates.TwoColourMid.MidE_23_0
+public import P20.Certificates.TwoColourMid.MidE_23_1
+public import P20.Certificates.TwoColourMid.MidE_23_2
+public import P20.Certificates.TwoColourMid.MidE_23_3
+public import P20.Certificates.TwoColourMid.MidE_23_4
+public import P20.Certificates.TwoColourMid.MidE_24_0
+public import P20.Certificates.TwoColourMid.MidE_24_1
+public import P20.Certificates.TwoColourMid.MidE_24_2
+public import P20.Certificates.TwoColourMid.MidE_24_3
+public import P20.Certificates.TwoColourMid.MidE_24_4
+public import P20.Certificates.TwoColourMid.MidE_24_5
+public import P20.Certificates.TwoColourMid.MidE_25_0
+public import P20.Certificates.TwoColourMid.MidE_25_1
+public import P20.Certificates.TwoColourMid.MidE_25_2
+public import P20.Certificates.TwoColourMid.MidE_25_3
+public import P20.Certificates.TwoColourMid.MidE_25_4
+public import P20.Certificates.TwoColourMid.MidE_26_0
+public import P20.Certificates.TwoColourMid.MidE_26_1
+public import P20.Certificates.TwoColourMid.MidE_26_2
+public import P20.Certificates.TwoColourMid.MidE_26_3
+public import P20.Certificates.TwoColourMid.MidE_26_4
+public import P20.Certificates.TwoColourMid.MidE_27_0
+public import P20.Certificates.TwoColourMid.MidE_27_1
+public import P20.Certificates.TwoColourMid.MidE_27_2
+public import P20.Certificates.TwoColourMid.MidE_27_3
+public import P20.Certificates.TwoColourMid.MidE_27_4
+public import P20.Certificates.TwoColourMid.MidE_28_0
+public import P20.Certificates.TwoColourMid.MidE_28_1
+public import P20.Certificates.TwoColourMid.MidE_28_2
+public import P20.Certificates.TwoColourMid.MidE_28_3
+public import P20.Certificates.TwoColourMid.MidE_28_4
+public import P20.Certificates.TwoColourMid.MidE_29_0
+public import P20.Certificates.TwoColourMid.MidE_29_1
+public import P20.Certificates.TwoColourMid.MidE_29_2
+public import P20.Certificates.TwoColourMid.MidE_29_3
+public import P20.Certificates.TwoColourMid.MidE_29_4
+public import P20.Certificates.TwoColourMid.MidE_30_0
+public import P20.Certificates.TwoColourMid.MidE_30_1
+public import P20.Certificates.TwoColourMid.MidE_30_2
+public import P20.Certificates.TwoColourMid.MidE_30_3
+public import P20.Certificates.TwoColourMid.MidE_30_4
+public import P20.Certificates.TwoColourMid.MidE_31_0
+public import P20.Certificates.TwoColourMid.MidE_31_1
+public import P20.Certificates.TwoColourMid.MidE_31_2
+public import P20.Certificates.TwoColourMid.MidE_31_3
+public import P20.Certificates.TwoColourMid.MidE_31_4
+public import P20.Certificates.TwoColourMid.MidE_32_0
+public import P20.Certificates.TwoColourMid.MidE_32_1
+public import P20.Certificates.TwoColourMid.MidE_32_2
+public import P20.Certificates.TwoColourMid.MidE_32_3
+public import P20.Certificates.TwoColourMid.MidE_32_4
+public import P20.TwoColour.MidE134
+
+@[expose] public section
+
 namespace P20.Chk
 
 /-- Every kept first selection and every renaming that survives `keepM` has covering midpoint certificates. -/

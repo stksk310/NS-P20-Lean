@@ -1,7 +1,12 @@
-import P20.Assembly.Final132
-import P20.Statement.Textbook144
-import P20.LastCases.NNFinal138
-import P20.LastCases.MNFinal138
+module
+
+public import P20.Assembly.Final132
+public import P20.Statement.Textbook144
+public import P20.LastCases.NNFinal138
+public import P20.LastCases.MNFinal138
+
+@[expose] public section
+
 /-!
 # E138N Final138: Problem 20
 

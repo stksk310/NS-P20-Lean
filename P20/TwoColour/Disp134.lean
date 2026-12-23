@@ -1,5 +1,10 @@
-import P20.TwoColour.Disp128
-import P20.TwoColour.Pair134
+module
+
+public import P20.TwoColour.Disp128
+public import P20.TwoColour.Pair134
+
+@[expose] public section
+
 /-! E134: `colour128` with the empty column.  Besides the E89 colour, each kept selection `u`
     names an empty column among the atoms `empties u` (E123A `resS*`; E125H `schemaB_H125` and
     `schemaC_H125`; for S24 the dichotomy of E127Q). -/

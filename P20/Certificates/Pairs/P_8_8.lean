@@ -1,4 +1,11 @@
-import P20.LastCases.PairCov138
+module
+
+public import P20.LastCases.PairCov138
+public import P20.Fast.Groups
+public import P20.Fast.Cover
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -31,14 +38,14 @@ def E_8_8_0 : PEnt := ([2, 1, 0, 3, 4], none,
     .signedAdd 13 [0, 14] (some (3, 0, 0)) 0 0 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 12], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [4]]⟩⟩ [⟨(some 1), 6, 63, [[]]⟩],
     .signedEnd 4 [0, 15] (some (0, 1, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 5], [13]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [15]]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_8_8_0 : checkPairCase (survO.getD 8 default).2.2 (survO.getD 8 default).2.2
-    E_8_8_0.1 false (samePerms.contains E_8_8_0.1) E_8_8_0.2.1 E_8_8_0.2.2 = true := by decide +kernel
+    E_8_8_0.1 false (samePerms.contains E_8_8_0.1) E_8_8_0.2.1 E_8_8_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_8_8_1 : PEnt := ([2, 1, 0, 4, 3], none,
   [.signedAdd 2 [0, 1] (some (0, 1, 2)) 0 3 ⟨⟨[], []⟩, ⟨[0, 1], [[1], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 67, [[], [1]]⟩, ⟨(some 1), 2, 66, [[]]⟩],
     .signedAdd 4 [0, 1] none 3 3 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
     .signedEnd 13 [0, 3] (some (3, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 12], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [1]]⟩⟩])
 theorem V_8_8_1 : checkPairCase (survO.getD 8 default).2.2 (survO.getD 8 default).2.2
-    E_8_8_1.1 false (samePerms.contains E_8_8_1.1) E_8_8_1.2.1 E_8_8_1.2.2 = true := by decide +kernel
+    E_8_8_1.1 false (samePerms.contains E_8_8_1.1) E_8_8_1.2.1 E_8_8_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_8_8_2 : PEnt := ([2, 3, 0, 1, 4], none,
   [.signedAdd 4 [0, 1] none 3 3 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
@@ -51,7 +58,7 @@ def E_8_8_2 : PEnt := ([2, 3, 0, 1, 4], none,
     .signedAdd 19 [0, 8] none 0 8 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 17], []]⟩, ⟨[0, 1], [[], [5]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 4, 64, [[]]⟩],
     .signedEnd 19 [0, 9] (some (4, 0, 2)) ⟨⟨[1, 0], [[], [9, 16]]⟩, ⟨[0, 1], [[2, 17], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_8_8_2 : checkPairCase (survO.getD 8 default).2.2 (survO.getD 8 default).2.2
-    E_8_8_2.1 false (samePerms.contains E_8_8_2.1) E_8_8_2.2.1 E_8_8_2.2.2 = true := by decide +kernel
+    E_8_8_2.1 false (samePerms.contains E_8_8_2.1) E_8_8_2.2.1 E_8_8_2.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_8_8_3 : PEnt := ([2, 4, 1, 0, 3], none,
   [.signedAdd 4 [0, 1] none 3 3 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
@@ -67,7 +74,7 @@ def E_8_8_3 : PEnt := ([2, 4, 1, 0, 3], none,
     .signedAdd 15 [0, 9] (some (2, 1, 3)) 2 7 ⟨⟨[1, 0], [[], [9, 14]]⟩, ⟨[0, 1], [[1], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
     .signedEnd 21 [0, 9] none ⟨⟨[1, 0], [[], [9, 18]]⟩, ⟨[0, 1], [[2, 17], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_8_8_3 : checkPairCase (survO.getD 8 default).2.2 (survO.getD 8 default).2.2
-    E_8_8_3.1 false (samePerms.contains E_8_8_3.1) E_8_8_3.2.1 E_8_8_3.2.2 = true := by decide +kernel
+    E_8_8_3.1 false (samePerms.contains E_8_8_3.1) E_8_8_3.2.1 E_8_8_3.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_8_8_4 : PEnt := ([3, 2, 0, 4, 1], none,
   [.signedAdd 4 [0, 1] none 3 3 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
@@ -81,7 +88,7 @@ def E_8_8_4 : PEnt := ([3, 2, 0, 4, 1], none,
     .signedAdd 20 [0, 8] (some (4, 2, 2)) 4 8 ⟨⟨[0, 1], [[], [6]]⟩, ⟨[0, 1], [[2, 15], []]⟩, ⟨[0, 1], [[], [5]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], []]⟩],
     .signedEnd 15 [0, 9] none ⟨⟨[1, 0], [[], [9, 12]]⟩, ⟨[0, 1], [[2, 11], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_8_8_4 : checkPairCase (survO.getD 8 default).2.2 (survO.getD 8 default).2.2
-    E_8_8_4.1 false (samePerms.contains E_8_8_4.1) E_8_8_4.2.1 E_8_8_4.2.2 = true := by decide +kernel
+    E_8_8_4.1 false (samePerms.contains E_8_8_4.1) E_8_8_4.2.1 E_8_8_4.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_8_8_5 : PEnt := ([3, 2, 4, 0, 1], none,
   [.signedAdd 4 [0, 1] none 3 3 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
@@ -97,7 +104,7 @@ def E_8_8_5 : PEnt := ([3, 2, 4, 0, 1], none,
     .signedAdd 21 [0, 8] (some (3, 1, 2)) 2 9 ⟨⟨[0, 1], [[], [6]]⟩, ⟨[0, 1], [[2, 15], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 4, 65, [[]]⟩],
     .signedEnd 20 [0, 9] (some (4, 0, 2)) ⟨⟨[1, 0], [[], [9, 18]]⟩, ⟨[0, 1], [[2, 13], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_8_8_5 : checkPairCase (survO.getD 8 default).2.2 (survO.getD 8 default).2.2
-    E_8_8_5.1 false (samePerms.contains E_8_8_5.1) E_8_8_5.2.1 E_8_8_5.2.2 = true := by decide +kernel
+    E_8_8_5.1 false (samePerms.contains E_8_8_5.1) E_8_8_5.2.1 E_8_8_5.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_8_8_6 : PEnt := ([3, 4, 1, 0, 2], none,
   [.signedAdd 4 [0, 1] none 3 3 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
@@ -114,7 +121,7 @@ def E_8_8_6 : PEnt := ([3, 4, 1, 0, 2], none,
     .signedAdd 15 [0, 9] (some (3, 1, 3)) 3 7 ⟨⟨[1, 0], [[], [9, 14]]⟩, ⟨[0, 1], [[1], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], []]⟩],
     .signedEnd 21 [0, 9] none ⟨⟨[1, 0], [[], [9, 18]]⟩, ⟨[0, 1], [[2, 17], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_8_8_6 : checkPairCase (survO.getD 8 default).2.2 (survO.getD 8 default).2.2
-    E_8_8_6.1 false (samePerms.contains E_8_8_6.1) E_8_8_6.2.1 E_8_8_6.2.2 = true := by decide +kernel
+    E_8_8_6.1 false (samePerms.contains E_8_8_6.1) E_8_8_6.2.1 E_8_8_6.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_8_8_7 : PEnt := ([3, 4, 1, 2, 0], none,
   [.signedAdd 4 [0, 1] none 3 3 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
@@ -126,7 +133,7 @@ def E_8_8_7 : PEnt := ([3, 4, 1, 2, 0], none,
     .signedAdd 21 [0, 8] (some (3, 1, 2)) 2 9 ⟨⟨[0, 1], [[], [6]]⟩, ⟨[0, 1], [[2, 17], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 4, 65, [[]]⟩],
     .signedEnd 13 [0, 9] (some (4, 0, 3)) ⟨⟨[1, 0], [[], [9, 12]]⟩, ⟨[0, 1], [[2, 11], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_8_8_7 : checkPairCase (survO.getD 8 default).2.2 (survO.getD 8 default).2.2
-    E_8_8_7.1 false (samePerms.contains E_8_8_7.1) E_8_8_7.2.1 E_8_8_7.2.2 = true := by decide +kernel
+    E_8_8_7.1 false (samePerms.contains E_8_8_7.1) E_8_8_7.2.1 E_8_8_7.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_8_8_8 : PEnt := ([3, 4, 2, 1, 0], none,
   [.signedAdd 4 [0, 1] none 3 3 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
@@ -140,7 +147,7 @@ def E_8_8_8 : PEnt := ([3, 4, 2, 1, 0], none,
     .signedAdd 21 [0, 8] (some (3, 1, 2)) 2 9 ⟨⟨[0, 1], [[], [6]]⟩, ⟨[0, 1], [[2, 17], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 4, 65, [[]]⟩],
     .signedEnd 20 [0, 9] (some (4, 0, 2)) ⟨⟨[1, 0], [[], [9, 16]]⟩, ⟨[0, 1], [[2, 15], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_8_8_8 : checkPairCase (survO.getD 8 default).2.2 (survO.getD 8 default).2.2
-    E_8_8_8.1 false (samePerms.contains E_8_8_8.1) E_8_8_8.2.1 E_8_8_8.2.2 = true := by decide +kernel
+    E_8_8_8.1 false (samePerms.contains E_8_8_8.1) E_8_8_8.2.1 E_8_8_8.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_8_8_9 : PEnt := ([4, 2, 1, 3, 0], none,
   [.signedAdd 4 [0, 1] none 3 3 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
@@ -159,7 +166,7 @@ def E_8_8_9 : PEnt := ([4, 2, 1, 3, 0], none,
     .signedAdd 15 [1, 10] (some (2, 0, 3)) 2 7 ⟨⟨[0, 1], [[1], []]⟩, ⟨[0, 1], [[], [8]]⟩, ⟨[], []⟩, ⟨[0, 1], [[1], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 67, [[], [7]]⟩, ⟨(some 1), 5, 66, [[]]⟩],
     .signedEnd 0 [1, 14] (some (1, 0, 2)) ⟨⟨[0, 1], [[1], [11]]⟩, ⟨[1, 0], [[], [19]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[1], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_8_8_9 : checkPairCase (survO.getD 8 default).2.2 (survO.getD 8 default).2.2
-    E_8_8_9.1 false (samePerms.contains E_8_8_9.1) E_8_8_9.2.1 E_8_8_9.2.2 = true := by decide +kernel
+    E_8_8_9.1 false (samePerms.contains E_8_8_9.1) E_8_8_9.2.1 E_8_8_9.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_8_8_10 : PEnt := ([4, 2, 3, 0, 1], none,
   [.signedAdd 4 [0, 1] none 3 3 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
@@ -173,7 +180,7 @@ def E_8_8_10 : PEnt := ([4, 2, 3, 0, 1], none,
     .signedAdd 21 [0, 8] (some (3, 2, 2)) 0 9 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 15], []]⟩, ⟨[0, 1], [[], [5]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 4, 64, [[]]⟩],
     .signedEnd 21 [0, 9] none ⟨⟨[1, 0], [[], [9, 18]]⟩, ⟨[0, 1], [[2, 15], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_8_8_10 : checkPairCase (survO.getD 8 default).2.2 (survO.getD 8 default).2.2
-    E_8_8_10.1 false (samePerms.contains E_8_8_10.1) E_8_8_10.2.1 E_8_8_10.2.2 = true := by decide +kernel
+    E_8_8_10.1 false (samePerms.contains E_8_8_10.1) E_8_8_10.2.1 E_8_8_10.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_8_8_11 : PEnt := ([4, 3, 2, 0, 1], none,
   [.signedAdd 4 [0, 1] none 3 3 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
@@ -184,12 +191,11 @@ def E_8_8_11 : PEnt := ([4, 3, 2, 0, 1], none,
     .signedAdd 21 [0, 8] (some (3, 2, 2)) 0 9 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 15], []]⟩, ⟨[0, 1], [[], [3]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 4, 64, [[]]⟩],
     .signedEnd 21 [0, 9] none ⟨⟨[1, 0], [[], [9, 18]]⟩, ⟨[0, 1], [[2, 15], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_8_8_11 : checkPairCase (survO.getD 8 default).2.2 (survO.getD 8 default).2.2
-    E_8_8_11.1 false (samePerms.contains E_8_8_11.1) E_8_8_11.2.1 E_8_8_11.2.2 = true := by decide +kernel
+    E_8_8_11.1 false (samePerms.contains E_8_8_11.1) E_8_8_11.2.1 E_8_8_11.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def C_8_8 : List PEnt := [E_8_8_0, E_8_8_1, E_8_8_2, E_8_8_3, E_8_8_4, E_8_8_5, E_8_8_6, E_8_8_7, E_8_8_8, E_8_8_9, E_8_8_10, E_8_8_11]
 
-theorem C_8_8_cov : covB (survO.getD 8 default).1 (survO.getD 8 default).1 (survO.getD 8 default).2.2 (survO.getD 8 default).2.2 C_8_8 = true := by
-  decide +kernel
+theorem C_8_8_cov : covB (survO.getD 8 default).1 (survO.getD 8 default).1 (survO.getD 8 default).2.2 (survO.getD 8 default).2.2 C_8_8 = true := P20.Fast202.covB_fast (by decide +kernel)
 
 theorem C_8_8_valid : ValidP (survO.getD 8 default).2.2 (survO.getD 8 default).2.2 C_8_8 := by
   intro c hc

@@ -1,4 +1,9 @@
-import P20.LastCases.Base138
+module
+
+public import P20.LastCases.Base138
+
+@[expose] public section
+
 /-!
 # E138N Real138: the real contest outcomes satisfy the rules of `dfs2`
 
@@ -64,7 +69,7 @@ theorem fz_get {y : Nat} {ms : List Nat} {c : Nat} (hc : c < 10) :
     (mkFz y ms).getD c 5 = if c = 0 then 1 else if c ∈ ms then y else 5 := by
   unfold mkFz
   rw [List.getD_eq_getElem?_getD, List.getElem?_map, List.getElem?_range hc]
-  simp only [Option.map_some', Option.getD_some]
+  simp only [Option.map_some, Option.getD_some]
   by_cases h0 : c = 0
   · subst h0; rfl
   · rw [if_neg (by intro h; exact h0 (Nat.eq_of_beq_eq_true h)), if_neg h0]

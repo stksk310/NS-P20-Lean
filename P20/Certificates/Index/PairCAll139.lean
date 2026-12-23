@@ -1,235 +1,240 @@
-import P20.Certificates.TwoColour.PairC_11_11
-import P20.Certificates.TwoColour.PairC_11_12
-import P20.Certificates.TwoColour.PairC_11_13
-import P20.Certificates.TwoColour.PairC_11_14
-import P20.Certificates.TwoColour.PairC_11_15
-import P20.Certificates.TwoColour.PairC_11_16
-import P20.Certificates.TwoColour.PairC_11_17
-import P20.Certificates.TwoColour.PairC_11_18
-import P20.Certificates.TwoColour.PairC_11_19
-import P20.Certificates.TwoColour.PairC_11_20
-import P20.Certificates.TwoColour.PairC_11_22
-import P20.Certificates.TwoColour.PairC_11_23
-import P20.Certificates.TwoColour.PairC_11_24
-import P20.Certificates.TwoColour.PairC_11_25
-import P20.Certificates.TwoColour.PairC_11_26
-import P20.Certificates.TwoColour.PairC_11_27
-import P20.Certificates.TwoColour.PairC_11_28
-import P20.Certificates.TwoColour.PairC_11_29
-import P20.Certificates.TwoColour.PairC_11_30
-import P20.Certificates.TwoColour.PairC_11_31
-import P20.Certificates.TwoColour.PairC_11_32
-import P20.Certificates.TwoColour.PairC_12_12
-import P20.Certificates.TwoColour.PairC_12_13
-import P20.Certificates.TwoColour.PairC_12_14
-import P20.Certificates.TwoColour.PairC_12_15
-import P20.Certificates.TwoColour.PairC_12_16
-import P20.Certificates.TwoColour.PairC_12_17
-import P20.Certificates.TwoColour.PairC_12_18
-import P20.Certificates.TwoColour.PairC_12_19
-import P20.Certificates.TwoColour.PairC_12_20
-import P20.Certificates.TwoColour.PairC_12_22
-import P20.Certificates.TwoColour.PairC_12_23
-import P20.Certificates.TwoColour.PairC_12_24
-import P20.Certificates.TwoColour.PairC_12_25
-import P20.Certificates.TwoColour.PairC_12_26
-import P20.Certificates.TwoColour.PairC_12_27
-import P20.Certificates.TwoColour.PairC_12_28
-import P20.Certificates.TwoColour.PairC_12_29
-import P20.Certificates.TwoColour.PairC_12_30
-import P20.Certificates.TwoColour.PairC_12_31
-import P20.Certificates.TwoColour.PairC_12_32
-import P20.Certificates.TwoColour.PairC_13_13
-import P20.Certificates.TwoColour.PairC_13_14
-import P20.Certificates.TwoColour.PairC_13_15
-import P20.Certificates.TwoColour.PairC_13_16
-import P20.Certificates.TwoColour.PairC_13_17
-import P20.Certificates.TwoColour.PairC_13_18
-import P20.Certificates.TwoColour.PairC_13_19
-import P20.Certificates.TwoColour.PairC_13_20
-import P20.Certificates.TwoColour.PairC_13_22
-import P20.Certificates.TwoColour.PairC_13_23
-import P20.Certificates.TwoColour.PairC_13_24
-import P20.Certificates.TwoColour.PairC_13_25
-import P20.Certificates.TwoColour.PairC_13_26
-import P20.Certificates.TwoColour.PairC_13_27
-import P20.Certificates.TwoColour.PairC_13_28
-import P20.Certificates.TwoColour.PairC_13_29
-import P20.Certificates.TwoColour.PairC_13_30
-import P20.Certificates.TwoColour.PairC_13_31
-import P20.Certificates.TwoColour.PairC_13_32
-import P20.Certificates.TwoColour.PairC_14_14
-import P20.Certificates.TwoColour.PairC_14_15
-import P20.Certificates.TwoColour.PairC_14_16
-import P20.Certificates.TwoColour.PairC_14_17
-import P20.Certificates.TwoColour.PairC_14_18
-import P20.Certificates.TwoColour.PairC_14_19
-import P20.Certificates.TwoColour.PairC_14_20
-import P20.Certificates.TwoColour.PairC_14_22
-import P20.Certificates.TwoColour.PairC_14_23
-import P20.Certificates.TwoColour.PairC_14_24
-import P20.Certificates.TwoColour.PairC_14_25
-import P20.Certificates.TwoColour.PairC_14_26
-import P20.Certificates.TwoColour.PairC_14_27
-import P20.Certificates.TwoColour.PairC_14_28
-import P20.Certificates.TwoColour.PairC_14_29
-import P20.Certificates.TwoColour.PairC_14_30
-import P20.Certificates.TwoColour.PairC_14_31
-import P20.Certificates.TwoColour.PairC_14_32
-import P20.Certificates.TwoColour.PairC_15_15
-import P20.Certificates.TwoColour.PairC_15_16
-import P20.Certificates.TwoColour.PairC_15_17
-import P20.Certificates.TwoColour.PairC_15_18
-import P20.Certificates.TwoColour.PairC_15_19
-import P20.Certificates.TwoColour.PairC_15_20
-import P20.Certificates.TwoColour.PairC_15_22
-import P20.Certificates.TwoColour.PairC_15_23
-import P20.Certificates.TwoColour.PairC_15_24
-import P20.Certificates.TwoColour.PairC_15_25
-import P20.Certificates.TwoColour.PairC_15_26
-import P20.Certificates.TwoColour.PairC_15_27
-import P20.Certificates.TwoColour.PairC_15_28
-import P20.Certificates.TwoColour.PairC_15_29
-import P20.Certificates.TwoColour.PairC_15_30
-import P20.Certificates.TwoColour.PairC_15_31
-import P20.Certificates.TwoColour.PairC_15_32
-import P20.Certificates.TwoColour.PairC_16_16
-import P20.Certificates.TwoColour.PairC_16_17
-import P20.Certificates.TwoColour.PairC_16_18
-import P20.Certificates.TwoColour.PairC_16_19
-import P20.Certificates.TwoColour.PairC_16_20
-import P20.Certificates.TwoColour.PairC_16_22
-import P20.Certificates.TwoColour.PairC_16_23
-import P20.Certificates.TwoColour.PairC_16_24
-import P20.Certificates.TwoColour.PairC_16_25
-import P20.Certificates.TwoColour.PairC_16_26
-import P20.Certificates.TwoColour.PairC_16_27
-import P20.Certificates.TwoColour.PairC_16_28
-import P20.Certificates.TwoColour.PairC_16_29
-import P20.Certificates.TwoColour.PairC_16_30
-import P20.Certificates.TwoColour.PairC_16_31
-import P20.Certificates.TwoColour.PairC_16_32
-import P20.Certificates.TwoColour.PairC_17_17
-import P20.Certificates.TwoColour.PairC_17_18
-import P20.Certificates.TwoColour.PairC_17_19
-import P20.Certificates.TwoColour.PairC_17_20
-import P20.Certificates.TwoColour.PairC_17_22
-import P20.Certificates.TwoColour.PairC_17_23
-import P20.Certificates.TwoColour.PairC_17_24
-import P20.Certificates.TwoColour.PairC_17_25
-import P20.Certificates.TwoColour.PairC_17_26
-import P20.Certificates.TwoColour.PairC_17_27
-import P20.Certificates.TwoColour.PairC_17_28
-import P20.Certificates.TwoColour.PairC_17_29
-import P20.Certificates.TwoColour.PairC_17_30
-import P20.Certificates.TwoColour.PairC_17_31
-import P20.Certificates.TwoColour.PairC_17_32
-import P20.Certificates.TwoColour.PairC_18_18
-import P20.Certificates.TwoColour.PairC_18_19
-import P20.Certificates.TwoColour.PairC_18_20
-import P20.Certificates.TwoColour.PairC_18_22
-import P20.Certificates.TwoColour.PairC_18_23
-import P20.Certificates.TwoColour.PairC_18_24
-import P20.Certificates.TwoColour.PairC_18_25
-import P20.Certificates.TwoColour.PairC_18_26
-import P20.Certificates.TwoColour.PairC_18_27
-import P20.Certificates.TwoColour.PairC_18_28
-import P20.Certificates.TwoColour.PairC_18_29
-import P20.Certificates.TwoColour.PairC_18_30
-import P20.Certificates.TwoColour.PairC_18_31
-import P20.Certificates.TwoColour.PairC_18_32
-import P20.Certificates.TwoColour.PairC_19_19
-import P20.Certificates.TwoColour.PairC_19_20
-import P20.Certificates.TwoColour.PairC_19_22
-import P20.Certificates.TwoColour.PairC_19_23
-import P20.Certificates.TwoColour.PairC_19_24
-import P20.Certificates.TwoColour.PairC_19_25
-import P20.Certificates.TwoColour.PairC_19_26
-import P20.Certificates.TwoColour.PairC_19_27
-import P20.Certificates.TwoColour.PairC_19_28
-import P20.Certificates.TwoColour.PairC_19_29
-import P20.Certificates.TwoColour.PairC_19_30
-import P20.Certificates.TwoColour.PairC_19_31
-import P20.Certificates.TwoColour.PairC_19_32
-import P20.Certificates.TwoColour.PairC_20_20
-import P20.Certificates.TwoColour.PairC_20_22
-import P20.Certificates.TwoColour.PairC_20_23
-import P20.Certificates.TwoColour.PairC_20_24
-import P20.Certificates.TwoColour.PairC_20_25
-import P20.Certificates.TwoColour.PairC_20_26
-import P20.Certificates.TwoColour.PairC_20_27
-import P20.Certificates.TwoColour.PairC_20_28
-import P20.Certificates.TwoColour.PairC_20_29
-import P20.Certificates.TwoColour.PairC_20_30
-import P20.Certificates.TwoColour.PairC_20_31
-import P20.Certificates.TwoColour.PairC_20_32
-import P20.Certificates.TwoColour.PairC_22_22
-import P20.Certificates.TwoColour.PairC_22_23
-import P20.Certificates.TwoColour.PairC_22_24
-import P20.Certificates.TwoColour.PairC_22_25
-import P20.Certificates.TwoColour.PairC_22_26
-import P20.Certificates.TwoColour.PairC_22_27
-import P20.Certificates.TwoColour.PairC_22_28
-import P20.Certificates.TwoColour.PairC_22_29
-import P20.Certificates.TwoColour.PairC_22_30
-import P20.Certificates.TwoColour.PairC_22_31
-import P20.Certificates.TwoColour.PairC_22_32
-import P20.Certificates.TwoColour.PairC_23_23
-import P20.Certificates.TwoColour.PairC_23_24
-import P20.Certificates.TwoColour.PairC_23_25
-import P20.Certificates.TwoColour.PairC_23_26
-import P20.Certificates.TwoColour.PairC_23_27
-import P20.Certificates.TwoColour.PairC_23_28
-import P20.Certificates.TwoColour.PairC_23_29
-import P20.Certificates.TwoColour.PairC_23_30
-import P20.Certificates.TwoColour.PairC_23_31
-import P20.Certificates.TwoColour.PairC_23_32
-import P20.Certificates.TwoColour.PairC_24_24
-import P20.Certificates.TwoColour.PairC_24_25
-import P20.Certificates.TwoColour.PairC_24_26
-import P20.Certificates.TwoColour.PairC_24_27
-import P20.Certificates.TwoColour.PairC_24_28
-import P20.Certificates.TwoColour.PairC_24_29
-import P20.Certificates.TwoColour.PairC_24_30
-import P20.Certificates.TwoColour.PairC_24_31
-import P20.Certificates.TwoColour.PairC_24_32
-import P20.Certificates.TwoColour.PairC_25_25
-import P20.Certificates.TwoColour.PairC_25_26
-import P20.Certificates.TwoColour.PairC_25_27
-import P20.Certificates.TwoColour.PairC_25_28
-import P20.Certificates.TwoColour.PairC_25_29
-import P20.Certificates.TwoColour.PairC_25_30
-import P20.Certificates.TwoColour.PairC_25_31
-import P20.Certificates.TwoColour.PairC_25_32
-import P20.Certificates.TwoColour.PairC_26_26
-import P20.Certificates.TwoColour.PairC_26_27
-import P20.Certificates.TwoColour.PairC_26_28
-import P20.Certificates.TwoColour.PairC_26_29
-import P20.Certificates.TwoColour.PairC_26_30
-import P20.Certificates.TwoColour.PairC_26_31
-import P20.Certificates.TwoColour.PairC_26_32
-import P20.Certificates.TwoColour.PairC_27_27
-import P20.Certificates.TwoColour.PairC_27_28
-import P20.Certificates.TwoColour.PairC_27_29
-import P20.Certificates.TwoColour.PairC_27_30
-import P20.Certificates.TwoColour.PairC_27_31
-import P20.Certificates.TwoColour.PairC_27_32
-import P20.Certificates.TwoColour.PairC_28_28
-import P20.Certificates.TwoColour.PairC_28_29
-import P20.Certificates.TwoColour.PairC_28_30
-import P20.Certificates.TwoColour.PairC_28_31
-import P20.Certificates.TwoColour.PairC_28_32
-import P20.Certificates.TwoColour.PairC_29_29
-import P20.Certificates.TwoColour.PairC_29_30
-import P20.Certificates.TwoColour.PairC_29_31
-import P20.Certificates.TwoColour.PairC_29_32
-import P20.Certificates.TwoColour.PairC_30_30
-import P20.Certificates.TwoColour.PairC_30_31
-import P20.Certificates.TwoColour.PairC_30_32
-import P20.Certificates.TwoColour.PairC_31_31
-import P20.Certificates.TwoColour.PairC_31_32
-import P20.Certificates.TwoColour.PairC_32_32
-import P20.TwoColour.Pair139
+module
+
+public import P20.Certificates.TwoColour.PairC_11_11
+public import P20.Certificates.TwoColour.PairC_11_12
+public import P20.Certificates.TwoColour.PairC_11_13
+public import P20.Certificates.TwoColour.PairC_11_14
+public import P20.Certificates.TwoColour.PairC_11_15
+public import P20.Certificates.TwoColour.PairC_11_16
+public import P20.Certificates.TwoColour.PairC_11_17
+public import P20.Certificates.TwoColour.PairC_11_18
+public import P20.Certificates.TwoColour.PairC_11_19
+public import P20.Certificates.TwoColour.PairC_11_20
+public import P20.Certificates.TwoColour.PairC_11_22
+public import P20.Certificates.TwoColour.PairC_11_23
+public import P20.Certificates.TwoColour.PairC_11_24
+public import P20.Certificates.TwoColour.PairC_11_25
+public import P20.Certificates.TwoColour.PairC_11_26
+public import P20.Certificates.TwoColour.PairC_11_27
+public import P20.Certificates.TwoColour.PairC_11_28
+public import P20.Certificates.TwoColour.PairC_11_29
+public import P20.Certificates.TwoColour.PairC_11_30
+public import P20.Certificates.TwoColour.PairC_11_31
+public import P20.Certificates.TwoColour.PairC_11_32
+public import P20.Certificates.TwoColour.PairC_12_12
+public import P20.Certificates.TwoColour.PairC_12_13
+public import P20.Certificates.TwoColour.PairC_12_14
+public import P20.Certificates.TwoColour.PairC_12_15
+public import P20.Certificates.TwoColour.PairC_12_16
+public import P20.Certificates.TwoColour.PairC_12_17
+public import P20.Certificates.TwoColour.PairC_12_18
+public import P20.Certificates.TwoColour.PairC_12_19
+public import P20.Certificates.TwoColour.PairC_12_20
+public import P20.Certificates.TwoColour.PairC_12_22
+public import P20.Certificates.TwoColour.PairC_12_23
+public import P20.Certificates.TwoColour.PairC_12_24
+public import P20.Certificates.TwoColour.PairC_12_25
+public import P20.Certificates.TwoColour.PairC_12_26
+public import P20.Certificates.TwoColour.PairC_12_27
+public import P20.Certificates.TwoColour.PairC_12_28
+public import P20.Certificates.TwoColour.PairC_12_29
+public import P20.Certificates.TwoColour.PairC_12_30
+public import P20.Certificates.TwoColour.PairC_12_31
+public import P20.Certificates.TwoColour.PairC_12_32
+public import P20.Certificates.TwoColour.PairC_13_13
+public import P20.Certificates.TwoColour.PairC_13_14
+public import P20.Certificates.TwoColour.PairC_13_15
+public import P20.Certificates.TwoColour.PairC_13_16
+public import P20.Certificates.TwoColour.PairC_13_17
+public import P20.Certificates.TwoColour.PairC_13_18
+public import P20.Certificates.TwoColour.PairC_13_19
+public import P20.Certificates.TwoColour.PairC_13_20
+public import P20.Certificates.TwoColour.PairC_13_22
+public import P20.Certificates.TwoColour.PairC_13_23
+public import P20.Certificates.TwoColour.PairC_13_24
+public import P20.Certificates.TwoColour.PairC_13_25
+public import P20.Certificates.TwoColour.PairC_13_26
+public import P20.Certificates.TwoColour.PairC_13_27
+public import P20.Certificates.TwoColour.PairC_13_28
+public import P20.Certificates.TwoColour.PairC_13_29
+public import P20.Certificates.TwoColour.PairC_13_30
+public import P20.Certificates.TwoColour.PairC_13_31
+public import P20.Certificates.TwoColour.PairC_13_32
+public import P20.Certificates.TwoColour.PairC_14_14
+public import P20.Certificates.TwoColour.PairC_14_15
+public import P20.Certificates.TwoColour.PairC_14_16
+public import P20.Certificates.TwoColour.PairC_14_17
+public import P20.Certificates.TwoColour.PairC_14_18
+public import P20.Certificates.TwoColour.PairC_14_19
+public import P20.Certificates.TwoColour.PairC_14_20
+public import P20.Certificates.TwoColour.PairC_14_22
+public import P20.Certificates.TwoColour.PairC_14_23
+public import P20.Certificates.TwoColour.PairC_14_24
+public import P20.Certificates.TwoColour.PairC_14_25
+public import P20.Certificates.TwoColour.PairC_14_26
+public import P20.Certificates.TwoColour.PairC_14_27
+public import P20.Certificates.TwoColour.PairC_14_28
+public import P20.Certificates.TwoColour.PairC_14_29
+public import P20.Certificates.TwoColour.PairC_14_30
+public import P20.Certificates.TwoColour.PairC_14_31
+public import P20.Certificates.TwoColour.PairC_14_32
+public import P20.Certificates.TwoColour.PairC_15_15
+public import P20.Certificates.TwoColour.PairC_15_16
+public import P20.Certificates.TwoColour.PairC_15_17
+public import P20.Certificates.TwoColour.PairC_15_18
+public import P20.Certificates.TwoColour.PairC_15_19
+public import P20.Certificates.TwoColour.PairC_15_20
+public import P20.Certificates.TwoColour.PairC_15_22
+public import P20.Certificates.TwoColour.PairC_15_23
+public import P20.Certificates.TwoColour.PairC_15_24
+public import P20.Certificates.TwoColour.PairC_15_25
+public import P20.Certificates.TwoColour.PairC_15_26
+public import P20.Certificates.TwoColour.PairC_15_27
+public import P20.Certificates.TwoColour.PairC_15_28
+public import P20.Certificates.TwoColour.PairC_15_29
+public import P20.Certificates.TwoColour.PairC_15_30
+public import P20.Certificates.TwoColour.PairC_15_31
+public import P20.Certificates.TwoColour.PairC_15_32
+public import P20.Certificates.TwoColour.PairC_16_16
+public import P20.Certificates.TwoColour.PairC_16_17
+public import P20.Certificates.TwoColour.PairC_16_18
+public import P20.Certificates.TwoColour.PairC_16_19
+public import P20.Certificates.TwoColour.PairC_16_20
+public import P20.Certificates.TwoColour.PairC_16_22
+public import P20.Certificates.TwoColour.PairC_16_23
+public import P20.Certificates.TwoColour.PairC_16_24
+public import P20.Certificates.TwoColour.PairC_16_25
+public import P20.Certificates.TwoColour.PairC_16_26
+public import P20.Certificates.TwoColour.PairC_16_27
+public import P20.Certificates.TwoColour.PairC_16_28
+public import P20.Certificates.TwoColour.PairC_16_29
+public import P20.Certificates.TwoColour.PairC_16_30
+public import P20.Certificates.TwoColour.PairC_16_31
+public import P20.Certificates.TwoColour.PairC_16_32
+public import P20.Certificates.TwoColour.PairC_17_17
+public import P20.Certificates.TwoColour.PairC_17_18
+public import P20.Certificates.TwoColour.PairC_17_19
+public import P20.Certificates.TwoColour.PairC_17_20
+public import P20.Certificates.TwoColour.PairC_17_22
+public import P20.Certificates.TwoColour.PairC_17_23
+public import P20.Certificates.TwoColour.PairC_17_24
+public import P20.Certificates.TwoColour.PairC_17_25
+public import P20.Certificates.TwoColour.PairC_17_26
+public import P20.Certificates.TwoColour.PairC_17_27
+public import P20.Certificates.TwoColour.PairC_17_28
+public import P20.Certificates.TwoColour.PairC_17_29
+public import P20.Certificates.TwoColour.PairC_17_30
+public import P20.Certificates.TwoColour.PairC_17_31
+public import P20.Certificates.TwoColour.PairC_17_32
+public import P20.Certificates.TwoColour.PairC_18_18
+public import P20.Certificates.TwoColour.PairC_18_19
+public import P20.Certificates.TwoColour.PairC_18_20
+public import P20.Certificates.TwoColour.PairC_18_22
+public import P20.Certificates.TwoColour.PairC_18_23
+public import P20.Certificates.TwoColour.PairC_18_24
+public import P20.Certificates.TwoColour.PairC_18_25
+public import P20.Certificates.TwoColour.PairC_18_26
+public import P20.Certificates.TwoColour.PairC_18_27
+public import P20.Certificates.TwoColour.PairC_18_28
+public import P20.Certificates.TwoColour.PairC_18_29
+public import P20.Certificates.TwoColour.PairC_18_30
+public import P20.Certificates.TwoColour.PairC_18_31
+public import P20.Certificates.TwoColour.PairC_18_32
+public import P20.Certificates.TwoColour.PairC_19_19
+public import P20.Certificates.TwoColour.PairC_19_20
+public import P20.Certificates.TwoColour.PairC_19_22
+public import P20.Certificates.TwoColour.PairC_19_23
+public import P20.Certificates.TwoColour.PairC_19_24
+public import P20.Certificates.TwoColour.PairC_19_25
+public import P20.Certificates.TwoColour.PairC_19_26
+public import P20.Certificates.TwoColour.PairC_19_27
+public import P20.Certificates.TwoColour.PairC_19_28
+public import P20.Certificates.TwoColour.PairC_19_29
+public import P20.Certificates.TwoColour.PairC_19_30
+public import P20.Certificates.TwoColour.PairC_19_31
+public import P20.Certificates.TwoColour.PairC_19_32
+public import P20.Certificates.TwoColour.PairC_20_20
+public import P20.Certificates.TwoColour.PairC_20_22
+public import P20.Certificates.TwoColour.PairC_20_23
+public import P20.Certificates.TwoColour.PairC_20_24
+public import P20.Certificates.TwoColour.PairC_20_25
+public import P20.Certificates.TwoColour.PairC_20_26
+public import P20.Certificates.TwoColour.PairC_20_27
+public import P20.Certificates.TwoColour.PairC_20_28
+public import P20.Certificates.TwoColour.PairC_20_29
+public import P20.Certificates.TwoColour.PairC_20_30
+public import P20.Certificates.TwoColour.PairC_20_31
+public import P20.Certificates.TwoColour.PairC_20_32
+public import P20.Certificates.TwoColour.PairC_22_22
+public import P20.Certificates.TwoColour.PairC_22_23
+public import P20.Certificates.TwoColour.PairC_22_24
+public import P20.Certificates.TwoColour.PairC_22_25
+public import P20.Certificates.TwoColour.PairC_22_26
+public import P20.Certificates.TwoColour.PairC_22_27
+public import P20.Certificates.TwoColour.PairC_22_28
+public import P20.Certificates.TwoColour.PairC_22_29
+public import P20.Certificates.TwoColour.PairC_22_30
+public import P20.Certificates.TwoColour.PairC_22_31
+public import P20.Certificates.TwoColour.PairC_22_32
+public import P20.Certificates.TwoColour.PairC_23_23
+public import P20.Certificates.TwoColour.PairC_23_24
+public import P20.Certificates.TwoColour.PairC_23_25
+public import P20.Certificates.TwoColour.PairC_23_26
+public import P20.Certificates.TwoColour.PairC_23_27
+public import P20.Certificates.TwoColour.PairC_23_28
+public import P20.Certificates.TwoColour.PairC_23_29
+public import P20.Certificates.TwoColour.PairC_23_30
+public import P20.Certificates.TwoColour.PairC_23_31
+public import P20.Certificates.TwoColour.PairC_23_32
+public import P20.Certificates.TwoColour.PairC_24_24
+public import P20.Certificates.TwoColour.PairC_24_25
+public import P20.Certificates.TwoColour.PairC_24_26
+public import P20.Certificates.TwoColour.PairC_24_27
+public import P20.Certificates.TwoColour.PairC_24_28
+public import P20.Certificates.TwoColour.PairC_24_29
+public import P20.Certificates.TwoColour.PairC_24_30
+public import P20.Certificates.TwoColour.PairC_24_31
+public import P20.Certificates.TwoColour.PairC_24_32
+public import P20.Certificates.TwoColour.PairC_25_25
+public import P20.Certificates.TwoColour.PairC_25_26
+public import P20.Certificates.TwoColour.PairC_25_27
+public import P20.Certificates.TwoColour.PairC_25_28
+public import P20.Certificates.TwoColour.PairC_25_29
+public import P20.Certificates.TwoColour.PairC_25_30
+public import P20.Certificates.TwoColour.PairC_25_31
+public import P20.Certificates.TwoColour.PairC_25_32
+public import P20.Certificates.TwoColour.PairC_26_26
+public import P20.Certificates.TwoColour.PairC_26_27
+public import P20.Certificates.TwoColour.PairC_26_28
+public import P20.Certificates.TwoColour.PairC_26_29
+public import P20.Certificates.TwoColour.PairC_26_30
+public import P20.Certificates.TwoColour.PairC_26_31
+public import P20.Certificates.TwoColour.PairC_26_32
+public import P20.Certificates.TwoColour.PairC_27_27
+public import P20.Certificates.TwoColour.PairC_27_28
+public import P20.Certificates.TwoColour.PairC_27_29
+public import P20.Certificates.TwoColour.PairC_27_30
+public import P20.Certificates.TwoColour.PairC_27_31
+public import P20.Certificates.TwoColour.PairC_27_32
+public import P20.Certificates.TwoColour.PairC_28_28
+public import P20.Certificates.TwoColour.PairC_28_29
+public import P20.Certificates.TwoColour.PairC_28_30
+public import P20.Certificates.TwoColour.PairC_28_31
+public import P20.Certificates.TwoColour.PairC_28_32
+public import P20.Certificates.TwoColour.PairC_29_29
+public import P20.Certificates.TwoColour.PairC_29_30
+public import P20.Certificates.TwoColour.PairC_29_31
+public import P20.Certificates.TwoColour.PairC_29_32
+public import P20.Certificates.TwoColour.PairC_30_30
+public import P20.Certificates.TwoColour.PairC_30_31
+public import P20.Certificates.TwoColour.PairC_30_32
+public import P20.Certificates.TwoColour.PairC_31_31
+public import P20.Certificates.TwoColour.PairC_31_32
+public import P20.Certificates.TwoColour.PairC_32_32
+public import P20.TwoColour.Pair139
+
+@[expose] public section
+
 /-! E139: the E89 certificates of pairs with a common empty column cover every kept pair. -/
 namespace P20.Chk
 /-- Certified pair (common empty column): every admissible renaming with `keepC` has a passing chain. -/

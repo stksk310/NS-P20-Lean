@@ -1,5 +1,10 @@
-import P20.SingleCell.Base125
-import P20.Assembly.Rest129
+module
+
+public import P20.SingleCell.Base125
+public import P20.Assembly.Rest129
+
+@[expose] public section
+
 /-!
 # E132C Core132: the E102-B entry follows from `nn` and `mn`
 

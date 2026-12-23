@@ -1,5 +1,10 @@
-import P20.Owned.Dbl120
-import P20.Owned.Shapes135
+module
+
+public import P20.Owned.Dbl120
+public import P20.Owned.Shapes135
+
+@[expose] public section
+
 /-!
 # E135C Class135: `rigidPair` from one classification
 

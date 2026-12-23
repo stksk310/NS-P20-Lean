@@ -1,4 +1,9 @@
-import P20.MissingColour.Wheel
+module
+
+public import P20.MissingColour.Wheel
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {p : Int} {x : Ix5 → Int} {i : Ix5} {a b c d : Nat}
 

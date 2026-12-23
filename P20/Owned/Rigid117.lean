@@ -1,5 +1,10 @@
-import P20.ThreeInput.One114
-import P20.Rectangle.Flat.Orbit113
+module
+
+public import P20.ThreeInput.One114
+public import P20.Rectangle.Flat.Orbit113
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical

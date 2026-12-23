@@ -1,4 +1,9 @@
-import P20.LastCases.Bridge138
+module
+
+public import P20.LastCases.Bridge138
+
+@[expose] public section
+
 /-!
 # E138N Pair138: two one-mark-one-edge colours in one frame (perm translation)
 -/

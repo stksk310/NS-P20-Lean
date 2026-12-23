@@ -1,4 +1,9 @@
-import P20.Rectangle.Shapes.NoMiddle108
+module
+
+public import P20.Rectangle.Shapes.NoMiddle108
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 variable (S : NS) {a b x y c : Int} {k l : Nat} {L G : List Int}

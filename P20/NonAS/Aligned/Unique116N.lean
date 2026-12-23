@@ -1,4 +1,9 @@
-import P20.NonAS.Aligned.Orbit116N
+module
+
+public import P20.NonAS.Aligned.Orbit116N
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {c k g η θ n m p w x r a a1 a2 a3 K : Int} {α β γ : Nat}
 
@@ -128,7 +133,7 @@ theorem extraPower (t : S.AlignedNG c k g η θ n m) (u : S.UniqueK116N c k a1 a
     S.coverDiv t u hp u.h2 hx
   have c3 := fun {i j l : Nat} (hx : p+n-a3 = (i:Int)*a1+(j:Int)*a2+(l:Int)*a3) =>
     S.coverDiv t u hp u.h3 hx
-  simp only [Int.natCast_add, Int.natCast_one, Int.natCast_zero, Int.add_mul, Int.one_mul,
+  try simp only [Int.natCast_add, Int.natCast_one, Int.natCast_zero, Int.add_mul, Int.one_mul,
     Int.zero_mul] at c1 c2 c3 fit
   rcases i with _|i <;> rcases j with _|j <;> rcases l with _|l <;>
     simp only [Int.natCast_add, Int.natCast_one, Int.natCast_zero, Int.add_mul, Int.one_mul,

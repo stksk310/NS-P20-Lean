@@ -1,3 +1,8 @@
+module
+
+
+@[expose] public section
+
 /-! Integer lattice lemma for a five-term wheel `f+n_i = a_{i+1} n_{i+1} + b_{i+2} n_{i+2}`.
 Pure integer arithmetic; no semigroup.  The rational argument of E91-P2 / E119R-M §3
 ("fractional parts") is carried out with integer remainders, and the rational solution is
@@ -133,11 +138,11 @@ theorem remainder (ok : W.Ok) {D : Int} (hD : 0 < D) (s : V5)
   let r : V5 := ⟨s.c0%D,s.c1%D,s.c2%D,s.c3%D,s.c4%D⟩
   let q : V5 := ⟨s.c0/D,s.c1/D,s.c2/D,s.c3/D,s.c4/D⟩
   have hs : s = V5.add r (V5.smul D q) := by
-    have e0 := Int.emod_add_ediv s.c0 D
-    have e1 := Int.emod_add_ediv s.c1 D
-    have e2 := Int.emod_add_ediv s.c2 D
-    have e3 := Int.emod_add_ediv s.c3 D
-    have e4 := Int.emod_add_ediv s.c4 D
+    have e0 := Int.emod_add_mul_ediv s.c0 D
+    have e1 := Int.emod_add_mul_ediv s.c1 D
+    have e2 := Int.emod_add_mul_ediv s.c2 D
+    have e3 := Int.emod_add_mul_ediv s.c3 D
+    have e4 := Int.emod_add_mul_ediv s.c4 D
     cases s; simp only [V5.add, V5.smul, r, q] at *; simp only [V5.mk.injEq]; omega
   have ec := W.cellAdd r (V5.smul D q)
   rw [W.cellSmul, ←hs] at ec
@@ -214,8 +219,8 @@ theorem twoCases {D k : Int} (hD : 0 < D) (l : 0 ≤ D*k) (u : D*k < 2*D) : k = 
 
 theorem pairMod {D : Int} (hD : 0 < D) (x : Int) :
     ∃ k, (k = 0 ∨ k = 1) ∧ x%D + (-x)%D = D*k ∧ (x%D = 0 → (-x)%D = 0) := by
-  have e := Int.emod_add_ediv x D
-  have e' := Int.emod_add_ediv (-x) D
+  have e := Int.emod_add_mul_ediv x D
+  have e' := Int.emod_add_mul_ediv (-x) D
   have n0 : 0 ≤ x % D := Int.emod_nonneg _ (by omega)
   have n1 : x % D < D := Int.emod_lt_of_pos _ hD
   have n2 : 0 ≤ (-x) % D := Int.emod_nonneg _ (by omega)

@@ -1,4 +1,9 @@
-import P20.SingleCell.Perm123
+module
+
+public import P20.SingleCell.Perm123
+
+@[expose] public section
+
 /-!
 # E123A MidCell123: E88 midpoint single cell (`E88/proofs/leaf.md`, single six tables)
 
@@ -370,7 +375,7 @@ theorem row0CoefM (sw : List Nat) (hs : sw ∈ [[1]])
       List.mem_cons, List.mem_nil_iff, or_false] at hc
     subst hc
     have h1 := hp (X : Int) (by simp [coefs])
-    simp only [coefs, List.map_cons, List.map_nil, List.getD_cons_succ, List.getD_cons_zero] at h1
+    try simp only [coefs, List.map_cons, List.map_nil, List.getD_cons_succ, List.getD_cons_zero] at h1
     apply Classical.byContradiction; intro hlt
     have X1 : X = 1 := by omega
     have only : ∀ d, d < 5 → bget (posRow A X I J K) d = true → d = 1 := by

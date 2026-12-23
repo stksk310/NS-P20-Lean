@@ -1,5 +1,10 @@
-import P20.SingleCell.Glue123
-import P20.Midpoint.Tables
+module
+
+public import P20.SingleCell.Glue123
+public import P20.Midpoint.Tables
+
+@[expose] public section
+
 /-! The E88 setting: a colour with a single cell `p + a = D_x`, and its support table. -/
 namespace P20.Chk
 open P20 P20.NS

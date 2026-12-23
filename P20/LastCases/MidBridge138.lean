@@ -1,5 +1,10 @@
-import P20.LastCases.Bridge138
-import P20.LastCases.MidReal138
+module
+
+public import P20.LastCases.Bridge138
+public import P20.LastCases.MidReal138
+
+@[expose] public section
+
 /-!
 # E138N MidBridge138: the setting of `MN129`
 

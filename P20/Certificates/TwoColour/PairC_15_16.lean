@@ -1,4 +1,10 @@
-import P20.TwoColour.Pair139
+module
+
+public import P20.TwoColour.Pair139
+public import P20.Fast.ChainSound
+
+@[expose] public section
+
 namespace P20.Chk
 set_option maxRecDepth 100000
 def PairC_15_16.d0 : List (List Nat × List Step) := [
@@ -20,8 +26,7 @@ def PairC_15_16.d0 : List (List Nat × List Step) := [
   ([4, 0, 2, 3, 1], [⟨0, [4, 14], some (4, 2), 1, [(0, [0, 0]), (2, [73, 0, 73]), (3, [24, 0, 24]), (4, [0, 0])]⟩, ⟨4, [0, 7], some (0, 1), 3, [(0, [0, 0]), (1, [2, 22, 2]), (2, [0, 0]), (4, [0, 0])]⟩, ⟨7, [5, 4], some (0, 2), 0, [(0, [0, 0]), (1, [22, 0, 22]), (2, [28, 0, 28]), (3, [24, 39, 24]), (4, [30, 0, 30])]⟩]),
   ([4, 3, 2, 0, 1], [⟨0, [4, 11], some (4, 2), 1, [(0, [0, 0]), (2, [58, 0, 58]), (3, [24, 0, 24]), (4, [0, 0])]⟩, ⟨4, [0, 15], some (0, 3), 0, [(0, [0, 0]), (1, [2, 22, 2]), (2, [0, 0]), (3, [79, 24, 79]), (4, [0, 0])]⟩]),
   ([4, 3, 2, 1, 0], [⟨7, [16, 15], some (0, 3), 0, [(0, [0, 0]), (1, [0, 0]), (2, [0, 0]), (3, [79, 39, 79]), (4, [85, 0, 85])]⟩])]
-theorem PairC_15_16.ok0 : partOK sel89 15 16 PairC_15_16.d0 = true := by
-  decide +kernel
+theorem PairC_15_16.ok0 : partOK sel89 15 16 PairC_15_16.d0 = true := P20.Fast202.partK_sound (by decide +kernel)
 def PairC_15_16.data : List (List Nat × List Step) := PairC_15_16.d0
 theorem PairC_15_16.ok : partOK sel89 15 16 PairC_15_16.data = true := PairC_15_16.ok0
 theorem PairC_15_16.cover : coverC P96 15 16 (PairC_15_16.data.map (·.1)) = true := by

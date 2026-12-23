@@ -1,4 +1,9 @@
-import P20.LastCases.Fam138
+module
+
+public import P20.LastCases.Fam138
+
+@[expose] public section
+
 /-!
 # E138N Words138: the mix-first cover words of a three-support cell
 

@@ -1,4 +1,9 @@
-import P20.MissingColour.Saturated
+module
+
+public import P20.MissingColour.Saturated
+
+@[expose] public section
+
 namespace P20.NS
 def press5 (a b c d : Int) := 0<b ∨ 0<a+b ∨ c≤a+b+d
 

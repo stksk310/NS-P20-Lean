@@ -1,4 +1,9 @@
-import P20.NonAS.Aligned.Pure116N
+module
+
+public import P20.NonAS.Aligned.Pure116N
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {c k g η θ n m s : Int}
 
@@ -99,8 +104,8 @@ theorem gResidue (t : S.AlignedNG c k g η θ n m) (h : η=g) (hs : S.mem s) :
 theorem gCoprime (t : S.AlignedNG c k g η θ n m) (h : η=g) : Int.gcd c (k-c) = 1 := by
   obtain ⟨j1,i1,e1⟩ := S.gResidue t h (S.tail (show S.F < S.F+1 by omega))
   obtain ⟨j2,i2,e2⟩ := S.gResidue t h (S.tail (show S.F < S.F+2 by omega))
-  have dc : (Int.gcd c (k-c) : Int) ∣ c := Int.gcd_dvd_left
-  have dk : (Int.gcd c (k-c) : Int) ∣ (k-c) := Int.gcd_dvd_right
+  have dc : (Int.gcd c (k-c) : Int) ∣ c := (Int.gcd_dvd_left _ _)
+  have dk : (Int.gcd c (k-c) : Int) ∣ (k-c) := (Int.gcd_dvd_right _ _)
   have d1 : (Int.gcd c (k-c) : Int) ∣ S.F+1 := by
     rw [e1]; exact Int.dvd_add (Int.dvd_trans dc (Int.dvd_mul_left _ _)) (Int.dvd_trans dk (Int.dvd_mul_left _ _))
   have d2 : (Int.gcd c (k-c) : Int) ∣ S.F+2 := by

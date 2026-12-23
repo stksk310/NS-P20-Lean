@@ -1,5 +1,9 @@
-import P20.NonAS.Aligned.WalkBridge116N
-import P20.NonAS.Aligned.TheoremB125
+module
+
+public import P20.NonAS.Aligned.WalkBridge116N
+public import P20.NonAS.Aligned.TheoremB125
+
+@[expose] public section
 
 /-!
 # E116N: atoms as items of the walk, and bags for pure elements

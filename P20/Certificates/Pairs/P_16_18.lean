@@ -1,4 +1,11 @@
-import P20.LastCases.PairCov138
+module
+
+public import P20.LastCases.PairCov138
+public import P20.Fast.Groups
+public import P20.Fast.Cover
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -7,14 +14,14 @@ open P20.Chk202 P20.Builder202
 def E_16_18_0 : PEnt := ([2, 1, 0, 3, 4], none,
   [.cycle 4 1 [18, 16]])
 theorem V_16_18_0 : checkPairCase (survO.getD 16 default).2.2 (survO.getD 18 default).2.2
-    E_16_18_0.1 false (samePerms.contains E_16_18_0.1) E_16_18_0.2.1 E_16_18_0.2.2 = true := by decide +kernel
+    E_16_18_0.1 false (samePerms.contains E_16_18_0.1) E_16_18_0.2.1 E_16_18_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_16_18_1 : PEnt := ([2, 1, 0, 4, 3], none,
   [.signedAdd 2 [0, 1] (some (4, 0, 2)) 4 2 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], []]⟩],
     .signedAdd 10 [0, 1] (some (2, 0, 0)) 3 7 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 11], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
     .signedEnd 2 [0, 3] (some (3, 1, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [4, 2]]⟩⟩])
 theorem V_16_18_1 : checkPairCase (survO.getD 16 default).2.2 (survO.getD 18 default).2.2
-    E_16_18_1.1 false (samePerms.contains E_16_18_1.1) E_16_18_1.2.1 E_16_18_1.2.2 = true := by decide +kernel
+    E_16_18_1.1 false (samePerms.contains E_16_18_1.1) E_16_18_1.2.1 E_16_18_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_16_18_2 : PEnt := ([2, 3, 1, 4, 0], none,
   [.signedAdd 2 [0, 6] (some (0, 4, 1)) 4 2 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [7]]⟩, ⟨[], []⟩⟩ [⟨(some 1), 4, 64, [[]]⟩],
@@ -59,7 +66,7 @@ def E_16_18_2 : PEnt := ([2, 3, 1, 4, 0], none,
     .signedAdd 0 [2, 10] (some (2, 4, 2)) 1 2 ⟨⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[26, 27], [21]]⟩⟩ [⟨(some 1), 6, 66, [[4]]⟩],
     .signedEnd 1 [2, 11] (some (2, 0, 2)) ⟨⟨[1, 0], [[], [25]]⟩, ⟨[0, 1], [[4], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [29]]⟩, ⟨[0, 1], [[26, 27], []]⟩⟩])
 theorem V_16_18_2 : checkPairCase (survO.getD 16 default).2.2 (survO.getD 18 default).2.2
-    E_16_18_2.1 false (samePerms.contains E_16_18_2.1) E_16_18_2.2.1 E_16_18_2.2.2 = true := by decide +kernel
+    E_16_18_2.1 false (samePerms.contains E_16_18_2.1) E_16_18_2.2.1 E_16_18_2.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_16_18_3 : PEnt := ([4, 2, 0, 1, 3], none,
   [.signedAdd 15 [0, 5] (some (0, 1, 2)) 2 7 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 15], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], [5]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [3]]⟩, ⟨(some 1), 3, 65, [[]]⟩],
@@ -115,12 +122,11 @@ def E_16_18_3 : PEnt := ([4, 2, 0, 1, 3], none,
     .signedAdd 16 [3, 9] (some (3, 4, 2)) 0 6 ⟨⟨[], []⟩, ⟨[0, 1], [[], [8]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[24, 20], []]⟩⟩ [⟨(some 1), 4, 65, [[]]⟩],
     .signedEnd 2 [3, 12] (some (3, 4, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [25]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[24], [15]]⟩⟩])
 theorem V_16_18_3 : checkPairCase (survO.getD 16 default).2.2 (survO.getD 18 default).2.2
-    E_16_18_3.1 false (samePerms.contains E_16_18_3.1) E_16_18_3.2.1 E_16_18_3.2.2 = true := by decide +kernel
+    E_16_18_3.1 false (samePerms.contains E_16_18_3.1) E_16_18_3.2.1 E_16_18_3.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def C_16_18 : List PEnt := [E_16_18_0, E_16_18_1, E_16_18_2, E_16_18_3]
 
-theorem C_16_18_cov : covB (survO.getD 16 default).1 (survO.getD 18 default).1 (survO.getD 16 default).2.2 (survO.getD 18 default).2.2 C_16_18 = true := by
-  decide +kernel
+theorem C_16_18_cov : covB (survO.getD 16 default).1 (survO.getD 18 default).1 (survO.getD 16 default).2.2 (survO.getD 18 default).2.2 C_16_18 = true := P20.Fast202.covB_fast (by decide +kernel)
 
 theorem C_16_18_valid : ValidP (survO.getD 16 default).2.2 (survO.getD 18 default).2.2 C_16_18 := by
   intro c hc

@@ -1,32 +1,37 @@
-import P20.LastCases.RootCov138
-import P20.Certificates.Index.Surv138
-import P20.Certificates.Tables.G_297
-import P20.Certificates.Tables.G_298
-import P20.Certificates.Tables.G_299
-import P20.Certificates.Tables.G_300
-import P20.Certificates.Tables.G_301
-import P20.Certificates.Tables.G_302
-import P20.Certificates.Tables.G_303
-import P20.Certificates.Tables.G_304
-import P20.Certificates.Tables.G_305
-import P20.Certificates.Tables.G_306
-import P20.Certificates.Tables.G_307
-import P20.Certificates.Tables.G_308
-import P20.Certificates.Tables.G_309
-import P20.Certificates.Tables.G_310
-import P20.Certificates.Tables.G_311
-import P20.Certificates.Tables.G_312
-import P20.Certificates.Tables.G_313
-import P20.Certificates.Tables.G_314
-import P20.Certificates.Tables.G_315
-import P20.Certificates.Tables.G_316
-import P20.Certificates.Tables.G_317
-import P20.Certificates.Tables.G_318
-import P20.Certificates.Tables.G_319
-import P20.Certificates.Tables.G_320
-import P20.Certificates.Tables.G_321
-import P20.Certificates.Tables.G_322
-import P20.Certificates.Tables.G_323
+module
+
+public import P20.LastCases.RootCov138
+public import P20.Certificates.Index.Surv138
+public import P20.Certificates.Tables.G_297
+public import P20.Certificates.Tables.G_298
+public import P20.Certificates.Tables.G_299
+public import P20.Certificates.Tables.G_300
+public import P20.Certificates.Tables.G_301
+public import P20.Certificates.Tables.G_302
+public import P20.Certificates.Tables.G_303
+public import P20.Certificates.Tables.G_304
+public import P20.Certificates.Tables.G_305
+public import P20.Certificates.Tables.G_306
+public import P20.Certificates.Tables.G_307
+public import P20.Certificates.Tables.G_308
+public import P20.Certificates.Tables.G_309
+public import P20.Certificates.Tables.G_310
+public import P20.Certificates.Tables.G_311
+public import P20.Certificates.Tables.G_312
+public import P20.Certificates.Tables.G_313
+public import P20.Certificates.Tables.G_314
+public import P20.Certificates.Tables.G_315
+public import P20.Certificates.Tables.G_316
+public import P20.Certificates.Tables.G_317
+public import P20.Certificates.Tables.G_318
+public import P20.Certificates.Tables.G_319
+public import P20.Certificates.Tables.G_320
+public import P20.Certificates.Tables.G_321
+public import P20.Certificates.Tables.G_322
+public import P20.Certificates.Tables.G_323
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138

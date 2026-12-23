@@ -1,4 +1,9 @@
-import P20.LastCases.Choose138
+module
+
+public import P20.LastCases.Choose138
+
+@[expose] public section
+
 /-!
 # E138N MidBase138: the support table of a one-mark-one-edge mid colour (E99-M)
 

@@ -1,4 +1,9 @@
-import P20.Midpoint.Words
+module
+
+public import P20.Midpoint.Words
+
+@[expose] public section
+
 namespace P20.NS
 -- A uniform interface is used for the reflection pair and the three gaps.
 set_option linter.unusedVariables false

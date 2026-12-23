@@ -1,4 +1,9 @@
-import P20.SingleCell.Real123
+module
+
+public import P20.SingleCell.Real123
+
+@[expose] public section
+
 /-!
 # E128 Beta128: the coefficient bounds behind the E89 edges
 

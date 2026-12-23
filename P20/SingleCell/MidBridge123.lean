@@ -1,5 +1,10 @@
-import P20.SingleCell.MidCell123
-import P20.Owned.Own120
+module
+
+public import P20.SingleCell.MidCell123
+public import P20.Owned.Own120
+
+@[expose] public section
+
 /-!
 # E123A MidBridge123: entry to the midpoint single cell
 

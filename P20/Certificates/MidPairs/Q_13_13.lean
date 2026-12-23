@@ -1,4 +1,11 @@
-import P20.LastCases.MNCov138
+module
+
+public import P20.LastCases.MNCov138
+public import P20.Fast.Groups
+public import P20.Fast.Cover
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -52,7 +59,7 @@ def EM_13_27_0 : PEnt := ([0, 2, 3, 1, 4], none,
     .signedAdd 18 [2, 11] (some (0, 3, 2)) 0 7 ⟨⟨[], []⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[17], [27]]⟩, ⟨[0, 1], [[27], []]⟩⟩ [⟨(some 1), 5, 66, [[]]⟩],
     .signedEnd 1 [2, 12] (some (0, 3, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [23, 31]]⟩, ⟨[0, 1], [[18], []]⟩, ⟨[0, 1], [[27], []]⟩⟩])
 theorem VM_13_27_0 : checkPairCase (survM.getD 13 default).2.2 (survB.getD 27 default).2.2
-    EM_13_27_0.1 true (samePerms.contains EM_13_27_0.1) EM_13_27_0.2.1 EM_13_27_0.2.2 = true := by decide +kernel
+    EM_13_27_0.1 true (samePerms.contains EM_13_27_0.1) EM_13_27_0.2.1 EM_13_27_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def EM_13_27_1 : PEnt := ([2, 0, 3, 4, 1], none,
   [.signedAdd 17 [0, 1] none 3 9 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 12], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
@@ -103,7 +110,7 @@ def EM_13_27_1 : PEnt := ([2, 0, 3, 4, 1], none,
     .signedAdd 8 [2, 3] (some (2, 3, 0)) 3 6 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[1, 0], [[1], [26, 22]]⟩⟩ [⟨(some 0), 3, 64, [[]]⟩],
     .signedEnd 1 [2, 4] none ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [26]]⟩, ⟨[0, 1], [[24], []]⟩, ⟨[0, 1], [[1], []]⟩⟩])
 theorem VM_13_27_1 : checkPairCase (survM.getD 13 default).2.2 (survB.getD 27 default).2.2
-    EM_13_27_1.1 true (samePerms.contains EM_13_27_1.1) EM_13_27_1.2.1 EM_13_27_1.2.2 = true := by decide +kernel
+    EM_13_27_1.1 true (samePerms.contains EM_13_27_1.1) EM_13_27_1.2.1 EM_13_27_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def EM_13_27_2 : PEnt := ([2, 1, 0, 3, 4], none,
   [.signedAdd 6 [0, 1] (some (1, 2, 2)) 2 0 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 6], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 2, 63, [[]]⟩],
@@ -111,20 +118,20 @@ def EM_13_27_2 : PEnt := ([2, 1, 0, 3, 4], none,
     .signedAdd 15 [0, 2] (some (2, 3, 0)) 4 7 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 11], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [2]]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
     .signedEnd 6 [0, 4] (some (3, 0, 2)) ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 6], []]⟩, ⟨[0, 1], [[], [3]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem VM_13_27_2 : checkPairCase (survM.getD 13 default).2.2 (survB.getD 27 default).2.2
-    EM_13_27_2.1 true (samePerms.contains EM_13_27_2.1) EM_13_27_2.2.1 EM_13_27_2.2.2 = true := by decide +kernel
+    EM_13_27_2.1 true (samePerms.contains EM_13_27_2.1) EM_13_27_2.2.1 EM_13_27_2.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def EM_13_27_3 : PEnt := ([2, 1, 0, 4, 3], none,
   [.signedAdd 6 [0, 1] (some (1, 2, 2)) 2 0 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 6], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 2, 63, [[]]⟩],
     .signedEnd 6 [0, 1] (some (1, 3, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 6], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem VM_13_27_3 : checkPairCase (survM.getD 13 default).2.2 (survB.getD 27 default).2.2
-    EM_13_27_3.1 true (samePerms.contains EM_13_27_3.1) EM_13_27_3.2.1 EM_13_27_3.2.2 = true := by decide +kernel
+    EM_13_27_3.1 true (samePerms.contains EM_13_27_3.1) EM_13_27_3.2.1 EM_13_27_3.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def CM_13_27 : List PEnt := [EM_13_27_0, EM_13_27_1, EM_13_27_2, EM_13_27_3]
 
 theorem CM_13_27_ok : covM (Nat.blt 27 survO.length) (survM.getD 13 default).1 (survB.getD 27 default).1 (survM.getD 13 default).2.2
       (survB.getD 27 default).2.2 CM_13_27 = true ∧
     ValidM (survM.getD 13 default).2.2 (survB.getD 27 default).2.2 CM_13_27 := by
-  refine ⟨by decide +kernel, fun c hc => ?_⟩
+  refine ⟨P20.Fast202.covM_fast (by decide +kernel), fun c hc => ?_⟩
   simp only [CM_13_27, List.mem_cons, List.not_mem_nil, or_false] at hc
   rcases hc with rfl | rfl | rfl | rfl
   · exact VM_13_27_0
@@ -184,7 +191,7 @@ def EM_13_28_0 : PEnt := ([0, 2, 3, 1, 4], none,
     .signedAdd 19 [2, 3] (some (1, 3, 2)) 3 10 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[1, 0], [[27], [4, 16]]⟩⟩ [⟨none, 0, 67, [[17], []]⟩, ⟨(some 0), 3, 64, [[]]⟩],
     .signedEnd 1 [2, 4] none ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [33]]⟩, ⟨[0, 1], [[18], []]⟩, ⟨[0, 1], [[27], []]⟩⟩])
 theorem VM_13_28_0 : checkPairCase (survM.getD 13 default).2.2 (survB.getD 28 default).2.2
-    EM_13_28_0.1 true (samePerms.contains EM_13_28_0.1) EM_13_28_0.2.1 EM_13_28_0.2.2 = true := by decide +kernel
+    EM_13_28_0.1 true (samePerms.contains EM_13_28_0.1) EM_13_28_0.2.1 EM_13_28_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def EM_13_28_1 : PEnt := ([2, 0, 3, 4, 1], none,
   [.signedAdd 17 [0, 1] none 3 9 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 12], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
@@ -240,7 +247,7 @@ def EM_13_28_1 : PEnt := ([2, 0, 3, 4, 1], none,
     .signedAdd 8 [2, 3] (some (2, 3, 0)) 3 6 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[], []⟩, ⟨[1, 0], [[1], [30, 24]]⟩⟩ [⟨(some 0), 3, 64, [[]]⟩],
     .signedEnd 1 [2, 4] none ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [31]]⟩, ⟨[0, 1], [[24], []]⟩, ⟨[0, 1], [[1], []]⟩⟩])
 theorem VM_13_28_1 : checkPairCase (survM.getD 13 default).2.2 (survB.getD 28 default).2.2
-    EM_13_28_1.1 true (samePerms.contains EM_13_28_1.1) EM_13_28_1.2.1 EM_13_28_1.2.2 = true := by decide +kernel
+    EM_13_28_1.1 true (samePerms.contains EM_13_28_1.1) EM_13_28_1.2.1 EM_13_28_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def EM_13_28_2 : PEnt := ([2, 1, 0, 3, 4], none,
   [.signedAdd 6 [0, 1] (some (1, 2, 2)) 2 0 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 6], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 2, 63, [[]]⟩],
@@ -248,20 +255,20 @@ def EM_13_28_2 : PEnt := ([2, 1, 0, 3, 4], none,
     .signedAdd 15 [0, 2] (some (2, 3, 0)) 4 7 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 11], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [2]]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], [1]]⟩, ⟨(some 1), 2, 65, [[]]⟩],
     .signedEnd 6 [0, 4] (some (3, 0, 2)) ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 6], []]⟩, ⟨[0, 1], [[], [3]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem VM_13_28_2 : checkPairCase (survM.getD 13 default).2.2 (survB.getD 28 default).2.2
-    EM_13_28_2.1 true (samePerms.contains EM_13_28_2.1) EM_13_28_2.2.1 EM_13_28_2.2.2 = true := by decide +kernel
+    EM_13_28_2.1 true (samePerms.contains EM_13_28_2.1) EM_13_28_2.2.1 EM_13_28_2.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def EM_13_28_3 : PEnt := ([2, 1, 0, 4, 3], none,
   [.signedAdd 6 [0, 1] (some (1, 2, 2)) 2 0 ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 6], []]⟩, ⟨[], []⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 2, 63, [[]]⟩],
     .signedEnd 6 [0, 1] (some (1, 3, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 6], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem VM_13_28_3 : checkPairCase (survM.getD 13 default).2.2 (survB.getD 28 default).2.2
-    EM_13_28_3.1 true (samePerms.contains EM_13_28_3.1) EM_13_28_3.2.1 EM_13_28_3.2.2 = true := by decide +kernel
+    EM_13_28_3.1 true (samePerms.contains EM_13_28_3.1) EM_13_28_3.2.1 EM_13_28_3.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def CM_13_28 : List PEnt := [EM_13_28_0, EM_13_28_1, EM_13_28_2, EM_13_28_3]
 
 theorem CM_13_28_ok : covM (Nat.blt 28 survO.length) (survM.getD 13 default).1 (survB.getD 28 default).1 (survM.getD 13 default).2.2
       (survB.getD 28 default).2.2 CM_13_28 = true ∧
     ValidM (survM.getD 13 default).2.2 (survB.getD 28 default).2.2 CM_13_28 := by
-  refine ⟨by decide +kernel, fun c hc => ?_⟩
+  refine ⟨P20.Fast202.covM_fast (by decide +kernel), fun c hc => ?_⟩
   simp only [CM_13_28, List.mem_cons, List.not_mem_nil, or_false] at hc
   rcases hc with rfl | rfl | rfl | rfl
   · exact VM_13_28_0
@@ -272,29 +279,29 @@ theorem CM_13_28_ok : covM (Nat.blt 28 survO.length) (survM.getD 13 default).1 (
 def EM_13_29_0 : PEnt := ([1, 3, 2, 0, 4], none,
   [.cycle 1 1 [14, 12]])
 theorem VM_13_29_0 : checkPairCase (survM.getD 13 default).2.2 (survB.getD 29 default).2.2
-    EM_13_29_0.1 true (samePerms.contains EM_13_29_0.1) EM_13_29_0.2.1 EM_13_29_0.2.2 = true := by decide +kernel
+    EM_13_29_0.1 true (samePerms.contains EM_13_29_0.1) EM_13_29_0.2.1 EM_13_29_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def EM_13_29_1 : PEnt := ([2, 1, 0, 3, 4], none,
   [.cycle 4 1 [20, 18]])
 theorem VM_13_29_1 : checkPairCase (survM.getD 13 default).2.2 (survB.getD 29 default).2.2
-    EM_13_29_1.1 true (samePerms.contains EM_13_29_1.1) EM_13_29_1.2.1 EM_13_29_1.2.2 = true := by decide +kernel
+    EM_13_29_1.1 true (samePerms.contains EM_13_29_1.1) EM_13_29_1.2.1 EM_13_29_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def EM_13_29_2 : PEnt := ([2, 1, 0, 4, 3], none,
   [.signedEnd 6 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 6], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem VM_13_29_2 : checkPairCase (survM.getD 13 default).2.2 (survB.getD 29 default).2.2
-    EM_13_29_2.1 true (samePerms.contains EM_13_29_2.1) EM_13_29_2.2.1 EM_13_29_2.2.2 = true := by decide +kernel
+    EM_13_29_2.1 true (samePerms.contains EM_13_29_2.1) EM_13_29_2.2.1 EM_13_29_2.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def EM_13_29_3 : PEnt := ([4, 3, 0, 2, 1], none,
   [.cycle 1 1 [14, 12]])
 theorem VM_13_29_3 : checkPairCase (survM.getD 13 default).2.2 (survB.getD 29 default).2.2
-    EM_13_29_3.1 true (samePerms.contains EM_13_29_3.1) EM_13_29_3.2.1 EM_13_29_3.2.2 = true := by decide +kernel
+    EM_13_29_3.1 true (samePerms.contains EM_13_29_3.1) EM_13_29_3.2.1 EM_13_29_3.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def CM_13_29 : List PEnt := [EM_13_29_0, EM_13_29_1, EM_13_29_2, EM_13_29_3]
 
 theorem CM_13_29_ok : covM (Nat.blt 29 survO.length) (survM.getD 13 default).1 (survB.getD 29 default).1 (survM.getD 13 default).2.2
       (survB.getD 29 default).2.2 CM_13_29 = true ∧
     ValidM (survM.getD 13 default).2.2 (survB.getD 29 default).2.2 CM_13_29 := by
-  refine ⟨by decide +kernel, fun c hc => ?_⟩
+  refine ⟨P20.Fast202.covM_fast (by decide +kernel), fun c hc => ?_⟩
   simp only [CM_13_29, List.mem_cons, List.not_mem_nil, or_false] at hc
   rcases hc with rfl | rfl | rfl | rfl
   · exact VM_13_29_0

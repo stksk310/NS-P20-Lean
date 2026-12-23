@@ -1,4 +1,9 @@
-import P20.Reduction.GapFive
+module
+
+public import P20.Reduction.GapFive
+
+@[expose] public section
+
 namespace P20.NS
 set_option maxHeartbeats 4000000
 set_option maxRecDepth 8000

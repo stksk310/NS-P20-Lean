@@ -1,4 +1,9 @@
-import P20.SingleCell.Ext124
+module
+
+public import P20.SingleCell.Ext124
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical

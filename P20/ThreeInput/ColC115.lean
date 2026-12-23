@@ -1,4 +1,9 @@
-import P20.ThreeInput.ColE115
+module
+
+public import P20.ThreeInput.ColE115
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -208,7 +213,7 @@ theorem ccTheta115 (t : S.LargeAS l g) {a₁ b₁ c₁ : Int}
   have nn (q : Int) : 0≤S.surplus113 g q := by
     unfold surplus113
     have u := totLe (l:=g) (w:=fun _ => 0) (v:=fun k => max 0 (S.val113 g q k-4))
-      (fun _ _ => by dsimp only;omega)
+      (fun _ _ => by omega)
     rw [totConst,Int.zero_mul] at u
     exact u
   have mm0 : 0≤S.mmCount115 g R := by

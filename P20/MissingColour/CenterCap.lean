@@ -1,4 +1,9 @@
-import P20.MissingColour.ThreeCycle
+module
+
+public import P20.MissingColour.ThreeCycle
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 variable (S : NS) {p i j k x y z : Int} {g : List Int}

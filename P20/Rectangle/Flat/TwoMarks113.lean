@@ -1,4 +1,9 @@
-import P20.Rectangle.Flat.Local113
+module
+
+public import P20.Rectangle.Flat.Local113
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -7,7 +12,7 @@ variable (S : NS) {l g : List Int} {p q i j z v : Int}
 theorem surplusOne113 (mi : i∈g) :
     S.val113 g p i-4≤S.surplus113 g p := by
   have u := totLe (l:=g.erase i) (w:=fun _ => 0)
-    (v:=fun j => max 0 (S.val113 g p j-4)) (fun _ _ => by dsimp only;omega)
+    (v:=fun j => max 0 (S.val113 g p j-4)) (fun _ _ => by omega)
   rw [totConst,Int.zero_mul] at u
   unfold surplus113
   rw [totPerm (List.perm_cons_erase mi),totCons]
@@ -17,7 +22,7 @@ theorem surplusTwo113 (nd : g.Nodup) (mi : i∈g) (mj : j∈g) (ne : i≠j) :
     S.val113 g p i + S.val113 g p j-8≤S.surplus113 g p := by
   have mj' := (List.Nodup.mem_erase_iff nd).mpr ⟨Ne.symm ne,mj⟩
   have u := totLe (l:=(g.erase i).erase j) (w:=fun _ => 0)
-    (v:=fun j => max 0 (S.val113 g p j-4)) (fun _ _ => by dsimp only;omega)
+    (v:=fun j => max 0 (S.val113 g p j-4)) (fun _ _ => by omega)
   rw [totConst,Int.zero_mul] at u
   unfold surplus113
   rw [totPerm (List.perm_cons_erase mi),totCons,totPerm (List.perm_cons_erase mj'),totCons]

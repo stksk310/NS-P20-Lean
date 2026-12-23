@@ -1,4 +1,9 @@
-import P20.Basic
+module
+
+public import P20.Basic
+
+@[expose] public section
+
 /-!
 # The textbook statement of Problem 20, and its equivalence with `P20.Goal`
 

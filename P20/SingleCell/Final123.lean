@@ -1,4 +1,9 @@
-import P20.SingleCell.Final133
+module
+
+public import P20.SingleCell.Final133
+
+@[expose] public section
+
 /-!
 # E136F override for the module `Final123`
 

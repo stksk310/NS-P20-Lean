@@ -1,5 +1,9 @@
-import P20.Assembly.Final201
-import P20.Checker.Chk202
+module
+
+public import P20.Assembly.Final201
+public import P20.Checker.Chk202
+
+@[expose] public section
 
 /-!
 # E202N Sound202: Semigroup Bridge for `Chk202` (`E99-L`, `E102-C`, `E102-L`, `E93-D`)

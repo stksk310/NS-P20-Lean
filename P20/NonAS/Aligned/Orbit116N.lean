@@ -1,4 +1,9 @@
-import P20.NonAS.Aligned.Stair116N
+module
+
+public import P20.NonAS.Aligned.Stair116N
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {c k g η θ n m : Int}
 

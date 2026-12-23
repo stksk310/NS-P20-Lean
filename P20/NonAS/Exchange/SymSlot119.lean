@@ -1,4 +1,9 @@
-import P20.NonAS.Exchange.SymNF119
+module
+
+public import P20.NonAS.Exchange.SymNF119
+
+@[expose] public section
+
 namespace P20.Herzog
 
 /-! Pure coordinate arithmetic of the symmetric exchange case.

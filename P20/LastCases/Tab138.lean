@@ -1,3 +1,8 @@
+module
+
+
+@[expose] public section
+
 /-!
 # E138N Tab138: the support tables of a one-mark-one-edge colour, by contests
 

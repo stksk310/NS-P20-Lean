@@ -1,5 +1,10 @@
-import P20.TwoColour.Bridge128
-import P20.TwoColour.MidDefs128
+module
+
+public import P20.TwoColour.Bridge128
+public import P20.TwoColour.MidDefs128
+
+@[expose] public section
+
 /-!
 # E128 BridgeMid128: a non-midpoint single-cell colour and a midpoint single-cell colour
 
@@ -550,7 +555,7 @@ theorem groupSound (u : Nat) (perm : List Nat) (g : List MEntry) (wit : List Nat
     rw [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem (by rw [mid89_len]; omega)]; rfl
   refine ⟨g[wit[m]], List.getElem_mem hlt, ?_⟩
   have he := h1 _ (List.getElem_mem hlt)
-  simp only [Bool.and_eq_true] at he
+  try simp only [Bool.and_eq_true] at he
   rw [hm']
   exact ⟨he.1, he.2, ht, hag⟩
 

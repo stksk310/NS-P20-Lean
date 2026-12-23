@@ -1,4 +1,9 @@
-import P20.Rectangle.Replacement.Lanes109
+module
+
+public import P20.Rectangle.Replacement.Lanes109
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b x y c p : Int} {k l u v m n i j h w U V : Nat}
 

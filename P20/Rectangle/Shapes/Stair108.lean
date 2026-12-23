@@ -1,4 +1,9 @@
-import P20.Rectangle.Shapes.Orient108
+module
+
+public import P20.Rectangle.Shapes.Orient108
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b x y c : Int} {k l i j d e r v R V I J m n s w : Nat}
 

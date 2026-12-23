@@ -1,4 +1,9 @@
-import P20.Reduction.RowsNG
+module
+
+public import P20.Reduction.RowsNG
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {K p q a b c u v r : Int}
 

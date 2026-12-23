@@ -1,3 +1,8 @@
+module
+
+
+@[expose] public section
+
 /-!
 # E125W: the walk model of `Ap(S,k)` (η=F, modulus `k`, step `c`)
 

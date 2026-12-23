@@ -1,4 +1,11 @@
-import P20.LastCases.PairCov138
+module
+
+public import P20.LastCases.PairCov138
+public import P20.Fast.Groups
+public import P20.Fast.Cover
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -7,28 +14,27 @@ open P20.Chk202 P20.Builder202
 def E_15_29_0 : PEnt := ([2, 1, 0, 3, 4], none,
   [.cycle 4 1 [17, 15]])
 theorem V_15_29_0 : checkPairCase (survO.getD 15 default).2.2 (survO.getD 29 default).2.2
-    E_15_29_0.1 false (samePerms.contains E_15_29_0.1) E_15_29_0.2.1 E_15_29_0.2.2 = true := by decide +kernel
+    E_15_29_0.1 false (samePerms.contains E_15_29_0.1) E_15_29_0.2.1 E_15_29_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_15_29_1 : PEnt := ([2, 1, 0, 4, 3], none,
   [.signedAdd 2 [0, 1] (some (4, 0, 2)) 4 2 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], []]⟩],
     .signedEnd 2 [0, 3] (some (3, 1, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [4, 2]]⟩⟩])
 theorem V_15_29_1 : checkPairCase (survO.getD 15 default).2.2 (survO.getD 29 default).2.2
-    E_15_29_1.1 false (samePerms.contains E_15_29_1.1) E_15_29_1.2.1 E_15_29_1.2.2 = true := by decide +kernel
+    E_15_29_1.1 false (samePerms.contains E_15_29_1.1) E_15_29_1.2.1 E_15_29_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_15_29_2 : PEnt := ([3, 2, 1, 0, 4], none,
   [.cycle 4 1 [15, 13]])
 theorem V_15_29_2 : checkPairCase (survO.getD 15 default).2.2 (survO.getD 29 default).2.2
-    E_15_29_2.1 false (samePerms.contains E_15_29_2.1) E_15_29_2.2.1 E_15_29_2.2.2 = true := by decide +kernel
+    E_15_29_2.1 false (samePerms.contains E_15_29_2.1) E_15_29_2.2.1 E_15_29_2.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_15_29_3 : PEnt := ([4, 3, 2, 0, 1], none,
   [.cycle 1 1 [17, 15]])
 theorem V_15_29_3 : checkPairCase (survO.getD 15 default).2.2 (survO.getD 29 default).2.2
-    E_15_29_3.1 false (samePerms.contains E_15_29_3.1) E_15_29_3.2.1 E_15_29_3.2.2 = true := by decide +kernel
+    E_15_29_3.1 false (samePerms.contains E_15_29_3.1) E_15_29_3.2.1 E_15_29_3.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def C_15_29 : List PEnt := [E_15_29_0, E_15_29_1, E_15_29_2, E_15_29_3]
 
-theorem C_15_29_cov : covB (survO.getD 15 default).1 (survO.getD 29 default).1 (survO.getD 15 default).2.2 (survO.getD 29 default).2.2 C_15_29 = true := by
-  decide +kernel
+theorem C_15_29_cov : covB (survO.getD 15 default).1 (survO.getD 29 default).1 (survO.getD 15 default).2.2 (survO.getD 29 default).2.2 C_15_29 = true := P20.Fast202.covB_fast (by decide +kernel)
 
 theorem C_15_29_valid : ValidP (survO.getD 15 default).2.2 (survO.getD 29 default).2.2 C_15_29 := by
   intro c hc

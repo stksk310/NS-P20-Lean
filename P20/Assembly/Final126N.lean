@@ -1,5 +1,9 @@
-import P20.Assembly.Final121
-import P20.NonAS.Aligned.Chain116N
+module
+
+public import P20.Assembly.Final121
+public import P20.NonAS.Aligned.Chain116N
+
+@[expose] public section
 
 /-!
 # E126N: one-argument final connection

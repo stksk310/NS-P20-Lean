@@ -1,4 +1,9 @@
-import P20.MissingColour.Shift107
+module
+
+public import P20.MissingColour.Shift107
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b x y c p : Int} {k l : Nat} {L G : List Int}
 

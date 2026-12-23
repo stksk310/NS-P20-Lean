@@ -1,4 +1,9 @@
-import P20.LastCases.Choose138
+module
+
+public import P20.LastCases.Choose138
+
+@[expose] public section
+
 /-!
 # E138N Swap138: the `j ↔ k` symmetry
 

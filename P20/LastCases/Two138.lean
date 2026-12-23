@@ -1,5 +1,10 @@
-import P20.LastCases.MN138
-import P20.Certificates.Index.Idx138
+module
+
+public import P20.LastCases.MN138
+public import P20.Certificates.Index.Idx138
+
+@[expose] public section
+
 /-!
 # E138N Two138: the single-colour certificates that need stage 2 are those of `surv2`
 -/

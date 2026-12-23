@@ -1,4 +1,9 @@
-import P20.Reduction.Defects
+module
+
+public import P20.Reduction.Defects
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {η θ n m c k g x : Int}
 

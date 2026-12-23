@@ -1,5 +1,10 @@
-import P20.TwoColour.Lists128
-import P20.TwoColour.Beta128
+module
+
+public import P20.TwoColour.Lists128
+public import P20.TwoColour.Beta128
+
+@[expose] public section
+
 /-!
 # E128 Bridge128: two single-column colours satisfy every hypothesis of a pair certificate
 
@@ -181,7 +186,7 @@ theorem sumSplit (M : Int → Prop) (h0 : M 0) (hadd : ∀ u v, M u → M v → 
       refine ⟨c * f b + rest, hadd _ _ (intMem M h0 hadd (hf b (l5 b (by simp))) (by have := hpos c (by simp); omega)) hr, ?_⟩
       rw [eq, List.idxOf_cons]
       have : (b == a) = false := by simp [Ne.symm e]
-      simp only [this, cond_false, List.getD_cons_succ]
+      simp only [this, Bool.false_eq_true, if_false, List.getD_cons_succ]
       omega
 
 

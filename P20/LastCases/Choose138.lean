@@ -1,5 +1,10 @@
-import P20.LastCases.Words138
-import P20.LastCases.Cert138
+module
+
+public import P20.LastCases.Words138
+public import P20.LastCases.Cert138
+
+@[expose] public section
+
 /-!
 # E138N Choose138: the family list of a table and the real family
 

@@ -1,5 +1,10 @@
-import P20.SingleCell.Fin123
-import P20.Midpoint.Words
+module
+
+public import P20.SingleCell.Fin123
+public import P20.Midpoint.Words
+
+@[expose] public section
+
 /-! From a numerical semigroup to the support tables of E88: rows and word families. -/
 namespace P20.Chk
 open P20 P20.NS

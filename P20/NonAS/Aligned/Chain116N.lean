@@ -1,4 +1,8 @@
-import P20.NonAS.Aligned.Gcd116N
+module
+
+public import P20.NonAS.Aligned.Gcd116N
+
+@[expose] public section
 
 /-!
 # E116N: the chain property of the three residual atoms (closes `ChainHyp116N`)

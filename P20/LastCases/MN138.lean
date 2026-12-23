@@ -1,6 +1,11 @@
-import P20.LastCases.NN138
-import P20.LastCases.MidBridge138
-import P20.LastCases.MidCert138
+module
+
+public import P20.LastCases.NN138
+public import P20.LastCases.MidBridge138
+public import P20.LastCases.MidCert138
+
+@[expose] public section
+
 /-!
 # E138N MN138: `MN129` from the single-colour, mid-colour and pair-stage finite checks
 -/
@@ -48,7 +53,7 @@ theorem two2_sound {G : List Group} (h : two2B G = true) {e : SKey} (hl : lookup
   · cases hl
   · rename_i g hg
     have ht : g.1 = e.1 := by simpa using List.find?_some hg
-    obtain ⟨c, hc, h2⟩ := Option.map_eq_some'.mp hl
+    obtain ⟨c, hc, h2⟩ := Option.map_eq_some_iff.mp hl
     have hck := List.find?_some hc
     simp only [Bool.and_eq_true, beq_iff_eq] at hck
     have := List.all_eq_true.mp (List.all_eq_true.mp h g (List.mem_of_find?_eq_some hg)) c (List.mem_of_find?_eq_some hc)

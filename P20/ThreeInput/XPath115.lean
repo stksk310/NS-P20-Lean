@@ -1,4 +1,9 @@
-import P20.ThreeInput.Path115
+module
+
+public import P20.ThreeInput.Path115
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical

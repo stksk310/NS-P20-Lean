@@ -1,4 +1,9 @@
-import P20.Rectangle.Shapes.Cross108
+module
+
+public import P20.Rectangle.Shapes.Cross108
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b x y c : Int} {k l i j r v : Nat}
 

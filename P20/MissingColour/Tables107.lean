@@ -1,7 +1,12 @@
-import P20.MissingColour.Form0
-import P20.MissingColour.Form2
-import P20.MissingColour.Form3
-import P20.MissingColour.Enumerate
+module
+
+public import P20.MissingColour.Form0
+public import P20.MissingColour.Form2
+public import P20.MissingColour.Form3
+public import P20.MissingColour.Enumerate
+
+@[expose] public section
+
 namespace P20.NS
 set_option maxHeartbeats 4000000
 set_option maxRecDepth 5000

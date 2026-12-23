@@ -1,5 +1,10 @@
-import P20.LastCases.MN138
-import P20.LastCases.PairCov138
+module
+
+public import P20.LastCases.MN138
+public import P20.LastCases.PairCov138
+
+@[expose] public section
+
 /-!
 # E138N MNCov138: Boolean coverage of one pair (open mid family, thin survivor)
 -/
@@ -57,6 +62,8 @@ theorem covM_sound {isO : Bool} {tA tB : List Nat} {wA wB : List (List Nat)} {cs
     · exact absurd h2 hct
     · have := hasE_soundM hv h2; rw [hs] at this; exact this
 
+set_option synthInstance.maxSize 10000 in
+set_option synthInstance.maxHeartbeats 0 in
 theorem survO_split : ∀ b < survB.length, (survB.getD b default) ∈ survO → Nat.blt b survO.length = true := by
   decide +kernel
 

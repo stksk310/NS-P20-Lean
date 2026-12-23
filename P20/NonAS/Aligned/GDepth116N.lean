@@ -1,5 +1,10 @@
-import P20.NonAS.Aligned.Bridge116N
-import P20.NonAS.Aligned.Unique116N
+module
+
+public import P20.NonAS.Aligned.Bridge116N
+public import P20.NonAS.Aligned.Unique116N
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS)
 

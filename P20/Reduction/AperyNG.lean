@@ -1,4 +1,9 @@
-import P20.Reduction.Levels
+module
+
+public import P20.Reduction.Levels
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {c k g η θ n m w p : Int}
 

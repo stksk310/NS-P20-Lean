@@ -1,9 +1,13 @@
-import P20.ThreeInput.Last115
-import P20.NonAS.Exchange.SymDisp119
-import P20.NonAS.Exchange.Final119
-import P20.Owned.Own120
-import P20.SingleCell.FormA125
-import P20.SingleCell.FormBB125
+module
+
+public import P20.ThreeInput.Last115
+public import P20.NonAS.Exchange.SymDisp119
+public import P20.NonAS.Exchange.Final119
+public import P20.Owned.Own120
+public import P20.SingleCell.FormA125
+public import P20.SingleCell.FormBB125
+
+@[expose] public section
 
 /-!
 # E201C Final201: Unified Final Connection for NS-P20

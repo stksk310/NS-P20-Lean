@@ -1,4 +1,9 @@
-import P20.NonAS.Exchange.SymClose119
+module
+
+public import P20.NonAS.Exchange.SymClose119
+
+@[expose] public section
+
 namespace P20.Herzog
 
 /-- Normalizing the critical relation of `d` (`0≤γ<ra`). -/
@@ -6,7 +11,7 @@ theorem mkSy {a b d ra rb rd γ' ε' : Int} (ha : 0<a) (hb : 0<b) (hd : 0<d)
     (ca : Crit a b d ra) (cb : Crit b a d rb) (cd : Crit d a b rd)
     (e1 : ra*a=rb*b) (ed : rd*d=γ'*a+ε'*b) (g0 : 0≤γ') (e0 : 0≤ε')
     (ra2 : 2≤ra) (rb2 : 2≤rb) (rd2 : 2≤rd) : ∃ γ ε, Sy a b d ra rb rd γ ε := by
-  have q := Int.emod_add_ediv γ' ra
+  have q := Int.emod_add_mul_ediv γ' ra
   have x0 := Int.emod_nonneg γ' (show ra≠0 by omega)
   have x1 := Int.emod_lt_of_pos γ' (show 0<ra by omega)
   have q0 : 0≤γ'/ra := Int.ediv_nonneg g0 (by omega)

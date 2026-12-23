@@ -1,4 +1,9 @@
-import P20.Rectangle.Shapes.Pick108
+module
+
+public import P20.Rectangle.Shapes.Pick108
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b x y c : Int} {k l d e m n R V T W : Nat} {L G : List Int}
 

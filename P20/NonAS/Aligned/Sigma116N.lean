@@ -1,4 +1,8 @@
-import P20.NonAS.Aligned.FNG116N
+module
+
+public import P20.NonAS.Aligned.FNG116N
+
+@[expose] public section
 
 /-!
 # E116N: the `+k` transfer σ in the η=F aligned case (no coprimality assumed)

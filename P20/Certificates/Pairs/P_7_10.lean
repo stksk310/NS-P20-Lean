@@ -1,4 +1,11 @@
-import P20.LastCases.PairCov138
+module
+
+public import P20.LastCases.PairCov138
+public import P20.Fast.Groups
+public import P20.Fast.Cover
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -8,13 +15,13 @@ def E_7_10_0 : PEnt := ([2, 1, 0, 3, 4], none,
   [.signedAdd 2 [0, 1] (some (4, 2, 0)) 4 2 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], []]⟩],
     .signedEnd 12 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 12], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_7_10_0 : checkPairCase (survO.getD 7 default).2.2 (survO.getD 10 default).2.2
-    E_7_10_0.1 false (samePerms.contains E_7_10_0.1) E_7_10_0.2.1 E_7_10_0.2.2 = true := by decide +kernel
+    E_7_10_0.1 false (samePerms.contains E_7_10_0.1) E_7_10_0.2.1 E_7_10_0.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_7_10_1 : PEnt := ([2, 1, 0, 4, 3], none,
   [.signedAdd 2 [0, 1] (some (4, 2, 0)) 4 2 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], []]⟩],
     .signedEnd 12 [0, 1] (some (1, 0, 2)) ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 12], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_7_10_1 : checkPairCase (survO.getD 7 default).2.2 (survO.getD 10 default).2.2
-    E_7_10_1.1 false (samePerms.contains E_7_10_1.1) E_7_10_1.2.1 E_7_10_1.2.2 = true := by decide +kernel
+    E_7_10_1.1 false (samePerms.contains E_7_10_1.1) E_7_10_1.2.1 E_7_10_1.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_7_10_2 : PEnt := ([2, 3, 4, 1, 0], none,
   [.signedAdd 2 [0, 1] (some (4, 2, 0)) 4 2 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], []]⟩],
@@ -37,7 +44,7 @@ def E_7_10_2 : PEnt := ([2, 3, 4, 1, 0], none,
     .signedAdd 18 [0, 17] (some (2, 0, 0)) 0 9 ⟨⟨[], []⟩, ⟨[0, 1], [[2, 13], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩ [⟨(some 1), 8, 63, [[]]⟩],
     .signedEnd 18 [0, 17] (some (2, 3, 0)) ⟨⟨[1, 0], [[], [12, 15]]⟩, ⟨[0, 1], [[2, 13], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])
 theorem V_7_10_2 : checkPairCase (survO.getD 7 default).2.2 (survO.getD 10 default).2.2
-    E_7_10_2.1 false (samePerms.contains E_7_10_2.1) E_7_10_2.2.1 E_7_10_2.2.2 = true := by decide +kernel
+    E_7_10_2.1 false (samePerms.contains E_7_10_2.1) E_7_10_2.2.1 E_7_10_2.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def E_7_10_3 : PEnt := ([4, 2, 0, 1, 3], none,
   [.signedAdd 2 [0, 1] (some (4, 2, 0)) 4 2 ⟨⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[2, 5], []]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[0, 1], [[], [1]]⟩, ⟨[], []⟩⟩ [⟨none, 0, 66, [[], []]⟩],
@@ -104,12 +111,11 @@ def E_7_10_3 : PEnt := ([4, 2, 0, 1, 3], none,
     .signedAdd 16 [3, 9] (some (3, 4, 2)) 0 7 ⟨⟨[], []⟩, ⟨[0, 1], [[], [6]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[43, 31], []]⟩⟩ [⟨(some 1), 5, 65, [[]]⟩],
     .signedEnd 2 [3, 12] (some (3, 4, 2)) ⟨⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [21]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[43], [22]]⟩⟩])
 theorem V_7_10_3 : checkPairCase (survO.getD 7 default).2.2 (survO.getD 10 default).2.2
-    E_7_10_3.1 false (samePerms.contains E_7_10_3.1) E_7_10_3.2.1 E_7_10_3.2.2 = true := by decide +kernel
+    E_7_10_3.1 false (samePerms.contains E_7_10_3.1) E_7_10_3.2.1 E_7_10_3.2.2 = true := P20.Fast202.pairF_sound (by decide +kernel)
 
 def C_7_10 : List PEnt := [E_7_10_0, E_7_10_1, E_7_10_2, E_7_10_3]
 
-theorem C_7_10_cov : covB (survO.getD 7 default).1 (survO.getD 10 default).1 (survO.getD 7 default).2.2 (survO.getD 10 default).2.2 C_7_10 = true := by
-  decide +kernel
+theorem C_7_10_cov : covB (survO.getD 7 default).1 (survO.getD 10 default).1 (survO.getD 7 default).2.2 (survO.getD 10 default).2.2 C_7_10 = true := P20.Fast202.covB_fast (by decide +kernel)
 
 theorem C_7_10_valid : ValidP (survO.getD 7 default).2.2 (survO.getD 10 default).2.2 C_7_10 := by
   intro c hc

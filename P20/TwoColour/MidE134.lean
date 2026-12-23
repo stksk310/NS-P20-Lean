@@ -1,5 +1,10 @@
-import P20.TwoColour.Pair134
-import P20.TwoColour.BridgeMid128
+module
+
+public import P20.TwoColour.Pair134
+public import P20.TwoColour.BridgeMid128
+
+@[expose] public section
+
 /-! E134 (S5): midpoint partner pruned by the empty column.  `perm[c]` is the atom of the single
     colour equal to atom `c` of the midpoint colour (`permFrames`); the midpoint's pure column
     (atom 1) is full, so it is not the single colour's empty column. -/

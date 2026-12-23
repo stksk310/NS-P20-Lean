@@ -1,4 +1,9 @@
-import P20.MissingColour.Collapse
+module
+
+public import P20.MissingColour.Collapse
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {p : Int} {x : Ix5 → Int}
 structure Wheel (x : Ix5 → Int) (p : Int) : Prop where

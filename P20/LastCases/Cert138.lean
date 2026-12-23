@@ -1,4 +1,9 @@
-import P20.Checker.Builder202
+module
+
+public import P20.Checker.Builder202
+
+@[expose] public section
+
 /-!
 # E138N Cert138: grouped single-colour certificates
 
@@ -35,7 +40,7 @@ theorem lookupS_sound {m : Bool} {g : List Group} (hok : groupOK m g = true) {ta
     have hm := List.mem_of_find?_eq_some he
     have ht := List.find?_some he
     have ht : e.1 = tab := by simpa using ht
-    obtain ⟨c, hc, rfl⟩ := Option.map_eq_some'.mp h
+    obtain ⟨c, hc, rfl⟩ := Option.map_eq_some_iff.mp h
     have hcm := List.mem_of_find?_eq_some hc
     have hck := List.find?_some hc
     simp only [Bool.and_eq_true, beq_iff_eq] at hck

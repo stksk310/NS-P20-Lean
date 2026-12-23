@@ -1,4 +1,9 @@
-import P20.Midpoint.Tables
+module
+
+public import P20.Midpoint.Tables
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS)
 set_option maxHeartbeats 1200000

@@ -1,4 +1,8 @@
-import P20.NonAS.Aligned.DModel116N
+module
+
+public import P20.NonAS.Aligned.DModel116N
+
+@[expose] public section
 
 /-!
 # E116N: the η=F hypotheses, restricted to genuine counterexample configurations

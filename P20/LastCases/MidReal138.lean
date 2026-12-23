@@ -1,4 +1,9 @@
-import P20.LastCases.MidFam138
+module
+
+public import P20.LastCases.MidFam138
+
+@[expose] public section
+
 /-!
 # E138N MidReal138: a one-mark-one-edge mid colour realizes one of the families `midFams T`,
 `T ∈ midTabs`, as an E202N `SingleRealized` (stage 1, `isMid`), the five cells twice.

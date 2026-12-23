@@ -1,4 +1,10 @@
-import P20.LastCases.Cert138
+module
+
+public import P20.LastCases.Cert138
+public import P20.Fast.Groups
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -135,6 +141,6 @@ def G_334 : List Group := [
     .signedAdd 7 [2, 8, 9] none 1 4 ⟨⟨[0, 1, 2], [[], [7], [9]]⟩, ⟨[], []⟩, ⟨[0, 1, 2], [[], [], []]⟩, ⟨[0, 1, 2], [[2], [], []]⟩, ⟨[1, 0, 2], [[1], [6], []]⟩⟩ [⟨none, 0, 66, [[], [], [9]]⟩, ⟨(some 2), 5, 65, [[], []]⟩],
     .signedEnd 9 [4, 7] (some (2, 0, 0)) ⟨⟨[0, 1], [[4, 10], []]⟩, ⟨[1, 0], [[], [12]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], [4]]⟩⟩])])]
 
-theorem G_334_ok : groupOK false G_334 = true := by decide +kernel
+theorem G_334_ok : groupOK false G_334 = true := P20.Fast202.groupK_sound (by decide +kernel)
 
 end P20.E138

@@ -1,4 +1,9 @@
-import P20.LastCases.MidBase138
+module
+
+public import P20.LastCases.MidBase138
+
+@[expose] public section
+
 /-!
 # E138N MidFam138: the word families of a one-mark-one-edge mid colour
 

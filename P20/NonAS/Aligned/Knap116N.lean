@@ -1,3 +1,8 @@
+module
+
+
+@[expose] public section
+
 /-
 E116N: two-item knapsack lemma (abstract envelope model).
 g t = max { j*β + l*γ : j*r + l*s ≤ t }.  `X` = points of deficiency one.

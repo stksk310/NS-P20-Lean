@@ -1,4 +1,9 @@
-import P20.Reduction.Collision
+module
+
+public import P20.Reduction.Collision
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {K a b c k g p r : Int}
 

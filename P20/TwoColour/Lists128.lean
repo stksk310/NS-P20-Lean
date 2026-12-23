@@ -1,6 +1,11 @@
-import P20.TwoColour.Val128
-import P20.Certificates.Index.Sel128
-import P20.SingleCell.Real123
+module
+
+public import P20.TwoColour.Val128
+public import P20.Certificates.Index.Sel128
+public import P20.SingleCell.Real123
+
+@[expose] public section
+
 /-!
 # E128 Lists128: finite facts about selections, renamings and the rows of a pair
 -/

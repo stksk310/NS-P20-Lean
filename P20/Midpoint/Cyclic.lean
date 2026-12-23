@@ -1,5 +1,10 @@
-import P20.Midpoint.Distinct
-import P20.Midpoint.Prune
+module
+
+public import P20.Midpoint.Distinct
+public import P20.Midpoint.Prune
+
+@[expose] public section
+
 namespace P20.NS
 set_option maxHeartbeats 1600000
 set_option maxRecDepth 6000

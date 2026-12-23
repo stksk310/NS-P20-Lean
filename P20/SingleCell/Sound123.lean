@@ -1,4 +1,9 @@
-import P20.SingleCell.Opt123
+module
+
+public import P20.SingleCell.Opt123
+
+@[expose] public section
+
 /-! Soundness of the table checker `tableOK`. -/
 namespace P20.Chk
 

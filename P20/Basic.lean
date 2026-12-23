@@ -1,4 +1,9 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
+
 namespace P20
 
 /-- A cofinite submonoid of the nonnegative integers with a genuine last gap. -/

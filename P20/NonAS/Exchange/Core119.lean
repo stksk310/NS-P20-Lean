@@ -1,4 +1,9 @@
-import P20.Reduction.Close106
+module
+
+public import P20.Reduction.Close106
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {c k g a b d p q y D : Int}
 

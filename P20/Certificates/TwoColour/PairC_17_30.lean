@@ -1,4 +1,10 @@
-import P20.TwoColour.Pair139
+module
+
+public import P20.TwoColour.Pair139
+public import P20.Fast.ChainSound
+
+@[expose] public section
+
 namespace P20.Chk
 set_option maxRecDepth 100000
 def PairC_17_30.d0 : List (List Nat × List Step) := [
@@ -20,8 +26,7 @@ def PairC_17_30.d0 : List (List Nat × List Step) := [
   ([4, 0, 2, 3, 1], [⟨0, [15, 17], some (3, 2), 1, [(0, [76, 0, 76]), (2, [88, 0, 88]), (3, [0, 0]), (4, [0, 0])]⟩, ⟨15, [16, 0], some (4, 0), 0, [(1, [2, 77, 2]), (2, [0, 0]), (3, [0, 0]), (4, [0, 0])]⟩, ⟨15, [16, 20], none, 1, [(0, [81, 76, 81]), (2, [0, 0]), (3, [0, 0]), (4, [105, 0, 105])]⟩, ⟨16, [15, 1], some (3, 1), 0, [(0, [76, 81, 76]), (1, [77, 0, 102, 77]), (2, [8, 0, 8]), (3, [0, 0]), (4, [0, 0])]⟩]),
   ([4, 3, 2, 0, 1], [⟨2, [16, 17], some (0, 1), 4, [(0, [0, 0]), (1, [87, 0, 87]), (2, [0, 0]), (3, [84, 14, 84])]⟩, ⟨15, [12, 20], none, 2, [(0, [0, 0]), (1, [102, 0, 102]), (3, [0, 0]), (4, [65, 0, 65])]⟩, ⟨17, [20, 2], none, 1, [(0, [0, 0]), (2, [103, 0, 103]), (3, [14, 0, 14]), (4, [15, 90, 15])]⟩, ⟨20, [17, 15], some (0, 2), 0, [(0, [0, 0]), (1, [87, 102, 87]), (2, [78, 103, 78]), (3, [0, 0]), (4, [90, 0, 90])]⟩]),
   ([4, 3, 2, 1, 0], [⟨0, [4, 14], none, 1, [(0, [0, 0]), (2, [0, 0]), (3, [24, 0, 24]), (4, [75, 0, 75])]⟩, ⟨4, [0, 16], some (0, 1), 0, [(0, [0, 0]), (1, [2, 22, 2]), (2, [0, 0]), (3, [84, 24, 84]), (4, [0, 0])]⟩])]
-theorem PairC_17_30.ok0 : partOK sel89 17 30 PairC_17_30.d0 = true := by
-  decide +kernel
+theorem PairC_17_30.ok0 : partOK sel89 17 30 PairC_17_30.d0 = true := P20.Fast202.partK_sound (by decide +kernel)
 def PairC_17_30.data : List (List Nat × List Step) := PairC_17_30.d0
 theorem PairC_17_30.ok : partOK sel89 17 30 PairC_17_30.data = true := PairC_17_30.ok0
 theorem PairC_17_30.cover : coverC P96 17 30 (PairC_17_30.data.map (·.1)) = true := by

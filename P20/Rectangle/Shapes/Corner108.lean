@@ -1,4 +1,9 @@
-import P20.Rectangle.Shapes.Force108
+module
+
+public import P20.Rectangle.Shapes.Force108
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {a b x y c p q : Int} {k l d m n R V T W i j I J t B : Nat}
 

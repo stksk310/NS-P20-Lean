@@ -1,4 +1,9 @@
-import P20.TwoColour.Bridge128
+module
+
+public import P20.TwoColour.Bridge128
+
+@[expose] public section
+
 /-! E128: the renaming between the frames of two single-column colours. -/
 namespace P20.Chk
 open P20 P20.NS
@@ -33,7 +38,7 @@ theorem getD_idxOf (l : List Int) (y : Int) (h : y ∈ l) : l.getD (l.idxOf y) 0
     · subst e; simp
     · have hb : (b == y) = false := by simp [e]
       rw [hb]
-      simp only [cond_false, List.getD_cons_succ]
+      simp only [Bool.false_eq_true, if_false, List.getD_cons_succ]
       apply ih
       rcases List.mem_cons.mp h with h | h
       · exact absurd h.symm e
@@ -67,7 +72,7 @@ theorem permFrames {a x i j k a2 x2 i2 j2 k2 : Int} (f1 : S.Frame a x i j k) (f2
     intro s hs
     rcases f1.gen _ (frameAtom f2 s hs) with h|h|h|h|h <;> rw [h] <;> simp
   have idx : ∀ s, s < 5 → [a, x, i, j, k].idxOf (atomF a2 x2 i2 j2 k2 s) < 5 :=
-    fun s hs => List.idxOf_lt_length (mem s hs)
+    fun s hs => List.idxOf_lt_length_of_mem (mem s hs)
   have back : ∀ s, s < 5 →
       atomF a x i j k ([a, x, i, j, k].idxOf (atomF a2 x2 i2 j2 k2 s)) = atomF a2 x2 i2 j2 k2 s := by
     intro s hs

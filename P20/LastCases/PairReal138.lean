@@ -1,4 +1,9 @@
-import P20.LastCases.Pair138
+module
+
+public import P20.LastCases.Pair138
+
+@[expose] public section
+
 /-!
 # E138N PairReal138: two realized single-colour families in one frame give a `PairRealized`
 -/
@@ -87,7 +92,7 @@ theorem map_eq_bit {pm : List Nat} (hpm : pm ∈ perms120) {w0 z : Nat} (hlt : w
   apply mask_lt32_ext hlt (by rcases hasBit_lt5_cases hz' with h | h | h | h | h <;> rw [h] <;> decide)
   intro t ht
   have := congrArg (fun m => hasBit m (getAtD pm t 9)) hwz
-  simp only at this
+  try simp only at this
   rw [perm_map hpm w0 (inv t ht).2.2.1, (inv t ht).2.2.2] at this
   rw [this, hasBit_bitOf z hz _ (inv t ht).2.2.1, hasBit_bitOf _ hz' t ht]
   apply Bool.eq_iff_iff.mpr

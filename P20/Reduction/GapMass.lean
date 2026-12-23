@@ -1,4 +1,9 @@
-import P20.Reduction.ReflectionNG
+module
+
+public import P20.Reduction.ReflectionNG
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical
@@ -86,7 +91,7 @@ theorem gapRegularIff (gap : ¬S.mem (p+q)) (atoms : ∀ z, z∈g ↔ S.Atom z)
     have w := (a hh).2
     have no : ¬S.Twin (p+q) (p+h-z) := fun t => ne (numUnique
       (q:=fun x => S.Twin (p+q) (p+h-x)) nd (by unfold twinInputs at w; omega)
-      hh hz (by dsimp only; unfold Twin; rw [Int.add_sub_cancel,show p+q-p=q by omega]; exact ⟨hp.1.1,hq.1.1⟩) t)
+      hh hz (by unfold Twin; rw [Int.add_sub_cancel,show p+q-p=q by omega]; exact ⟨hp.1.1,hq.1.1⟩) t)
     have e := S.gapMass gap p h z
     rw [miss no,show p+q-p=q by omega] at e
     by_cases b : S.Uses (p+h) z <;> by_cases c : S.Uses (q+z) h <;> simp_all [bit]

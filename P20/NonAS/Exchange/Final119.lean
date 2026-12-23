@@ -1,6 +1,11 @@
-import P20.NonAS.Exchange.SymDisp119
-import P20.NonAS.Exchange.Herzog119
-import P20.ThreeInput.One114
+module
+
+public import P20.NonAS.Exchange.SymDisp119
+public import P20.NonAS.Exchange.Herzog119
+public import P20.ThreeInput.One114
+
+@[expose] public section
+
 namespace P20.NS
 
 /-- Final connection: `ExchangeCase` is now a theorem (`exchangeCase119`), so only

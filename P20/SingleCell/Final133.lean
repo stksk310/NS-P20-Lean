@@ -1,109 +1,113 @@
-import P20.SingleCell.Real133
-import P20.SingleCell.Perm123
-import P20.Certificates.SingleCell.C0
-import P20.Certificates.SingleCell.C1
-import P20.Certificates.SingleCell.C2
-import P20.Certificates.SingleCell.C3
-import P20.Certificates.SingleCell.C4
-import P20.Certificates.SingleCell.C5
-import P20.Certificates.SingleCell.C6
-import P20.Certificates.SingleCell.C7
-import P20.Certificates.SingleCell.C8
-import P20.Certificates.SingleCell.C9
-import P20.Certificates.SingleCell.C10
-import P20.Certificates.SingleCell.C11
-import P20.Certificates.SingleCell.C12
-import P20.Certificates.SingleCell.C13
-import P20.Certificates.SingleCell.C14
-import P20.Certificates.SingleCell.C15
-import P20.Certificates.SingleCell.C16
-import P20.Certificates.SingleCell.C17
-import P20.Certificates.SingleCell.C18
-import P20.Certificates.SingleCell.C19
-import P20.Certificates.SingleCell.C20
-import P20.Certificates.SingleCell.C21
-import P20.Certificates.SingleCell.C22
-import P20.Certificates.SingleCell.C23
-import P20.Certificates.SingleCell.C24
-import P20.Certificates.SingleCell.C25
-import P20.Certificates.SingleCell.C26
-import P20.Certificates.SingleCell.C27
-import P20.Certificates.SingleCell.C28
-import P20.Certificates.SingleCell.C29
-import P20.Certificates.SingleCell.C30
-import P20.Certificates.SingleCell.C31
-import P20.Certificates.SingleCell.C32
-import P20.Certificates.SingleCell.C33
-import P20.Certificates.SingleCell.C34
-import P20.Certificates.SingleCell.C35
-import P20.Certificates.SingleCell.C36
-import P20.Certificates.SingleCell.C37
-import P20.Certificates.SingleCell.C38
-import P20.Certificates.SingleCell.C39
-import P20.Certificates.SingleCell.C40
-import P20.Certificates.SingleCell.C41
-import P20.Certificates.SingleCell.C42
-import P20.Certificates.SingleCell.C43
-import P20.Certificates.SingleCell.C44
-import P20.Certificates.SingleCell.C45
-import P20.Certificates.SingleCell.C46
-import P20.Certificates.SingleCell.C47
-import P20.Certificates.SingleCell.C48
-import P20.Certificates.SingleCell.C49
-import P20.Certificates.SingleCell.C50
-import P20.Certificates.SingleCell.C51
-import P20.Certificates.SingleCell.C52
-import P20.Certificates.SingleCell.C53
-import P20.Certificates.SingleCell.C54
-import P20.Certificates.SingleCell.C55
-import P20.Certificates.SingleCell.C56
-import P20.Certificates.SingleCell.C57
-import P20.Certificates.SingleCell.C58
-import P20.Certificates.SingleCell.C59
-import P20.Certificates.SingleCell.C60
-import P20.Certificates.SingleCell.C61
-import P20.Certificates.SingleCell.C62
-import P20.Certificates.SingleCell.C63
-import P20.Certificates.SingleCell.C64
-import P20.Certificates.SingleCell.C65
-import P20.Certificates.SingleCell.C66
-import P20.Certificates.SingleCell.C67
-import P20.Certificates.SingleCell.C68
-import P20.Certificates.SingleCell.C69
-import P20.Certificates.SingleCell.C70
-import P20.Certificates.SingleCell.C71
-import P20.Certificates.SingleCell.C72
-import P20.Certificates.SingleCell.C73
-import P20.Certificates.SingleCell.C74
-import P20.Certificates.SingleCell.C75
-import P20.Certificates.SingleCell.C76
-import P20.Certificates.SingleCell.C77
-import P20.Certificates.SingleCell.C78
-import P20.Certificates.SingleCell.C79
-import P20.Certificates.SingleCell.C80
-import P20.Certificates.SingleCell.C81
-import P20.Certificates.SingleCell.C82
-import P20.Certificates.SingleCell.C83
-import P20.Certificates.SingleCell.C84
-import P20.Certificates.SingleCell.C85
-import P20.Certificates.SingleCell.C86
-import P20.Certificates.SingleCell.C87
-import P20.Certificates.SingleCell.C88
-import P20.Certificates.SingleCell.C89
-import P20.Certificates.SingleCell.C90
-import P20.Certificates.SingleCell.C91
-import P20.Certificates.SingleCell.C92
-import P20.Certificates.SingleCell.C93
-import P20.Certificates.SingleCell.C94
-import P20.Certificates.SingleCell.C95
-import P20.Certificates.SingleCell.C96
-import P20.Certificates.SingleCell.C97
-import P20.Certificates.SingleCell.C98
-import P20.Certificates.SingleCell.C99
-import P20.Certificates.SingleCell.C100
-import P20.Certificates.SingleCell.C101
-import P20.Certificates.SingleCell.C102
-import P20.Certificates.SingleCell.C103
+module
+
+public import P20.SingleCell.Real133
+public import P20.SingleCell.Perm123
+public import P20.Certificates.SingleCell.C0
+public import P20.Certificates.SingleCell.C1
+public import P20.Certificates.SingleCell.C2
+public import P20.Certificates.SingleCell.C3
+public import P20.Certificates.SingleCell.C4
+public import P20.Certificates.SingleCell.C5
+public import P20.Certificates.SingleCell.C6
+public import P20.Certificates.SingleCell.C7
+public import P20.Certificates.SingleCell.C8
+public import P20.Certificates.SingleCell.C9
+public import P20.Certificates.SingleCell.C10
+public import P20.Certificates.SingleCell.C11
+public import P20.Certificates.SingleCell.C12
+public import P20.Certificates.SingleCell.C13
+public import P20.Certificates.SingleCell.C14
+public import P20.Certificates.SingleCell.C15
+public import P20.Certificates.SingleCell.C16
+public import P20.Certificates.SingleCell.C17
+public import P20.Certificates.SingleCell.C18
+public import P20.Certificates.SingleCell.C19
+public import P20.Certificates.SingleCell.C20
+public import P20.Certificates.SingleCell.C21
+public import P20.Certificates.SingleCell.C22
+public import P20.Certificates.SingleCell.C23
+public import P20.Certificates.SingleCell.C24
+public import P20.Certificates.SingleCell.C25
+public import P20.Certificates.SingleCell.C26
+public import P20.Certificates.SingleCell.C27
+public import P20.Certificates.SingleCell.C28
+public import P20.Certificates.SingleCell.C29
+public import P20.Certificates.SingleCell.C30
+public import P20.Certificates.SingleCell.C31
+public import P20.Certificates.SingleCell.C32
+public import P20.Certificates.SingleCell.C33
+public import P20.Certificates.SingleCell.C34
+public import P20.Certificates.SingleCell.C35
+public import P20.Certificates.SingleCell.C36
+public import P20.Certificates.SingleCell.C37
+public import P20.Certificates.SingleCell.C38
+public import P20.Certificates.SingleCell.C39
+public import P20.Certificates.SingleCell.C40
+public import P20.Certificates.SingleCell.C41
+public import P20.Certificates.SingleCell.C42
+public import P20.Certificates.SingleCell.C43
+public import P20.Certificates.SingleCell.C44
+public import P20.Certificates.SingleCell.C45
+public import P20.Certificates.SingleCell.C46
+public import P20.Certificates.SingleCell.C47
+public import P20.Certificates.SingleCell.C48
+public import P20.Certificates.SingleCell.C49
+public import P20.Certificates.SingleCell.C50
+public import P20.Certificates.SingleCell.C51
+public import P20.Certificates.SingleCell.C52
+public import P20.Certificates.SingleCell.C53
+public import P20.Certificates.SingleCell.C54
+public import P20.Certificates.SingleCell.C55
+public import P20.Certificates.SingleCell.C56
+public import P20.Certificates.SingleCell.C57
+public import P20.Certificates.SingleCell.C58
+public import P20.Certificates.SingleCell.C59
+public import P20.Certificates.SingleCell.C60
+public import P20.Certificates.SingleCell.C61
+public import P20.Certificates.SingleCell.C62
+public import P20.Certificates.SingleCell.C63
+public import P20.Certificates.SingleCell.C64
+public import P20.Certificates.SingleCell.C65
+public import P20.Certificates.SingleCell.C66
+public import P20.Certificates.SingleCell.C67
+public import P20.Certificates.SingleCell.C68
+public import P20.Certificates.SingleCell.C69
+public import P20.Certificates.SingleCell.C70
+public import P20.Certificates.SingleCell.C71
+public import P20.Certificates.SingleCell.C72
+public import P20.Certificates.SingleCell.C73
+public import P20.Certificates.SingleCell.C74
+public import P20.Certificates.SingleCell.C75
+public import P20.Certificates.SingleCell.C76
+public import P20.Certificates.SingleCell.C77
+public import P20.Certificates.SingleCell.C78
+public import P20.Certificates.SingleCell.C79
+public import P20.Certificates.SingleCell.C80
+public import P20.Certificates.SingleCell.C81
+public import P20.Certificates.SingleCell.C82
+public import P20.Certificates.SingleCell.C83
+public import P20.Certificates.SingleCell.C84
+public import P20.Certificates.SingleCell.C85
+public import P20.Certificates.SingleCell.C86
+public import P20.Certificates.SingleCell.C87
+public import P20.Certificates.SingleCell.C88
+public import P20.Certificates.SingleCell.C89
+public import P20.Certificates.SingleCell.C90
+public import P20.Certificates.SingleCell.C91
+public import P20.Certificates.SingleCell.C92
+public import P20.Certificates.SingleCell.C93
+public import P20.Certificates.SingleCell.C94
+public import P20.Certificates.SingleCell.C95
+public import P20.Certificates.SingleCell.C96
+public import P20.Certificates.SingleCell.C97
+public import P20.Certificates.SingleCell.C98
+public import P20.Certificates.SingleCell.C99
+public import P20.Certificates.SingleCell.C100
+public import P20.Certificates.SingleCell.C101
+public import P20.Certificates.SingleCell.C102
+public import P20.Certificates.SingleCell.C103
+
+@[expose] public section
 
 /-! E88 global in Lean through the E131P chain certificates (coefficient bounds A′, X1, PW1 and
 non-branching reflection chains). Same statements as E123A `Final123` (`residL`, `e88`), so a

@@ -1,4 +1,10 @@
-import P20.LastCases.Cert138
+module
+
+public import P20.LastCases.Cert138
+public import P20.Fast.Groups
+
+@[expose] public section
+
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 namespace P20.E138
@@ -71,6 +77,6 @@ def G_126 : List Group := [
     .cancel [8] [9] (.twoNeg ⟨0, true, ⟨[0], [[11]]⟩⟩ 2 3 ⟨⟨[0], [[11]]⟩, ⟨[0], [[]]⟩, ⟨[], []⟩, ⟨[], []⟩, ⟨[0], [[]]⟩⟩ ⟨[0, 1], [[], [0]]⟩ [⟨0, 0, 5, 4, 65, [], []⟩]),
     .signedEnd 8 [2, 9] (some (4, 0, 0)) ⟨⟨[0, 1], [[4, 8], [9]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[1, 0], [[], [6]]⟩, ⟨[0, 1], [[], []]⟩, ⟨[0, 1], [[], []]⟩⟩])])]
 
-theorem G_126_ok : groupOK false G_126 = true := by decide +kernel
+theorem G_126_ok : groupOK false G_126 = true := P20.Fast202.groupK_sound (by decide +kernel)
 
 end P20.E138

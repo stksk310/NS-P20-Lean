@@ -1,5 +1,10 @@
-import P20.Owned.Tour120
-import P20.Owned.Pos120
+module
+
+public import P20.Owned.Tour120
+public import P20.Owned.Pos120
+
+@[expose] public section
+
 namespace P20.NS
 noncomputable section
 open Classical

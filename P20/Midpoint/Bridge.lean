@@ -1,4 +1,9 @@
-import P20.Midpoint.Words
+module
+
+public import P20.Midpoint.Words
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS)
 variable {a x i j k f r s : Int}

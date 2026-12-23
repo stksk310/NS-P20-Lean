@@ -1,4 +1,9 @@
-import P20.MissingColour.Extra107
+module
+
+public import P20.MissingColour.Extra107
+
+@[expose] public section
+
 namespace P20.NS
 variable (S : NS) {c k g η θ n m p z : Int}
 
